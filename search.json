@@ -2,9 +2,37 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "tada<span style='color:pink; font-size: 120%'>⬢</span>science",
+    "title": "tada⬢science",
     "section": "",
-    "text": "🎉"
+    "text": "Add wow to data science.\n\n\nSoftware engineering, consulting and open-source development.\nDeep expertise in R. A passion for building, connecting and expanding ecosystems.\n\n\nWork with tada Explore our work"
+  },
+  {
+    "objectID": "index.html#what-we-do.",
+    "href": "index.html#what-we-do.",
+    "title": "tada⬢science",
+    "section": "What we do.",
+    "text": "What we do.\n\n\nEngineer.\nSoftware engineering for data science.\nPackages, applications, computational foundations and developer tools.\n\n\nEmpower.\nConsulting, training, coaching and hands-on dev days.\nWork together, learn together, build together.\n\n\nExplore.\nOpen-source research and development.\nConnecting ecosystems and exploring new possibilities for data science."
+  },
+  {
+    "objectID": "index.html#what-were-building.",
+    "href": "index.html#what-were-building.",
+    "title": "tada⬢science",
+    "section": "What we’re building.",
+    "text": "What we’re building.\n\n\nR in Jupyter\nAdvancing the R experience in Jupyter through kernel architecture, interactive widgets and ecosystem integration.\nExplore xeus-r →\n\n\ntada/shi\nA C++20 foundation for R interoperability, combining expressive APIs, explicit semantics and efficient abstractions.\nExplore shi →"
+  },
+  {
+    "objectID": "index.html#from-the-tadaverse.",
+    "href": "index.html#from-the-tadaverse.",
+    "title": "tada⬢science",
+    "section": "From the tadaverse.",
+    "text": "From the tadaverse.\nIdeas, discoveries, experiments and technical explorations.\nRead the blog →"
+  },
+  {
+    "objectID": "index.html#lets-build-something.",
+    "href": "index.html#lets-build-something.",
+    "title": "tada⬢science",
+    "section": "Let’s build something.",
+    "text": "Let’s build something.\nHave a challenging software engineering or data science problem? Interested in collaborating on open-source development?\nGet in touch →"
   },
   {
     "objectID": "posts.html",
