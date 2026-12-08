@@ -54,8 +54,17 @@ Preserve existing article URLs when editing published content.
 
 ## Publication
 
-The website is published through GitHub Actions
-and served at https://tada.science.
+The website is automatically rendered and published by GitHub
+Actions on pushes to `main`.
+
+The publishing workflow can also be triggered manually.
+
+Rendered content is deployed to the `gh-pages` branch and
+served at https://tada.science.
+
+Computational articles are executed locally. Commit the
+corresponding `_freeze` outputs so that publication does not
+require the original computational environment.
 
 ## Project management
 
