@@ -1,9 +1,131 @@
 ---
-title: "About"
+title: "About."
+page-layout: full
+toc: false
+body-classes: tada-about
 ---
 
-About this site
+::: {.tada-page-intro}
 
-```{r}
-1 + 1
-```
+::: {.tada-tagline}
+Serious about software. Curious about everything else.
+:::
+
+tada.science is an independent software engineering and
+data science company, founded in 2024 by Romain François.
+
+We build software, connect ecosystems and help people
+do more with data.
+
+:::
+
+::: {.tada-section}
+
+## Where we come from.
+
+tada.science builds on two decades of open-source software
+development, particularly within the R ecosystem.
+
+From connecting R and C++ with Rcpp, to shaping the tidyverse
+with dplyr, working on Apache Arrow and RStudio, and more
+recently bringing new capabilities to R in Jupyter, a common
+thread has been the desire to connect technologies and make
+them accessible.
+
+tada.science brings this experience to new challenges,
+new collaborations and new possibilities.
+
+:::
+
+::: {.tada-section}
+
+## What we believe.
+
+::: {.grid .tada-beliefs}
+
+::: {.g-col-12 .g-col-md-6}
+
+### Build bridges.
+
+Languages, tools and communities have complementary
+strengths. Connecting them opens up possibilities that
+none of them could offer in isolation.
+
+:::
+
+::: {.g-col-12 .g-col-md-6}
+
+### Make complexity accessible.
+
+Good software engineering is not about avoiding complexity,
+but about designing abstractions that make it manageable.
+
+:::
+
+::: {.g-col-12 .g-col-md-6}
+
+### Build in the open.
+
+Open source is more than a development model.
+It is a way of sharing knowledge, challenging ideas
+and building collectively.
+
+:::
+
+::: {.g-col-12 .g-col-md-6}
+
+### Leave room for curiosity.
+
+Not everything needs to start with a specification.
+Experimentation, creativity and curiosity are essential
+ingredients of innovation.
+
+:::
+
+:::
+
+:::
+
+::: {.tada-section}
+
+## Behind tada.science.
+
+::: {.tada-founder}
+
+![](assets/images/romain.jpeg){.tada-portrait fig-alt="Romain François smiling in a colorful ball pit"}
+
+::: {.tada-founder-bio}
+
+### Romain François
+
+Founder, software engineer and open-source developer.
+
+Romain has dedicated much of his professional career to
+developing the R ecosystem, with a particular interest in
+software architecture, language interoperability,
+developer experience and computational infrastructure.
+
+With tada.science, he brings together software engineering,
+data science, consulting and open-source research and development.
+
+[GitHub](https://github.com/romainfrancois) ·
+[Company GitHub](https://github.com/tadascience)
+
+:::
+
+:::
+
+:::
+
+::: {.tada-section}
+
+## What's next?
+
+There is always something new to explore, something to
+improve, and something to build together.
+
+[Explore our work](index.qmd#projects) ·
+[Read the blog](posts.qmd) ·
+[Let's talk](index.qmd#contact)
+
+:::
