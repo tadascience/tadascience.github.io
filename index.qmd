@@ -1,1 +1,125 @@
-🎉
+---
+page-layout: full
+toc: false
+title-block-banner: false
+body-classes: tada-home
+---
+
+::: {.tada-hero}
+
+# tada[⬢]{.tada-hex}science
+
+::: {.tada-tagline}
+Add wow to data science.
+:::
+
+::: {.tada-intro}
+Software engineering, consulting and open-source development.
+
+Deep expertise in R. A passion for building, connecting
+and expanding ecosystems.
+:::
+
+::: {.tada-actions}
+[Work with tada](#contact){.tada-button}
+[Explore our work](#projects){.tada-link}
+:::
+
+:::
+
+::: {#services .tada-section}
+
+## What we do.
+
+::: {.grid .tada-services}
+
+::: {.g-col-12 .g-col-md-4}
+
+### Engineer.
+
+Software engineering for data science.
+
+Packages, applications, computational foundations
+and developer tools.
+
+:::
+
+::: {.g-col-12 .g-col-md-4}
+
+### Empower.
+
+Consulting, training, coaching and hands-on dev days.
+
+Work together, learn together, build together.
+
+:::
+
+::: {.g-col-12 .g-col-md-4}
+
+### Explore.
+
+Open-source research and development.
+
+Connecting ecosystems and exploring new possibilities
+for data science.
+
+:::
+
+:::
+
+:::
+
+::: {#projects .tada-section}
+
+## What we're building.
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-6 .tada-project}
+
+[R in Jupyter]{.tada-project-title}
+
+Advancing the R experience in Jupyter through kernel
+architecture, interactive widgets and ecosystem integration.
+
+[Explore xeus-r →](https://github.com/jupyter-xeus/xeus-r)
+
+:::
+
+::: {.g-col-12 .g-col-md-6 .tada-project}
+
+[tada/shi]{.tada-project-title}
+
+A C++20 foundation for R interoperability, combining
+expressive APIs, explicit semantics and efficient
+abstractions.
+
+[Explore shi →](https://github.com/tadascience/shi)
+
+:::
+
+:::
+
+:::
+
+::: {#projects .tada-section}
+
+## From the tadaverse.
+
+Ideas, discoveries, experiments and technical explorations.
+
+[Read the blog →](posts.qmd)
+
+:::
+
+::: {#contact .tada-section .tada-contact}
+
+## Let's build something.
+
+Have a challenging software engineering or data science
+problem? Interested in collaborating on open-source
+development?
+
+[Get in touch →](about.qmd)
+
+:::

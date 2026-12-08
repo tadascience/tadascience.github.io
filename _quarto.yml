@@ -2,12 +2,23 @@ project:
   type: website
 
 website:
-  title: "tada<span style='color:pink; font-size: 120%'>⬢</span>science"
+  title: "tada<span class='tada-nav-hex'>⬢</span>science"
+  site-url: https://tada.science
   favicon: favicon.ico
   navbar:
+    background: "#ffffff"
+    foreground: "#444444"
     right:
-      - about.qmd
-      - posts.qmd
+      - text: Services
+        href: index.qmd#services
+      - text: Projects
+        href: index.qmd#projects
+      - text: Blog
+        href: posts.qmd
+      - text: About
+        href: about.qmd
+      - text: Let's talk
+        href: index.qmd#contact
 
 format:
   html:
