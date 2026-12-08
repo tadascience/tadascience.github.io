@@ -100,9 +100,37 @@
   {
     "objectID": "about.html",
     "href": "about.html",
-    "title": "About",
+    "title": "About.",
     "section": "",
-    "text": "About this site\n\n1 + 1\n\n[1] 2"
+    "text": "Serious about software. Curious about everything else.\n\ntada.science is an independent software engineering and data science company, founded in 2024 by Romain François.\nWe build software, connect ecosystems and help people do more with data."
+  },
+  {
+    "objectID": "about.html#where-we-come-from.",
+    "href": "about.html#where-we-come-from.",
+    "title": "About.",
+    "section": "Where we come from.",
+    "text": "Where we come from.\ntada.science builds on two decades of open-source software development, particularly within the R ecosystem.\nFrom connecting R and C++ with Rcpp, to shaping the tidyverse with dplyr, working on Apache Arrow and RStudio, and more recently bringing new capabilities to R in Jupyter, a common thread has been the desire to connect technologies and make them accessible.\ntada.science brings this experience to new challenges, new collaborations and new possibilities."
+  },
+  {
+    "objectID": "about.html#what-we-believe.",
+    "href": "about.html#what-we-believe.",
+    "title": "About.",
+    "section": "What we believe.",
+    "text": "What we believe.\n\n\nBuild bridges.\nLanguages, tools and communities have complementary strengths. Connecting them opens up possibilities that none of them could offer in isolation.\n\n\nMake complexity accessible.\nGood software engineering is not about avoiding complexity, but about designing abstractions that make it manageable.\n\n\nBuild in the open.\nOpen source is more than a development model. It is a way of sharing knowledge, challenging ideas and building collectively.\n\n\nLeave room for curiosity.\nNot everything needs to start with a specification. Experimentation, creativity and curiosity are essential ingredients of innovation."
+  },
+  {
+    "objectID": "about.html#behind-tada.science.",
+    "href": "about.html#behind-tada.science.",
+    "title": "About.",
+    "section": "Behind tada.science.",
+    "text": "Behind tada.science.\n\n\n\nRomain François\nFounder, software engineer and open-source developer.\nRomain has dedicated much of his professional career to developing the R ecosystem, with a particular interest in software architecture, language interoperability, developer experience and computational infrastructure.\nWith tada.science, he brings together software engineering, data science, consulting and open-source research and development.\nGitHub · Company GitHub"
+  },
+  {
+    "objectID": "about.html#whats-next",
+    "href": "about.html#whats-next",
+    "title": "About.",
+    "section": "What’s next?",
+    "text": "What’s next?\nThere is always something new to explore, something to improve, and something to build together.\nExplore our work · Read the blog · Let’s talk"
   },
   {
     "objectID": "posts/2024-03-02-february-2024/index.html",

@@ -215,3 +215,94 @@
     width: 100%;
     margin-inline: auto;
 }
+
+/* About page */
+
+/* Secondary pages */
+
+.tada-page-intro {
+    max-width: 850px;
+    padding: 1rem 0 2.5rem;
+    font-size: 1.15rem;
+    line-height: 1.75;
+}
+
+.tada-page-intro .tada-tagline {
+    font-size: clamp(1.4rem, 2.5vw, 1.8rem);
+    margin-bottom: 1.5rem;
+}
+
+.tada-about .quarto-title h1.title {
+    font-family: var(--tada-font-handwritten);
+    font-size: 2.75rem;
+    font-weight: normal;
+    margin-top: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+
+#title-block-header .title {
+    font-family: var(--tada-font-handwritten);
+    font-size: 2.5rem;
+    font-weight: normal;
+    margin-top: 1.5rem;
+}
+
+.tada-beliefs {
+    row-gap: 1.5rem;
+}
+
+.tada-beliefs > div {
+    padding-bottom: 0;
+}
+
+.tada-beliefs h3 {
+    font-family: var(--tada-font-handwritten);
+    font-size: 1.5rem;
+    font-weight: normal;
+}
+
+.tada-section > p {
+    max-width: 75ch;
+    line-height: 1.75;
+}
+
+.tada-page-intro {
+    max-width: 75ch;
+}
+
+/* Founder profile */
+
+.tada-founder {
+    display: grid;
+    grid-template-columns: 220px minmax(0, 1fr);
+    gap: 2.5rem;
+    align-items: start;
+}
+
+.tada-portrait {
+    width: 100%;
+    border-radius: 0.5rem;
+    display: block;
+}
+
+.tada-founder-bio h3 {
+    font-size: 1.75rem;
+    margin-top: 0;
+}
+
+.tada-founder-bio p {
+    line-height: 1.75;
+    max-width: 70ch;
+}
+
+@media (max-width: 767px) {
+    .tada-founder {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .tada-portrait {
+        max-width: 200px;
+    }
+}
