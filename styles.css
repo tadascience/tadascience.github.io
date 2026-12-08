@@ -1,1 +1,217 @@
-/* css styles */
+:root {
+    --tada-pink: #e99ab9;
+    --tada-grey: #444444;
+    --tada-border: #dedede;
+}
+
+.tada-accent {
+    color: var(--tada-pink);
+}
+
+.tada-hero {
+    padding: clamp(2.5rem, 5vw, 4rem) 0;
+    max-width: 900px;
+}
+
+.tada-hero h1 {
+    font-size: clamp(3.5rem, 9vw, 8rem);
+    font-weight: 400;
+    letter-spacing: -0.05em;
+    line-height: 1.1;
+}
+
+.tada-tagline {
+    font-size: clamp(1.5rem, 3vw, 2.25rem);
+    font-weight: 500;
+    margin-bottom: 1.5rem;
+}
+
+.tada-intro {
+    font-size: 1.2rem;
+    max-width: 650px;
+    line-height: 1.7;
+}
+
+.tada-section {
+    padding: 3rem 0;
+    border-top: 1px solid var(--tada-border);
+}
+
+.tada-section h2 {
+    font-size: 2rem;
+    font-weight: 650;
+    letter-spacing: -0.04em;
+    border-bottom: none;
+    margin-bottom: 2rem;
+}
+
+.tada-services h3 {
+    font-size: 1.5rem;
+    font-weight: 650;
+}
+
+.tada-project {
+    padding: 1.75rem;
+    border: 1px solid var(--tada-border);
+    border-radius: 0.5rem;
+}
+
+.tada-project-title {
+    display: block;
+    font-size: 1.5rem;
+    font-weight: 650;
+    margin-bottom: 1rem;
+}
+
+.tada-contact {
+    padding-bottom: 5rem;
+}
+
+.tada-hex {
+    color: var(--tada-pink);
+    display: inline-block;
+    font-size: 0.85em;
+    margin: 0 0.04em;
+}
+
+.tada-actions > p {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1.5rem;
+    margin: 0;
+}
+
+.tada-button {
+    display: inline-block;
+    background: var(--tada-grey);
+    color: white;
+    padding: 0.75rem 1.5rem;
+    border-radius: 0.3rem;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.tada-button:hover {
+    background: var(--tada-pink);
+    color: var(--tada-grey);
+}
+
+.tada-link {
+    color: var(--tada-grey);
+    text-decoration: underline;
+    text-underline-offset: 0.25em;
+}
+
+:root {
+    --tada-font-handwritten:
+        "Chalkduster",
+        "Segoe Print",
+        sans-serif;
+}
+
+.tada-tagline,
+.tada-section h2,
+.tada-services h3 {
+    font-family: var(--tada-font-handwritten);
+    font-weight: normal;
+    letter-spacing: normal;
+}
+
+.tada-tagline {
+    font-size: clamp(1.5rem, 3vw, 2.25rem);
+}
+
+.tada-section h2 {
+    font-size: 1.8rem;
+}
+
+.tada-services h3 {
+    font-size: 1.4rem;
+}
+
+/* Navigation */
+
+#quarto-header {
+    border-top: 3px solid var(--tada-pink);
+    border-bottom: 1px solid var(--tada-border);
+}
+
+.navbar {
+    padding: 1rem 0;
+    box-shadow: none;
+}
+
+.navbar > .container-fluid {
+    max-width: 1440px;
+    padding-inline: clamp(1.25rem, 4vw, 4rem);
+}
+
+.navbar-title {
+    font-size: 1.65rem;
+    font-weight: 400;
+    letter-spacing: -0.05em;
+}
+
+.tada-nav-hex {
+    color: var(--tada-pink);
+    display: inline-block;
+    font-size: 0.85em;
+    margin: 0 0.04em;
+}
+
+.navbar-nav {
+    align-items: center;
+    gap: 1rem;
+}
+
+.navbar .nav-link {
+    font-size: 1rem;
+    font-weight: 500;
+    transition: color 150ms ease;
+}
+
+.navbar .nav-link:hover {
+    color: #a64e76;
+}
+
+/* Contact button */
+
+.navbar .nav-link[href$="#contact"] {
+    background: var(--tada-grey);
+    color: white;
+    padding: 0.55rem 1.25rem;
+    border-radius: 0.3rem;
+}
+
+.navbar .nav-link[href$="#contact"]:hover {
+    background: var(--tada-pink);
+    color: var(--tada-grey);
+}
+
+/* Mobile navigation */
+
+@media (max-width: 991.98px) {
+    .navbar-nav {
+        align-items: flex-start;
+        gap: 0.5rem;
+    }
+
+    .navbar-collapse {
+        padding-top: 1rem;
+    }
+}
+
+/* Anchor navigation */
+
+#services,
+#projects,
+#contact {
+    scroll-margin-top: 100px;
+}
+
+.tada-home main.content {
+    max-width: 1200px;
+    width: 100%;
+    margin-inline: auto;
+}
