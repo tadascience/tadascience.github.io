@@ -16,6 +16,9 @@ jobs:
 
       - name: Set up Quarto
         uses: quarto-dev/quarto-actions/setup@v2
+        with:
+          # Keep in sync with check.yml.
+          version: 1.11.9
 
       - name: Render and Publish
         uses: quarto-dev/quarto-actions/publish@v2
