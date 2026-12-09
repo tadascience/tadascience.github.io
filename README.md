@@ -57,7 +57,8 @@ Preserve existing article URLs when editing published content.
 The website is automatically rendered and published by GitHub
 Actions on pushes to `main`.
 
-The publishing workflow can also be triggered manually.
+The publishing workflow can also be triggered manually, from
+`main` only. Deployments run one at a time, in order.
 
 Pull requests are rendered by a separate, read-only workflow
 that never publishes. The rendered website is attached to the
