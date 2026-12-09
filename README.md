@@ -59,6 +59,12 @@ Actions on pushes to `main`.
 
 The publishing workflow can also be triggered manually.
 
+Pull requests are rendered by a separate, read-only workflow
+that never publishes. The rendered website is attached to the
+workflow run as an artifact for review.
+
+Both workflows pin the same Quarto version. Update them together.
+
 Rendered content is deployed to the `gh-pages` branch and
 served at https://tada.science.
 
