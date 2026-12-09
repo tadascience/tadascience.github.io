@@ -1,5 +1,96 @@
 [
   {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "tada⬢science",
+    "section": "",
+    "text": "Add wow to data science.\n\n\nSoftware engineering, consulting and open-source development.\nDeep expertise in R. A passion for building, connecting and expanding ecosystems.\n\n\nWork with tada Explore our work"
+  },
+  {
+    "objectID": "index.html#what-we-do.",
+    "href": "index.html#what-we-do.",
+    "title": "tada⬢science",
+    "section": "What we do.",
+    "text": "What we do.\n\n\nEngineer.\nSoftware engineering for data science.\nPackages, applications, computational foundations and developer tools.\n\n\nEmpower.\nConsulting, training, coaching and hands-on dev days.\nWork together, learn together, build together.\n\n\nExplore.\nOpen-source research and development.\nConnecting ecosystems and exploring new possibilities for data science."
+  },
+  {
+    "objectID": "index.html#what-were-building.",
+    "href": "index.html#what-were-building.",
+    "title": "tada⬢science",
+    "section": "What we’re building.",
+    "text": "What we’re building.\n\n\nR in Jupyter\nAdvancing the R experience in Jupyter through kernel architecture, interactive widgets and ecosystem integration.\nExplore xeus-r →\n\n\ntada/shi\nA C++20 foundation for R interoperability, combining expressive APIs, explicit semantics and efficient abstractions.\nExplore shi →"
+  },
+  {
+    "objectID": "index.html#from-the-tadaverse.",
+    "href": "index.html#from-the-tadaverse.",
+    "title": "tada⬢science",
+    "section": "From the tadaverse.",
+    "text": "From the tadaverse.\nIdeas, discoveries, experiments and technical explorations.\nRead the blog →"
+  },
+  {
+    "objectID": "index.html#lets-build-something.",
+    "href": "index.html#lets-build-something.",
+    "title": "tada⬢science",
+    "section": "Let’s build something.",
+    "text": "Let’s build something.\nHave a challenging software engineering or data science problem? Interested in collaborating on open-source development?\nGet in touch →"
+  },
+  {
+    "objectID": "posts.html",
+    "href": "posts.html",
+    "title": "Blog",
+    "section": "",
+    "text": "February 2024\n\n\n\nwrapup\n\n\n\n\n📆 february 2024 tada⬢ science wrap up 🎉\n\n\n\n\n\n\nMar 2, 2024\n\n\nRomain François\n\n\n\n\n\n\n\n\n\n\n\n\n🔗 link\n\n\n\nR\n\npackage\n\nlink\n\n\n\n\nlink is a simple R 📦 that makes it easier to include links to packages pkgdown pages\n\n\n\n\n\n\nFeb 26, 2024\n\n\nRomain François\n\n\n\n\n\n\n\n\n\n\n\n\n🥩 raw strings 🧶\n\n\n\nR\n\nstring\n\nfacepalm\n\n\n\n\n\n\n\n\n\n\n\nFeb 17, 2024\n\n\nRomain François\n\n\n\n\n\n\n\n\n\n\n\n\n🧢 httr2::req_perform_stream(round = ) ⚾️\n\n\n\npackage\n\nhttr2\n\nR\n\nemoji\n\n\n\n\n\n\n\n\n\n\n\nFeb 15, 2024\n\n\nRomain François\n\n\n\n\n\n\n\n\n\n\n\n\n🌹 Spread the 💜 for R 📦 with valentine::roses()\n\n\n\npackage\n\nvalentine\n\npoetry\n\nai\n\nlove\n\n\n\n\nvalentine is a small R packages that uses ChatGPT via the openai package to generate roses are red … poetry about R packages.\n\n\n\n\n\n\nFeb 14, 2024\n\n\nRomain François\n\n\n\n\n\n\n\n\n\n\n\n\n📦 react\n\n\n\npackage\n\nreact\n\nshiny\n\n\n\n\nreact is a tiny package that intends to help with shiny reactivity\n\n\n\n\n\n\nFeb 9, 2024\n\n\nRomain François\n\n\n\n\n\n\n\n\n\n\n\n\nsnitch\n\n\n\nR\n\nsnitch\n\n\n\n\nThe experimental snitch 📦 spies on functions and packages. The name and logo are inspired from the Harry Potter world.\n\n\n\n\n\n\nFeb 4, 2024\n\n\nRomain François\n\n\n\n\n\n\n\n\n\n\n\n\ntada::verse() poetry\n\n\n\nR\n\nai\n\npoetry\n\ntada\n\n\n\n\nThe tada::verse() function writes poetry️ 🦋 about your R package 📦.\n\n\n\n\n\n\nFeb 2, 2024\n\n\nRomain François\n\n\n\n\n\n\n\n\n\n\n\n\nJanuary 2024\n\n\n\nwrapup\n\n\n\n\n📆 wrapping up january 2024 at tada⬢science, this was a busy month 🎉\n\n\n\n\n\n\nJan 31, 2024\n\n\nRomain François\n\n\n\n\n\n\n\n\n\n\n\n\nWelcome to the tada⬢verse\n\n\n\ntada\n\npackage\n\nR\n\n\n\n\nThe tada⬢verse is a collection of 1 opinionated package for tada⬢science. Developed by the tada⬢science team of 😷 1, the tada⬢verse is built to flip and spin data 📊 into tada 🎉.\n\n\n\n\n\n\nJan 29, 2024\n\n\nRomain François\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "posts/2024-02-17-raw-strings/index.html",
+    "href": "posts/2024-02-17-raw-strings/index.html",
+    "title": "🥩 raw strings 🧶",
+    "section": "",
+    "text": "… 🤦‍♂️ so a few days ago, the valentine 📦 hit CRAN, and on the morning of feb 14, I was eager to post something using it on various socials.\nI had already posted about it a few days ago using typical examples, e.g. valentine::roses(\"dplyr\"), or valentine::roses(\"data.table\") … so I wanted to post something different. 💡 the package had arrived on CRAN so why not inception it and do valentine::roses(\"valentine\").\nObviously, the 🤖 does not know anything about an R package called valentine, which is the perfect use case for the hint= argument so can be used to add something to the prompt before it is sent to ChatGPT through the irudnyts/openai package.\nI later realised I made a mistake, and so I almost 🗑️ the post to do it again, but then I thought I would write this post instead in the off chance that someone can learn from my mistake.\nCan you spot it ?"
+  },
+  {
+    "objectID": "posts/2024-02-17-raw-strings/index.html#lets-talk-about-strings",
+    "href": "posts/2024-02-17-raw-strings/index.html#lets-talk-about-strings",
+    "title": "🥩 raw strings 🧶",
+    "section": "Let’s talk about strings",
+    "text": "Let’s talk about strings\nIn R, strings can contain \" and ' characters, the rules are simple. If you are inside a \" string, you can have a ' character, if you are inside a ' string, you can have a \" character without needing to escape them:\n\n\"hello 'world'\"\n\n[1] \"hello 'world'\"\n\n'bonjour \"monde\"'\n\n[1] \"bonjour \\\"monde\\\"\"\n\n\nAnd otherwise you need to escape them\n\n\"ciao \\\"mondo\\\"\"\n\n[1] \"ciao \\\"mondo\\\"\"\n\n'hola \\'mundo\\''\n\n[1] \"hola 'mundo'\""
+  },
+  {
+    "objectID": "posts/2024-02-17-raw-strings/index.html#raw-strings-attached",
+    "href": "posts/2024-02-17-raw-strings/index.html#raw-strings-attached",
+    "title": "🥩 raw strings 🧶",
+    "section": "raw strings attached",
+    "text": "raw strings attached\n🤢 escaping strings is a pain, so R 4.0.0 included raw strings, which you can learn more about in this article from Josiah Parry. Bonus points for the Seinfeld gif."
+  },
+  {
+    "objectID": "posts/2024-02-17-raw-strings/index.html#back-to-valentine-and",
+    "href": "posts/2024-02-17-raw-strings/index.html#back-to-valentine-and",
+    "title": "🥩 raw strings 🧶",
+    "section": "Back to valentine and 🤦‍♂️",
+    "text": "Back to valentine and 🤦‍♂️\nWe can then use raw strings to include a mix of single and double quotes, which is perfect for our use case here, because we can to augment the prompt valentine::roses() will compose with some information about what the package does.\n\n\n\n\n\n\nTip\n\n\n\nThe valentine package was released specially for this years’s valentine’s day, its description is: Uses ‘ChatGPT’ &lt;https://openai.com/&gt; to create poems about R packages. Currently contains the roses() function to make “roses are red, …” style poems and the prompt() function to only assemble the prompt without submitting it to ‘ChatGPT’.\n\n\nWe have a happy mix of double quotes “roses are red, …” and single quotes: ‘ChatGPT’ so we can use raw strings.\n\nhint &lt;- r\"( The valentine package was released specially for this years's valentine's day, its description is: Uses 'ChatGPT' &lt;https://openai.com/&gt; to create poems about R packages. Currently contains the roses() function to make \"roses are red, ...\" style poems and the prompt() function to only assemble the prompt without submitting it to 'ChatGPT'. )\"\nhint\n\n[1] \" The valentine package was released specially for this years's valentine's day, its description is: Uses 'ChatGPT' &lt;https://openai.com/&gt; to create poems about R packages. Currently contains the roses() function to make \\\"roses are red, ...\\\" style poems and the prompt() function to only assemble the prompt without submitting it to 'ChatGPT'. \"\n\n\nWe would just need to supply hint to the corresponding argument, i.e. valentine::roses(\"valentine\", hint = r\"( ... )\") except that instead 🤦‍♂️ I included \"valentine\" in the raw string.\nChatGPT did not care much, but had to work from a weird prompt:\n\nvalentine::prompt(r\"(valentine\", hint = \"The valentine package [...] it to 'ChatGPT'.))\")\n\nMake a 4 lines \"roses are red ...\" poem about the R package \"valentine\", hint = \"The valentine package [...] it to 'ChatGPT'.)\". Include a bunch of emojis. \n\n\ninstead of:\n\nvalentine::prompt(\"valentine\", hint = r\"(The valentine package [...] it to 'ChatGPT'.))\")\n\nMake a 4 lines \"roses are red ...\" poem about the R package \"valentine\". Include a bunch of emojis. The valentine package [...] it to 'ChatGPT'.)"
+  },
+  {
+    "objectID": "posts/2024-01-29-welcome-to-the-tadaverse/index.html",
+    "href": "posts/2024-01-29-welcome-to-the-tadaverse/index.html",
+    "title": "Welcome to the tada⬢verse",
+    "section": "",
+    "text": "This is the first article for the tada⬢science blog, so before we deep dive into changing the world, let’s have some fun 🛝.\nWhen I linkedined about the You & R upcoming podcast 🎙️ back in December, I shared some code on the survey with potential guests.\n\n\n\n\n\n… but as I’m getting ready to launch 🚀 soon - more on that shortly 🕥 🕥 🕗 🕔 - I wanted something a bit more fun, so I wrote the pkg_roulette() function this morning and giftwrapped 🎁 it up as the tada package that is on its way to CRAN. Over time, tada will get more tools and will serve as a host for all things tada⬢science.\n\nlibrary(tada)\n\n\n  🎉🎉                               🎉🎉\n  🎉🎉                               🎉🎉\n🎉🎉🎉🎉🎉🎉     🎉🎉🎉🎉🎉       🎉🎉🎉🎉🎉     🎉🎉🎉🎉🎉\n  🎉🎉                🎉🎉     🎉🎉   🎉🎉            🎉🎉\n  🎉🎉          🎉🎉🎉🎉🎉🎉   🎉🎉     🎉🎉   🎉🎉🎉🎉🎉🎉🎉\n  🎉🎉  🎉      🎉🎉     🎉🎉  🎉🎉     🎉🎉   🎉🎉      🎉🎉\n   🎉🎉🎉🎉      🎉🎉🎉🎉🎉     🎉🎉🎉🎉🎉🎉     🎉🎉🎉🎉🎉🎉\n\n\nThe pkg_roulette() gives you the time= and n= arguments to control how long the roulette runs and how many packages it shows. It goes increasingly slowly during that time. You can also control the colors it uses with the cols= argument. But you don’t need to, the defaults are fine.\n\ntada is on its way to CRAN, but you don’t need to wait, and you can start using it right now with:\n\npak::pak(\"tadascience/tada\")\n\n💡 You have ideas to improve it, awesome 👍 let’s chat about it on github, on linkedin, on X, on bluesky, on mastodon, on threads or however you usually get in touch.\n🦘 don’t go too far, I’ll be back in this blog."
+  },
+  {
+    "objectID": "posts/2024-02-26-link/index.html",
+    "href": "posts/2024-02-26-link/index.html",
+    "title": "🔗 link",
+    "section": "",
+    "text": "link  is a simple goofy R 📦 that makes it simple to include links to packages, e.g.   tidyverse ,   dplyr  and function calls   summarise()    ggplot()  in your .Rmd or .qmd files.\nThis works by setting the   knitr  text hook with   auto()  somewhere in your document. You can learn more about   knitr  hooks in the Writing knitr hooks article from Danielle Navarro’s Notes from a data witch blog.\n```{r}\n#| echo: false\nlink::auto(keep_braces = FALSE, keep_pkg_prefix = FALSE)\n```\nThe defaults keep_braces = TRUE and keep_pkg_prefix keeps the braces around the 📦 names and the package prefix in the calls. This is popular style but I don’t like it and find it too noisy.\n  link  is heavily based on   downlit  and especially   href_package()  and   autolink()  which do the actual work. We just go the extra mile and make this automatic by means of a   knitr  hook.\nThis very article uses   auto() , i.e. here is how it looks in rstudio:"
+  },
+  {
+    "objectID": "posts/2024-02-14-roses-are-red/index.html",
+    "href": "posts/2024-02-14-roses-are-red/index.html",
+    "title": "🌹 Spread the 💜 for R 📦 with valentine::roses()",
+    "section": "",
+    "text": "To get ready, at least in the R world 😝, for Valentine’s day, I’ve cooked a little R 📦 to spread the love by generating Roses are Red, … poems about packages using ChatGPT though the openai package.\nYou can install it with pak::pak(\"tadascience/valentine\") and perhaps it will be released to CRAN in time for Valentine’s day, it’s in the pipeline.\nIf you are not already set with an OPENAI_API_KEY, see you later in this article, otherwise let’s make some 🤖 poetry 🪶 📝\n\nvalentine::roses(\"tidyverse\")\n\n🌹 Roses are red, 📦\n✨ tidyverse is my love, 💕\n💡 It makes coding fun, 🤩\n🌈 With tidy data, I rise above! 📊\n\n\nYou can tweak the prompt that is sent with the hint= argument.\n\nvalentine::roses(\"lubridate\", hint = \"make it kinky\")\n\nRoses are red 🌹\nLubridate keeps time in your bed 🕒💤\nDate parsing and manipulation so fine 😍💃\nIt's the R package that sparks a kinky line! 🔥😉\n\n\nBefore you can use valentine::roses() you need to be setup with an API key you can get from OpenAI. Once you’re there, click the “Create new secret key”, name it whatever you like:\n\n\n\n\n\nAnd then copy the secret key.\n\n\n\n\n\n… and store it in your .Renviron file, e.g. by using usethis::edit_r_environ()\n\n\n\n\n\nRestart R, and 🦆\n\nvalentine::roses(\"data.table\")\n\nRoses are 🔴, \nData.table is 💪,\nEfficient and 🚀,\nIt's a 🎁 to me!"
+  },
+  {
     "objectID": "posts/2024-02-04-snitch/index.html",
     "href": "posts/2024-02-04-snitch/index.html",
     "title": "snitch",
@@ -7,11 +98,39 @@
     "text": "The snitch 📦 is one of those weekend experiments. In this particular case, it comes from I don’t know how to use base::trace() and I want a thing that tells me how a particular function is called, so I want to spy on a function.\nThe name and logo of the package might be because I’ve started to read the first Harry Potter book to my 6 years old daughter 🧙.\nDALL-E gave a decent logo once I removed explicit HP references 🤷‍♂️, i.e. “a small gold colored spherical object with wings” instead of “the golden snitch”:\n\nCan you make an hexagon logo for an R package called snitch, inspired by a small gold colored spherical object with wings. The package goal is to spy on function calls.\n\nAnyway 🤖, let’s dive in, you can install it with pak::pak(\"tadascience/snitch\") I’m not sure at this point this will make its way to CRAN.\nThe package has snitch::fun() to spy on a function … (I don’t know how to get the colors in quarto so let’s go with a screenshot). You first get a rule with breadcrumbs of functions that are spyed on, and then their arguments, courtesy of ls.str() :\n\n\n\n\n\n… and snitch::pkg() to spy on functions from a package.\n\nsuppressPackageStartupMessages(library(dplyr))\nsnitch::pkg(\"dplyr\", pattern = \"^summarise_\")\n\nmtcars %&gt;%\n  summarise(mean = mean(disp), n = n())\n\n── summarise_cols ──────────────────────────────────────────────────────────────\n   by : List of 3\n    $ type : chr \"ungrouped\"\n    $ names: chr(0) \n    $ data : tibble [1 × 1] (S3: tbl_df/tbl/data.frame)\n   data : 'data.frame': 32 obs. of  11 variables:\n    $ mpg : num  21 21 22.8 21.4 18.7 18.1 14.3 24.4 22.8 19.2 ...\n    $ cyl : num  6 6 4 6 8 6 8 4 4 6 ...\n    $ disp: num  160 160 108 258 360 ...\n    $ hp  : num  110 110 93 110 175 105 245 62 95 123 ...\n    $ drat: num  3.9 3.9 3.85 3.08 3.15 2.76 3.21 3.69 3.92 3.92 ...\n    $ wt  : num  2.62 2.88 2.32 3.21 3.44 ...\n    $ qsec: num  16.5 17 18.6 19.4 17 ...\n    $ vs  : num  0 0 1 1 0 1 0 1 1 1 ...\n    $ am  : num  1 1 1 0 0 0 0 0 0 0 ...\n    $ gear: num  4 4 4 3 3 3 3 4 4 4 ...\n    $ carb: num  4 4 1 1 2 1 4 2 2 4 ...\n   dots : List of 2\n    $ mean: language ~mean(disp)\n    $ n   : language ~n()\n   error_call : &lt;environment: 0x107937698&gt; \n   verb :  chr \"summarise\"\n── summarise_cols ⬢ FUN ────────────────────────────────────────────────────────\n   mask : Classes 'DataMask', 'R6' &lt;DataMask&gt;\n     Public:\n       add_one: function (name, chunks, result) \n       clone: function (deep = FALSE) \n       current_cols: function (vars) \n       current_key: function () \n       current_non_group_vars: function () \n       current_rows: function () \n       current_vars: function () \n       eval_all: function (quo) \n       eval_all_filter: function (quos, env_filter) \n       eval_all_mutate: function (quo) \n       eval_all_summarise: function (quo) \n       forget: function () \n       get_current_data: function (groups = TRUE) \n       get_current_group_id: function () \n       get_current_group_id_mutable: function () \n       get_current_group_size: function () \n       get_current_group_size_mutable: function () \n       get_keys: function () \n       get_rlang_mask: function () \n       get_rows: function () \n       get_size: function () \n       get_used: function () \n       initialize: function (data, by, verb, error_call) \n       is_grouped: function () \n       is_rowwise: function () \n       pick_current: function (vars) \n       remove: function (name) \n       resolve: function (name) \n       set_current_group: function (group) \n       unused_vars: function () \n     Private:\n       by_names: \n       chops: environment\n       current_data: list\n       env_current_group_info: environment\n       env_mask_bindings: environment\n       grouped: FALSE\n       keys: tbl_df, tbl, data.frame\n       rows: vctrs_list_of, vctrs_vctr, list\n       rowwise: FALSE\n       size: 32\n       verb: summarise \n   quo :  language ~mean(disp)\n── summarise_cols ⬢ FUN ────────────────────────────────────────────────────────\n   mask : Classes 'DataMask', 'R6' &lt;DataMask&gt;\n     Public:\n       add_one: function (name, chunks, result) \n       clone: function (deep = FALSE) \n       current_cols: function (vars) \n       current_key: function () \n       current_non_group_vars: function () \n       current_rows: function () \n       current_vars: function () \n       eval_all: function (quo) \n       eval_all_filter: function (quos, env_filter) \n       eval_all_mutate: function (quo) \n       eval_all_summarise: function (quo) \n       forget: function () \n       get_current_data: function (groups = TRUE) \n       get_current_group_id: function () \n       get_current_group_id_mutable: function () \n       get_current_group_size: function () \n       get_current_group_size_mutable: function () \n       get_keys: function () \n       get_rlang_mask: function () \n       get_rows: function () \n       get_size: function () \n       get_used: function () \n       initialize: function (data, by, verb, error_call) \n       is_grouped: function () \n       is_rowwise: function () \n       pick_current: function (vars) \n       remove: function (name) \n       resolve: function (name) \n       set_current_group: function (group) \n       unused_vars: function () \n     Private:\n       by_names: \n       chops: environment\n       current_data: list\n       env_current_group_info: environment\n       env_mask_bindings: environment\n       grouped: FALSE\n       keys: tbl_df, tbl, data.frame\n       rows: vctrs_list_of, vctrs_vctr, list\n       rowwise: FALSE\n       size: 32\n       verb: summarise \n   quo :  language ~n()\n── summarise_build ─────────────────────────────────────────────────────────────\n   by : List of 3\n    $ type : chr \"ungrouped\"\n    $ names: chr(0) \n    $ data : tibble [1 × 1] (S3: tbl_df/tbl/data.frame)\n   cols : List of 3\n    $ new    :List of 2\n    $ sizes  : int 1\n    $ all_one: logi TRUE\n\n\n      mean  n\n1 230.7219 32\n\n\nIs it useful, I don’t know, but I like it, and I prefer typing snitch::fun() than remembering how to use trace()."
   },
   {
-    "objectID": "posts/2024-02-02-tada-verse-poems/index.html",
-    "href": "posts/2024-02-02-tada-verse-poems/index.html",
-    "title": "tada::verse() poetry",
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About.",
     "section": "",
-    "text": "I just received the Thanks, on its way to CRAN email 📧 about the tada package 🎉, so it’s a good time for a celebration, and what better way to celebrate than with a dash of poetry.\nThe @dev version gains a verse() function to write poetry about R packages, thanks for the heavy lifting of the mlverse/chattr 📦. We try to maintain a @main branch that could be released at any time, and chattr is not yet released. We hope it will be for the spring 🌤️ release of tada, but it will be for the meantime available in the @dev branch.\n\n\n\n\n\n── chattr \n\n\n• Provider: Open AI - Chat Completions\n\n\n• Path/URL: https://api.openai.com/v1/chat/completions\n\n\n• Model: gpt-3.5-turbo\n\n\nSo let’s dive right in and do some ggplot2 poetry 🪶\n\n\n\n\n\nFor additional fun, we can write some poetry about a random package we discover with tada::pkg_roulette()\n\ntada::pkg_roulette() |&gt; tada::verse()"
+    "text": "Serious about software. Curious about everything else.\n\ntada.science is an independent software engineering and data science company, founded in 2024 by Romain François.\nWe build software, connect ecosystems and help people do more with data."
+  },
+  {
+    "objectID": "about.html#where-we-come-from.",
+    "href": "about.html#where-we-come-from.",
+    "title": "About.",
+    "section": "Where we come from.",
+    "text": "Where we come from.\ntada.science builds on two decades of open-source software development, particularly within the R ecosystem.\nFrom connecting R and C++ with Rcpp, to shaping the tidyverse with dplyr, working on Apache Arrow and RStudio, and more recently bringing new capabilities to R in Jupyter, a common thread has been the desire to connect technologies and make them accessible.\ntada.science brings this experience to new challenges, new collaborations and new possibilities."
+  },
+  {
+    "objectID": "about.html#what-we-believe.",
+    "href": "about.html#what-we-believe.",
+    "title": "About.",
+    "section": "What we believe.",
+    "text": "What we believe.\n\n\nBuild bridges.\nLanguages, tools and communities have complementary strengths. Connecting them opens up possibilities that none of them could offer in isolation.\n\n\nMake complexity accessible.\nGood software engineering is not about avoiding complexity, but about designing abstractions that make it manageable.\n\n\nBuild in the open.\nOpen source is more than a development model. It is a way of sharing knowledge, challenging ideas and building collectively.\n\n\nLeave room for curiosity.\nNot everything needs to start with a specification. Experimentation, creativity and curiosity are essential ingredients of innovation."
+  },
+  {
+    "objectID": "about.html#behind-tada.science.",
+    "href": "about.html#behind-tada.science.",
+    "title": "About.",
+    "section": "Behind tada.science.",
+    "text": "Behind tada.science.\n\n\n\nRomain François\nFounder, software engineer and open-source developer.\nRomain has dedicated much of his professional career to developing the R ecosystem, with a particular interest in software architecture, language interoperability, developer experience and computational infrastructure.\nWith tada.science, he brings together software engineering, data science, consulting and open-source research and development.\nGitHub · Company GitHub"
+  },
+  {
+    "objectID": "about.html#whats-next",
+    "href": "about.html#whats-next",
+    "title": "About.",
+    "section": "What’s next?",
+    "text": "What’s next?\nThere is always something new to explore, something to improve, and something to build together.\nExplore our work · Read the blog · Let’s talk"
   },
   {
     "objectID": "posts/2024-03-02-february-2024/index.html",
@@ -56,214 +175,11 @@
     "text": "To be continued\nThat’s a wrap for this wrapup, March will look different for tada ⬢ science, but the dedication to R is intact."
   },
   {
-    "objectID": "posts/2024-02-26-link/index.html",
-    "href": "posts/2024-02-26-link/index.html",
-    "title": "🔗 link",
+    "objectID": "posts/2024-02-02-tada-verse-poems/index.html",
+    "href": "posts/2024-02-02-tada-verse-poems/index.html",
+    "title": "tada::verse() poetry",
     "section": "",
-    "text": "link  is a simple goofy R 📦 that makes it simple to include links to packages, e.g.   tidyverse ,   dplyr  and function calls   summarise()    ggplot()  in your .Rmd or .qmd files.\nThis works by setting the   knitr  text hook with   auto()  somewhere in your document. You can learn more about   knitr  hooks in the Writing knitr hooks article from Danielle Navarro’s Notes from a data witch blog.\n```{r}\n#| echo: false\nlink::auto(keep_braces = FALSE, keep_pkg_prefix = FALSE)\n```\nThe defaults keep_braces = TRUE and keep_pkg_prefix keeps the braces around the 📦 names and the package prefix in the calls. This is popular style but I don’t like it and find it too noisy.\n  link  is heavily based on   downlit  and especially   href_package()  and   autolink()  which do the actual work. We just go the extra mile and make this automatic by means of a   knitr  hook.\nThis very article uses   auto() , i.e. here is how it looks in rstudio:"
-  },
-  {
-    "objectID": "posts/2024-02-17-raw-strings/index.html",
-    "href": "posts/2024-02-17-raw-strings/index.html",
-    "title": "🥩 raw strings 🧶",
-    "section": "",
-    "text": "… 🤦‍♂️ so a few days ago, the valentine 📦 hit CRAN, and on the morning of feb 14, I was eager to post something using it on various socials.\nI had already posted about it a few days ago using typical examples, e.g. valentine::roses(\"dplyr\"), or valentine::roses(\"data.table\") … so I wanted to post something different. 💡 the package had arrived on CRAN so why not inception it and do valentine::roses(\"valentine\").\nObviously, the 🤖 does not know anything about an R package called valentine, which is the perfect use case for the hint= argument so can be used to add something to the prompt before it is sent to ChatGPT through the irudnyts/openai package.\nI later realised I made a mistake, and so I almost 🗑️ the post to do it again, but then I thought I would write this post instead in the off chance that someone can learn from my mistake.\nCan you spot it ?"
-  },
-  {
-    "objectID": "posts/2024-02-17-raw-strings/index.html#lets-talk-about-strings",
-    "href": "posts/2024-02-17-raw-strings/index.html#lets-talk-about-strings",
-    "title": "🥩 raw strings 🧶",
-    "section": "Let’s talk about strings",
-    "text": "Let’s talk about strings\nIn R, strings can contain \" and ' characters, the rules are simple. If you are inside a \" string, you can have a ' character, if you are inside a ' string, you can have a \" character without needing to escape them:\n\n\"hello 'world'\"\n\n[1] \"hello 'world'\"\n\n'bonjour \"monde\"'\n\n[1] \"bonjour \\\"monde\\\"\"\n\n\nAnd otherwise you need to escape them\n\n\"ciao \\\"mondo\\\"\"\n\n[1] \"ciao \\\"mondo\\\"\"\n\n'hola \\'mundo\\''\n\n[1] \"hola 'mundo'\""
-  },
-  {
-    "objectID": "posts/2024-02-17-raw-strings/index.html#raw-strings-attached",
-    "href": "posts/2024-02-17-raw-strings/index.html#raw-strings-attached",
-    "title": "🥩 raw strings 🧶",
-    "section": "raw strings attached",
-    "text": "raw strings attached\n🤢 escaping strings is a pain, so R 4.0.0 included raw strings, which you can learn more about in this article from Josiah Parry. Bonus points for the Seinfeld gif."
-  },
-  {
-    "objectID": "posts/2024-02-17-raw-strings/index.html#back-to-valentine-and",
-    "href": "posts/2024-02-17-raw-strings/index.html#back-to-valentine-and",
-    "title": "🥩 raw strings 🧶",
-    "section": "Back to valentine and 🤦‍♂️",
-    "text": "Back to valentine and 🤦‍♂️\nWe can then use raw strings to include a mix of single and double quotes, which is perfect for our use case here, because we can to augment the prompt valentine::roses() will compose with some information about what the package does.\n\n\n\n\n\n\nTip\n\n\n\nThe valentine package was released specially for this years’s valentine’s day, its description is: Uses ‘ChatGPT’ &lt;https://openai.com/&gt; to create poems about R packages. Currently contains the roses() function to make “roses are red, …” style poems and the prompt() function to only assemble the prompt without submitting it to ‘ChatGPT’.\n\n\nWe have a happy mix of double quotes “roses are red, …” and single quotes: ‘ChatGPT’ so we can use raw strings.\n\nhint &lt;- r\"( The valentine package was released specially for this years's valentine's day, its description is: Uses 'ChatGPT' &lt;https://openai.com/&gt; to create poems about R packages. Currently contains the roses() function to make \"roses are red, ...\" style poems and the prompt() function to only assemble the prompt without submitting it to 'ChatGPT'. )\"\nhint\n\n[1] \" The valentine package was released specially for this years's valentine's day, its description is: Uses 'ChatGPT' &lt;https://openai.com/&gt; to create poems about R packages. Currently contains the roses() function to make \\\"roses are red, ...\\\" style poems and the prompt() function to only assemble the prompt without submitting it to 'ChatGPT'. \"\n\n\nWe would just need to supply hint to the corresponding argument, i.e. valentine::roses(\"valentine\", hint = r\"( ... )\") except that instead 🤦‍♂️ I included \"valentine\" in the raw string.\nChatGPT did not care much, but had to work from a weird prompt:\n\nvalentine::prompt(r\"(valentine\", hint = \"The valentine package [...] it to 'ChatGPT'.))\")\n\nMake a 4 lines \"roses are red ...\" poem about the R package \"valentine\", hint = \"The valentine package [...] it to 'ChatGPT'.)\". Include a bunch of emojis. \n\n\ninstead of:\n\nvalentine::prompt(\"valentine\", hint = r\"(The valentine package [...] it to 'ChatGPT'.))\")\n\nMake a 4 lines \"roses are red ...\" poem about the R package \"valentine\". Include a bunch of emojis. The valentine package [...] it to 'ChatGPT'.)"
-  },
-  {
-    "objectID": "EDITORIAL.html",
-    "href": "EDITORIAL.html",
-    "title": "Editorial guidelines",
-    "section": "",
-    "text": "The tada.science blog is a space for technical exploration, knowledge sharing and open-source advocacy.\nIt also demonstrates the expertise and capabilities of tada.science to prospective clients, collaborators and funding partners.\nDemonstrate expertise rather than claim it.\n\n\n\nFrom tidy to tada.\nThe editorial voice should be:\n\nTechnically precise.\nCurious and exploratory.\nPlayful without being superficial.\nOpinionated without being dogmatic.\nAccessible without oversimplifying.\nPersonal without being self-promotional.\n\nHumor, wordplay and cultural references are welcome when they contribute to the narrative.\nAvoid generic marketing language, unnecessary superlatives, and artificial enthusiasm.\n\n\n\n\n\nR internals, packages, language design, programming interfaces, and the evolution of the R ecosystem.\n\n\n\nInteroperability, computational foundations, C++20, cpp11 and tada/shi.\n\n\n\nKernel architecture, interactive computing, widgets, htmlwidgets, notebooks and ecosystem integration.\n\n\n\nArchitecture, testing, reproducibility, development tools, developer experience and engineering practices.\n\n\n\nExperiments, packages, creative projects and announcements from tada.science.\n\n\n\nCommunity, collaboration, sustainability, funding and the economics of open-source development.\n\n\n\n\nNot every article needs to be a comprehensive tutorial.\nPossible formats include:\n\nTechnical deep dives.\nShort discoveries and programming techniques.\nTutorials and reproducible examples.\nArchitecture and design discussions.\nDevelopment diaries.\nProject announcements.\nEssays and perspectives.\nRetrospectives.\n\nChoose the format and length that best serve the subject.\n\n\n\n\nPrefer runnable, reproducible examples.\nExplain the motivation behind technical decisions.\nDistinguish proposals from implemented capabilities.\nAcknowledge limitations and unresolved questions.\nLink to relevant source code, issues and pull requests.\nCredit contributors and prior work.\nSupport performance claims with reproducible evidence.\n\nAn article may describe unfinished work, provided its exploratory status is made explicit.\n\n\n\nEnglish is the default publication language.\nUse first person when describing personal experience, observations or opinions.\nUse the company voice when discussing tada.science services, commitments or collective work.\nDo not force a commercial message into every article. When relevant, provide a natural connection to consulting, collaboration or funding opportunities.\n\n\n\nEach article lives in:\nposts/YYYY-MM-DD-slug/index.qmd\nUse meaningful, stable URL slugs.\nInclude appropriate Quarto metadata:\n\nTitle\nAuthor\nPublication date\nDescription\nCategories\nPreview image, when appropriate\n\nKeep article-specific assets alongside the article.\nPreserve published URLs and avoid silently rewriting history. Document substantial corrections when appropriate.\n\n\n\nTrack substantial article ideas in the tada.science GitHub project using:\nWorkstream=Blog\nKind=Content\nAn article can progress through:\n\nIdea\nExploration\nDraft\nTechnical validation\nEditorial review\nPublication\nDistribution\n\nHuman approval is required before publication.\n\n\n\nThe website is the canonical publication location.\nLinkedIn and other platforms can be used to distribute adapted versions, excerpts and announcements.\nAdapt the content to the audience and medium rather than automatically reproducing the entire article.\n\n\n\nTechnical content should contribute to a sustainable open-source practice.\nWhere appropriate, acknowledge funding, explain ongoing development needs and invite collaboration.\nThe blog should help create opportunities for doing more meaningful technical work, without compromising its editorial independence."
-  },
-  {
-    "objectID": "EDITORIAL.html#purpose",
-    "href": "EDITORIAL.html#purpose",
-    "title": "Editorial guidelines",
-    "section": "",
-    "text": "The tada.science blog is a space for technical exploration, knowledge sharing and open-source advocacy.\nIt also demonstrates the expertise and capabilities of tada.science to prospective clients, collaborators and funding partners.\nDemonstrate expertise rather than claim it."
-  },
-  {
-    "objectID": "EDITORIAL.html#editorial-identity",
-    "href": "EDITORIAL.html#editorial-identity",
-    "title": "Editorial guidelines",
-    "section": "",
-    "text": "From tidy to tada.\nThe editorial voice should be:\n\nTechnically precise.\nCurious and exploratory.\nPlayful without being superficial.\nOpinionated without being dogmatic.\nAccessible without oversimplifying.\nPersonal without being self-promotional.\n\nHumor, wordplay and cultural references are welcome when they contribute to the narrative.\nAvoid generic marketing language, unnecessary superlatives, and artificial enthusiasm."
-  },
-  {
-    "objectID": "EDITORIAL.html#editorial-themes",
-    "href": "EDITORIAL.html#editorial-themes",
-    "title": "Editorial guidelines",
-    "section": "",
-    "text": "R internals, packages, language design, programming interfaces, and the evolution of the R ecosystem.\n\n\n\nInteroperability, computational foundations, C++20, cpp11 and tada/shi.\n\n\n\nKernel architecture, interactive computing, widgets, htmlwidgets, notebooks and ecosystem integration.\n\n\n\nArchitecture, testing, reproducibility, development tools, developer experience and engineering practices.\n\n\n\nExperiments, packages, creative projects and announcements from tada.science.\n\n\n\nCommunity, collaboration, sustainability, funding and the economics of open-source development."
-  },
-  {
-    "objectID": "EDITORIAL.html#article-formats",
-    "href": "EDITORIAL.html#article-formats",
-    "title": "Editorial guidelines",
-    "section": "",
-    "text": "Not every article needs to be a comprehensive tutorial.\nPossible formats include:\n\nTechnical deep dives.\nShort discoveries and programming techniques.\nTutorials and reproducible examples.\nArchitecture and design discussions.\nDevelopment diaries.\nProject announcements.\nEssays and perspectives.\nRetrospectives.\n\nChoose the format and length that best serve the subject."
-  },
-  {
-    "objectID": "EDITORIAL.html#technical-standards",
-    "href": "EDITORIAL.html#technical-standards",
-    "title": "Editorial guidelines",
-    "section": "",
-    "text": "Prefer runnable, reproducible examples.\nExplain the motivation behind technical decisions.\nDistinguish proposals from implemented capabilities.\nAcknowledge limitations and unresolved questions.\nLink to relevant source code, issues and pull requests.\nCredit contributors and prior work.\nSupport performance claims with reproducible evidence.\n\nAn article may describe unfinished work, provided its exploratory status is made explicit."
-  },
-  {
-    "objectID": "EDITORIAL.html#writing-conventions",
-    "href": "EDITORIAL.html#writing-conventions",
-    "title": "Editorial guidelines",
-    "section": "",
-    "text": "English is the default publication language.\nUse first person when describing personal experience, observations or opinions.\nUse the company voice when discussing tada.science services, commitments or collective work.\nDo not force a commercial message into every article. When relevant, provide a natural connection to consulting, collaboration or funding opportunities."
-  },
-  {
-    "objectID": "EDITORIAL.html#article-structure",
-    "href": "EDITORIAL.html#article-structure",
-    "title": "Editorial guidelines",
-    "section": "",
-    "text": "Each article lives in:\nposts/YYYY-MM-DD-slug/index.qmd\nUse meaningful, stable URL slugs.\nInclude appropriate Quarto metadata:\n\nTitle\nAuthor\nPublication date\nDescription\nCategories\nPreview image, when appropriate\n\nKeep article-specific assets alongside the article.\nPreserve published URLs and avoid silently rewriting history. Document substantial corrections when appropriate."
-  },
-  {
-    "objectID": "EDITORIAL.html#editorial-workflow",
-    "href": "EDITORIAL.html#editorial-workflow",
-    "title": "Editorial guidelines",
-    "section": "",
-    "text": "Track substantial article ideas in the tada.science GitHub project using:\nWorkstream=Blog\nKind=Content\nAn article can progress through:\n\nIdea\nExploration\nDraft\nTechnical validation\nEditorial review\nPublication\nDistribution\n\nHuman approval is required before publication."
-  },
-  {
-    "objectID": "EDITORIAL.html#distribution",
-    "href": "EDITORIAL.html#distribution",
-    "title": "Editorial guidelines",
-    "section": "",
-    "text": "The website is the canonical publication location.\nLinkedIn and other platforms can be used to distribute adapted versions, excerpts and announcements.\nAdapt the content to the audience and medium rather than automatically reproducing the entire article."
-  },
-  {
-    "objectID": "EDITORIAL.html#sustainability",
-    "href": "EDITORIAL.html#sustainability",
-    "title": "Editorial guidelines",
-    "section": "",
-    "text": "Technical content should contribute to a sustainable open-source practice.\nWhere appropriate, acknowledge funding, explain ongoing development needs and invite collaboration.\nThe blog should help create opportunities for doing more meaningful technical work, without compromising its editorial independence."
-  },
-  {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About.",
-    "section": "",
-    "text": "Serious about software. Curious about everything else.\n\ntada.science is an independent software engineering and data science company, founded in 2024 by Romain François.\nWe build software, connect ecosystems and help people do more with data."
-  },
-  {
-    "objectID": "about.html#where-we-come-from.",
-    "href": "about.html#where-we-come-from.",
-    "title": "About.",
-    "section": "Where we come from.",
-    "text": "Where we come from.\ntada.science builds on two decades of open-source software development, particularly within the R ecosystem.\nFrom connecting R and C++ with Rcpp, to shaping the tidyverse with dplyr, working on Apache Arrow and RStudio, and more recently bringing new capabilities to R in Jupyter, a common thread has been the desire to connect technologies and make them accessible.\ntada.science brings this experience to new challenges, new collaborations and new possibilities."
-  },
-  {
-    "objectID": "about.html#what-we-believe.",
-    "href": "about.html#what-we-believe.",
-    "title": "About.",
-    "section": "What we believe.",
-    "text": "What we believe.\n\n\nBuild bridges.\nLanguages, tools and communities have complementary strengths. Connecting them opens up possibilities that none of them could offer in isolation.\n\n\nMake complexity accessible.\nGood software engineering is not about avoiding complexity, but about designing abstractions that make it manageable.\n\n\nBuild in the open.\nOpen source is more than a development model. It is a way of sharing knowledge, challenging ideas and building collectively.\n\n\nLeave room for curiosity.\nNot everything needs to start with a specification. Experimentation, creativity and curiosity are essential ingredients of innovation."
-  },
-  {
-    "objectID": "about.html#behind-tada.science.",
-    "href": "about.html#behind-tada.science.",
-    "title": "About.",
-    "section": "Behind tada.science.",
-    "text": "Behind tada.science.\n\n\n\nRomain François\nFounder, software engineer and open-source developer.\nRomain has dedicated much of his professional career to developing the R ecosystem, with a particular interest in software architecture, language interoperability, developer experience and computational infrastructure.\nWith tada.science, he brings together software engineering, data science, consulting and open-source research and development.\nGitHub · Company GitHub"
-  },
-  {
-    "objectID": "about.html#whats-next",
-    "href": "about.html#whats-next",
-    "title": "About.",
-    "section": "What’s next?",
-    "text": "What’s next?\nThere is always something new to explore, something to improve, and something to build together.\nExplore our work · Read the blog · Let’s talk"
-  },
-  {
-    "objectID": "posts.html",
-    "href": "posts.html",
-    "title": "Blog",
-    "section": "",
-    "text": "February 2024\n\n\n\nwrapup\n\n\n\n\n📆 february 2024 tada⬢ science wrap up 🎉\n\n\n\n\n\n\nMar 2, 2024\n\n\nRomain François\n\n\n\n\n\n\n\n\n\n\n\n\n🔗 link\n\n\n\nR\n\npackage\n\nlink\n\n\n\n\nlink is a simple R 📦 that makes it easier to include links to packages pkgdown pages\n\n\n\n\n\n\nFeb 26, 2024\n\n\nRomain François\n\n\n\n\n\n\n\n\n\n\n\n\n🥩 raw strings 🧶\n\n\n\nR\n\nstring\n\nfacepalm\n\n\n\n\n\n\n\n\n\n\n\nFeb 17, 2024\n\n\nRomain François\n\n\n\n\n\n\n\n\n\n\n\n\n🧢 httr2::req_perform_stream(round = ) ⚾️\n\n\n\npackage\n\nhttr2\n\nR\n\nemoji\n\n\n\n\n\n\n\n\n\n\n\nFeb 15, 2024\n\n\nRomain François\n\n\n\n\n\n\n\n\n\n\n\n\n🌹 Spread the 💜 for R 📦 with valentine::roses()\n\n\n\npackage\n\nvalentine\n\npoetry\n\nai\n\nlove\n\n\n\n\nvalentine is a small R packages that uses ChatGPT via the openai package to generate roses are red … poetry about R packages.\n\n\n\n\n\n\nFeb 14, 2024\n\n\nRomain François\n\n\n\n\n\n\n\n\n\n\n\n\n📦 react\n\n\n\npackage\n\nreact\n\nshiny\n\n\n\n\nreact is a tiny package that intends to help with shiny reactivity\n\n\n\n\n\n\nFeb 9, 2024\n\n\nRomain François\n\n\n\n\n\n\n\n\n\n\n\n\nsnitch\n\n\n\nR\n\nsnitch\n\n\n\n\nThe experimental snitch 📦 spies on functions and packages. The name and logo are inspired from the Harry Potter world.\n\n\n\n\n\n\nFeb 4, 2024\n\n\nRomain François\n\n\n\n\n\n\n\n\n\n\n\n\ntada::verse() poetry\n\n\n\nR\n\nai\n\npoetry\n\ntada\n\n\n\n\nThe tada::verse() function writes poetry️ 🦋 about your R package 📦.\n\n\n\n\n\n\nFeb 2, 2024\n\n\nRomain François\n\n\n\n\n\n\n\n\n\n\n\n\nJanuary 2024\n\n\n\nwrapup\n\n\n\n\n📆 wrapping up january 2024 at tada⬢science, this was a busy month 🎉\n\n\n\n\n\n\nJan 31, 2024\n\n\nRomain François\n\n\n\n\n\n\n\n\n\n\n\n\nWelcome to the tada⬢verse\n\n\n\ntada\n\npackage\n\nR\n\n\n\n\nThe tada⬢verse is a collection of 1 opinionated package for tada⬢science. Developed by the tada⬢science team of 😷 1, the tada⬢verse is built to flip and spin data 📊 into tada 🎉.\n\n\n\n\n\n\nJan 29, 2024\n\n\nRomain François\n\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "tada⬢science",
-    "section": "",
-    "text": "Add wow to data science.\n\n\nSoftware engineering, consulting and open-source development.\nDeep expertise in R. A passion for building, connecting and expanding ecosystems.\n\n\nWork with tada Explore our work"
-  },
-  {
-    "objectID": "index.html#what-we-do.",
-    "href": "index.html#what-we-do.",
-    "title": "tada⬢science",
-    "section": "What we do.",
-    "text": "What we do.\n\n\nEngineer.\nSoftware engineering for data science.\nPackages, applications, computational foundations and developer tools.\n\n\nEmpower.\nConsulting, training, coaching and hands-on dev days.\nWork together, learn together, build together.\n\n\nExplore.\nOpen-source research and development.\nConnecting ecosystems and exploring new possibilities for data science."
-  },
-  {
-    "objectID": "index.html#what-were-building.",
-    "href": "index.html#what-were-building.",
-    "title": "tada⬢science",
-    "section": "What we’re building.",
-    "text": "What we’re building.\n\n\nR in Jupyter\nAdvancing the R experience in Jupyter through kernel architecture, interactive widgets and ecosystem integration.\nExplore xeus-r →\n\n\ntada/shi\nA C++20 foundation for R interoperability, combining expressive APIs, explicit semantics and efficient abstractions.\nExplore shi →"
-  },
-  {
-    "objectID": "index.html#from-the-tadaverse.",
-    "href": "index.html#from-the-tadaverse.",
-    "title": "tada⬢science",
-    "section": "From the tadaverse.",
-    "text": "From the tadaverse.\nIdeas, discoveries, experiments and technical explorations.\nRead the blog →"
-  },
-  {
-    "objectID": "index.html#lets-build-something.",
-    "href": "index.html#lets-build-something.",
-    "title": "tada⬢science",
-    "section": "Let’s build something.",
-    "text": "Let’s build something.\nHave a challenging software engineering or data science problem? Interested in collaborating on open-source development?\nGet in touch →"
-  },
-  {
-    "objectID": "posts/2024-02-14-roses-are-red/index.html",
-    "href": "posts/2024-02-14-roses-are-red/index.html",
-    "title": "🌹 Spread the 💜 for R 📦 with valentine::roses()",
-    "section": "",
-    "text": "To get ready, at least in the R world 😝, for Valentine’s day, I’ve cooked a little R 📦 to spread the love by generating Roses are Red, … poems about packages using ChatGPT though the openai package.\nYou can install it with pak::pak(\"tadascience/valentine\") and perhaps it will be released to CRAN in time for Valentine’s day, it’s in the pipeline.\nIf you are not already set with an OPENAI_API_KEY, see you later in this article, otherwise let’s make some 🤖 poetry 🪶 📝\n\nvalentine::roses(\"tidyverse\")\n\n🌹 Roses are red, 📦\n✨ tidyverse is my love, 💕\n💡 It makes coding fun, 🤩\n🌈 With tidy data, I rise above! 📊\n\n\nYou can tweak the prompt that is sent with the hint= argument.\n\nvalentine::roses(\"lubridate\", hint = \"make it kinky\")\n\nRoses are red 🌹\nLubridate keeps time in your bed 🕒💤\nDate parsing and manipulation so fine 😍💃\nIt's the R package that sparks a kinky line! 🔥😉\n\n\nBefore you can use valentine::roses() you need to be setup with an API key you can get from OpenAI. Once you’re there, click the “Create new secret key”, name it whatever you like:\n\n\n\n\n\nAnd then copy the secret key.\n\n\n\n\n\n… and store it in your .Renviron file, e.g. by using usethis::edit_r_environ()\n\n\n\n\n\nRestart R, and 🦆\n\nvalentine::roses(\"data.table\")\n\nRoses are 🔴, \nData.table is 💪,\nEfficient and 🚀,\nIt's a 🎁 to me!"
-  },
-  {
-    "objectID": "posts/2024-01-29-welcome-to-the-tadaverse/index.html",
-    "href": "posts/2024-01-29-welcome-to-the-tadaverse/index.html",
-    "title": "Welcome to the tada⬢verse",
-    "section": "",
-    "text": "This is the first article for the tada⬢science blog, so before we deep dive into changing the world, let’s have some fun 🛝.\nWhen I linkedined about the You & R upcoming podcast 🎙️ back in December, I shared some code on the survey with potential guests.\n\n\n\n\n\n… but as I’m getting ready to launch 🚀 soon - more on that shortly 🕥 🕥 🕗 🕔 - I wanted something a bit more fun, so I wrote the pkg_roulette() function this morning and giftwrapped 🎁 it up as the tada package that is on its way to CRAN. Over time, tada will get more tools and will serve as a host for all things tada⬢science.\n\nlibrary(tada)\n\n\n  🎉🎉                               🎉🎉\n  🎉🎉                               🎉🎉\n🎉🎉🎉🎉🎉🎉     🎉🎉🎉🎉🎉       🎉🎉🎉🎉🎉     🎉🎉🎉🎉🎉\n  🎉🎉                🎉🎉     🎉🎉   🎉🎉            🎉🎉\n  🎉🎉          🎉🎉🎉🎉🎉🎉   🎉🎉     🎉🎉   🎉🎉🎉🎉🎉🎉🎉\n  🎉🎉  🎉      🎉🎉     🎉🎉  🎉🎉     🎉🎉   🎉🎉      🎉🎉\n   🎉🎉🎉🎉      🎉🎉🎉🎉🎉     🎉🎉🎉🎉🎉🎉     🎉🎉🎉🎉🎉🎉\n\n\nThe pkg_roulette() gives you the time= and n= arguments to control how long the roulette runs and how many packages it shows. It goes increasingly slowly during that time. You can also control the colors it uses with the cols= argument. But you don’t need to, the defaults are fine.\n\ntada is on its way to CRAN, but you don’t need to wait, and you can start using it right now with:\n\npak::pak(\"tadascience/tada\")\n\n💡 You have ideas to improve it, awesome 👍 let’s chat about it on github, on linkedin, on X, on bluesky, on mastodon, on threads or however you usually get in touch.\n🦘 don’t go too far, I’ll be back in this blog."
-  },
-  {
-    "objectID": "posts/2024-02-09-react/index.html",
-    "href": "posts/2024-02-09-react/index.html",
-    "title": "📦 react",
-    "section": "",
-    "text": "I’ve had a few opportunities to do some shiny apps recently, and an old itch resurfaced, and so what I tend to do in those situations is make a package 📦, so let me introduce the react package. it’s on CRAN already, so you can get it the usual ways.\nPerhaps you are here because you believe this has something to do with React, and in that case I’m sorry to disappoint. However, please stay, I won’t use much of your time 🐇.\nTake this code for a simple shiny server function:\n\nserver &lt;- function(input, output) {\n\n  dataInput &lt;- reactive({\n    getSymbols(input$symb, src = \"yahoo\",\n               from = input$dates[1],\n               to = input$dates[2],\n               auto.assign = FALSE)\n  })\n\n  output$plot &lt;- renderPlot({\n    chartSeries(dataInput(), theme = chartTheme(\"white\"),\n                type = \"line\", log.scale = input$log, TA = NULL)\n  })\n\n}\n\nIt defines the dataInput reactive, and then uses it in the renderPlot(expr=) context by calling the function, i.e. dataInput() . The issue that I have with this is that one cannot distinguish easily between a call to a reactive expression, and a simple function call, e.g. a geom_point() call.\nThe react package is there to help with this insignificant problem. Given the same reactive, with this 📦 you can instead invoke it with one of these forms: react$dataInput , react[dataInput] or react[dataInput()] so that the server code becomes for example:\n\nserver &lt;- function(input, output) {\n\n  dataInput &lt;- reactive({\n    getSymbols(input$symb, src = \"yahoo\",\n               from = input$dates[1],\n               to = input$dates[2],\n               auto.assign = FALSE)\n  })\n\n  output$plot &lt;- renderPlot({\n    chartSeries(react$dataInput, theme = chartTheme(\"white\"),\n                type = \"line\", log.scale = input$log, TA = NULL)\n  })\n\n}\n\nWhat I like about this is that it makes inputs and reactive look more alike, and also makes it easier to search for reactive calls in your ide, etc …\nThe dev version also make react an identity function, so that you can have a 4th alternative: react(dataInput()) and here the idea is that you’d also wrap inputs, e.g. react(input$symb) for improved discoverability. This will, unless I realize it’s dumb 😵‍💫 be released in the spring 🌱 version of react"
+    "text": "I just received the Thanks, on its way to CRAN email 📧 about the tada package 🎉, so it’s a good time for a celebration, and what better way to celebrate than with a dash of poetry.\nThe @dev version gains a verse() function to write poetry about R packages, thanks for the heavy lifting of the mlverse/chattr 📦. We try to maintain a @main branch that could be released at any time, and chattr is not yet released. We hope it will be for the spring 🌤️ release of tada, but it will be for the meantime available in the @dev branch.\n\n\n\n\n\n── chattr \n\n\n• Provider: Open AI - Chat Completions\n\n\n• Path/URL: https://api.openai.com/v1/chat/completions\n\n\n• Model: gpt-3.5-turbo\n\n\nSo let’s dive right in and do some ggplot2 poetry 🪶\n\n\n\n\n\nFor additional fun, we can write some poetry about a random package we discover with tada::pkg_roulette()\n\ntada::pkg_roulette() |&gt; tada::verse()"
   },
   {
     "objectID": "posts/2024-02-15-httr2-req-perform-stream-round/index.html",
@@ -362,5 +278,89 @@
     "title": "January 2024",
     "section": "Reading",
     "text": "Reading\nI’m committed to step up my reading habits, because there are a lot more things I want to apply my curiosity too. Last month I read Learning To Scale with my reading partner. Thanks again Diane 👸 for the recommendation, and the book. Learning to Lead, Leading to Learn is next on my list on the same theme.\n\n\n\n\n\nAlso finished Unbroken: the Trauma response is never wrong on a totally different topic. The trauma tapes is one of my favourite podcasts and the book goes further.\nWhat Now, with Trevor Noah is an another one of my favourite podcasts, and the episode featuring Kerry Washington is what converted me to sign up to Audible. This is a fascinating story. Next on my Audible queue is Viola Davis’s Finding Me.\nOn the more technical front, I’ll go through C++20: the complete guide because there seems to be a lot of interesting new things happening in C++ 🤓🚀."
+  },
+  {
+    "objectID": "posts/2024-02-09-react/index.html",
+    "href": "posts/2024-02-09-react/index.html",
+    "title": "📦 react",
+    "section": "",
+    "text": "I’ve had a few opportunities to do some shiny apps recently, and an old itch resurfaced, and so what I tend to do in those situations is make a package 📦, so let me introduce the react package. it’s on CRAN already, so you can get it the usual ways.\nPerhaps you are here because you believe this has something to do with React, and in that case I’m sorry to disappoint. However, please stay, I won’t use much of your time 🐇.\nTake this code for a simple shiny server function:\n\nserver &lt;- function(input, output) {\n\n  dataInput &lt;- reactive({\n    getSymbols(input$symb, src = \"yahoo\",\n               from = input$dates[1],\n               to = input$dates[2],\n               auto.assign = FALSE)\n  })\n\n  output$plot &lt;- renderPlot({\n    chartSeries(dataInput(), theme = chartTheme(\"white\"),\n                type = \"line\", log.scale = input$log, TA = NULL)\n  })\n\n}\n\nIt defines the dataInput reactive, and then uses it in the renderPlot(expr=) context by calling the function, i.e. dataInput() . The issue that I have with this is that one cannot distinguish easily between a call to a reactive expression, and a simple function call, e.g. a geom_point() call.\nThe react package is there to help with this insignificant problem. Given the same reactive, with this 📦 you can instead invoke it with one of these forms: react$dataInput , react[dataInput] or react[dataInput()] so that the server code becomes for example:\n\nserver &lt;- function(input, output) {\n\n  dataInput &lt;- reactive({\n    getSymbols(input$symb, src = \"yahoo\",\n               from = input$dates[1],\n               to = input$dates[2],\n               auto.assign = FALSE)\n  })\n\n  output$plot &lt;- renderPlot({\n    chartSeries(react$dataInput, theme = chartTheme(\"white\"),\n                type = \"line\", log.scale = input$log, TA = NULL)\n  })\n\n}\n\nWhat I like about this is that it makes inputs and reactive look more alike, and also makes it easier to search for reactive calls in your ide, etc …\nThe dev version also make react an identity function, so that you can have a 4th alternative: react(dataInput()) and here the idea is that you’d also wrap inputs, e.g. react(input$symb) for improved discoverability. This will, unless I realize it’s dumb 😵‍💫 be released in the spring 🌱 version of react"
+  },
+  {
+    "objectID": "EDITORIAL.html",
+    "href": "EDITORIAL.html",
+    "title": "Editorial guidelines",
+    "section": "",
+    "text": "The tada.science blog is a space for technical exploration, knowledge sharing and open-source advocacy.\nIt also demonstrates the expertise and capabilities of tada.science to prospective clients, collaborators and funding partners.\nDemonstrate expertise rather than claim it.\n\n\n\nFrom tidy to tada.\nThe editorial voice should be:\n\nTechnically precise.\nCurious and exploratory.\nPlayful without being superficial.\nOpinionated without being dogmatic.\nAccessible without oversimplifying.\nPersonal without being self-promotional.\n\nHumor, wordplay and cultural references are welcome when they contribute to the narrative.\nAvoid generic marketing language, unnecessary superlatives, and artificial enthusiasm.\n\n\n\n\n\nR internals, packages, language design, programming interfaces, and the evolution of the R ecosystem.\n\n\n\nInteroperability, computational foundations, C++20, cpp11 and tada/shi.\n\n\n\nKernel architecture, interactive computing, widgets, htmlwidgets, notebooks and ecosystem integration.\n\n\n\nArchitecture, testing, reproducibility, development tools, developer experience and engineering practices.\n\n\n\nExperiments, packages, creative projects and announcements from tada.science.\n\n\n\nCommunity, collaboration, sustainability, funding and the economics of open-source development.\n\n\n\n\nNot every article needs to be a comprehensive tutorial.\nPossible formats include:\n\nTechnical deep dives.\nShort discoveries and programming techniques.\nTutorials and reproducible examples.\nArchitecture and design discussions.\nDevelopment diaries.\nProject announcements.\nEssays and perspectives.\nRetrospectives.\n\nChoose the format and length that best serve the subject.\n\n\n\n\nPrefer runnable, reproducible examples.\nExplain the motivation behind technical decisions.\nDistinguish proposals from implemented capabilities.\nAcknowledge limitations and unresolved questions.\nLink to relevant source code, issues and pull requests.\nCredit contributors and prior work.\nSupport performance claims with reproducible evidence.\n\nAn article may describe unfinished work, provided its exploratory status is made explicit.\n\n\n\nEnglish is the default publication language.\nUse first person when describing personal experience, observations or opinions.\nUse the company voice when discussing tada.science services, commitments or collective work.\nDo not force a commercial message into every article. When relevant, provide a natural connection to consulting, collaboration or funding opportunities.\n\n\n\nEach article lives in:\nposts/YYYY-MM-DD-slug/index.qmd\nUse meaningful, stable URL slugs.\nInclude appropriate Quarto metadata:\n\nTitle\nAuthor\nPublication date\nDescription\nCategories\nPreview image, when appropriate\n\nKeep article-specific assets alongside the article.\nPreserve published URLs and avoid silently rewriting history. Document substantial corrections when appropriate.\n\n\n\nTrack substantial article ideas in the tada.science GitHub project using:\nWorkstream=Blog\nKind=Content\nAn article can progress through:\n\nIdea\nExploration\nDraft\nTechnical validation\nEditorial review\nPublication\nDistribution\n\nHuman approval is required before publication.\n\n\n\nThe website is the canonical publication location.\nLinkedIn and other platforms can be used to distribute adapted versions, excerpts and announcements.\nAdapt the content to the audience and medium rather than automatically reproducing the entire article.\n\n\n\nTechnical content should contribute to a sustainable open-source practice.\nWhere appropriate, acknowledge funding, explain ongoing development needs and invite collaboration.\nThe blog should help create opportunities for doing more meaningful technical work, without compromising its editorial independence."
+  },
+  {
+    "objectID": "EDITORIAL.html#purpose",
+    "href": "EDITORIAL.html#purpose",
+    "title": "Editorial guidelines",
+    "section": "",
+    "text": "The tada.science blog is a space for technical exploration, knowledge sharing and open-source advocacy.\nIt also demonstrates the expertise and capabilities of tada.science to prospective clients, collaborators and funding partners.\nDemonstrate expertise rather than claim it."
+  },
+  {
+    "objectID": "EDITORIAL.html#editorial-identity",
+    "href": "EDITORIAL.html#editorial-identity",
+    "title": "Editorial guidelines",
+    "section": "",
+    "text": "From tidy to tada.\nThe editorial voice should be:\n\nTechnically precise.\nCurious and exploratory.\nPlayful without being superficial.\nOpinionated without being dogmatic.\nAccessible without oversimplifying.\nPersonal without being self-promotional.\n\nHumor, wordplay and cultural references are welcome when they contribute to the narrative.\nAvoid generic marketing language, unnecessary superlatives, and artificial enthusiasm."
+  },
+  {
+    "objectID": "EDITORIAL.html#editorial-themes",
+    "href": "EDITORIAL.html#editorial-themes",
+    "title": "Editorial guidelines",
+    "section": "",
+    "text": "R internals, packages, language design, programming interfaces, and the evolution of the R ecosystem.\n\n\n\nInteroperability, computational foundations, C++20, cpp11 and tada/shi.\n\n\n\nKernel architecture, interactive computing, widgets, htmlwidgets, notebooks and ecosystem integration.\n\n\n\nArchitecture, testing, reproducibility, development tools, developer experience and engineering practices.\n\n\n\nExperiments, packages, creative projects and announcements from tada.science.\n\n\n\nCommunity, collaboration, sustainability, funding and the economics of open-source development."
+  },
+  {
+    "objectID": "EDITORIAL.html#article-formats",
+    "href": "EDITORIAL.html#article-formats",
+    "title": "Editorial guidelines",
+    "section": "",
+    "text": "Not every article needs to be a comprehensive tutorial.\nPossible formats include:\n\nTechnical deep dives.\nShort discoveries and programming techniques.\nTutorials and reproducible examples.\nArchitecture and design discussions.\nDevelopment diaries.\nProject announcements.\nEssays and perspectives.\nRetrospectives.\n\nChoose the format and length that best serve the subject."
+  },
+  {
+    "objectID": "EDITORIAL.html#technical-standards",
+    "href": "EDITORIAL.html#technical-standards",
+    "title": "Editorial guidelines",
+    "section": "",
+    "text": "Prefer runnable, reproducible examples.\nExplain the motivation behind technical decisions.\nDistinguish proposals from implemented capabilities.\nAcknowledge limitations and unresolved questions.\nLink to relevant source code, issues and pull requests.\nCredit contributors and prior work.\nSupport performance claims with reproducible evidence.\n\nAn article may describe unfinished work, provided its exploratory status is made explicit."
+  },
+  {
+    "objectID": "EDITORIAL.html#writing-conventions",
+    "href": "EDITORIAL.html#writing-conventions",
+    "title": "Editorial guidelines",
+    "section": "",
+    "text": "English is the default publication language.\nUse first person when describing personal experience, observations or opinions.\nUse the company voice when discussing tada.science services, commitments or collective work.\nDo not force a commercial message into every article. When relevant, provide a natural connection to consulting, collaboration or funding opportunities."
+  },
+  {
+    "objectID": "EDITORIAL.html#article-structure",
+    "href": "EDITORIAL.html#article-structure",
+    "title": "Editorial guidelines",
+    "section": "",
+    "text": "Each article lives in:\nposts/YYYY-MM-DD-slug/index.qmd\nUse meaningful, stable URL slugs.\nInclude appropriate Quarto metadata:\n\nTitle\nAuthor\nPublication date\nDescription\nCategories\nPreview image, when appropriate\n\nKeep article-specific assets alongside the article.\nPreserve published URLs and avoid silently rewriting history. Document substantial corrections when appropriate."
+  },
+  {
+    "objectID": "EDITORIAL.html#editorial-workflow",
+    "href": "EDITORIAL.html#editorial-workflow",
+    "title": "Editorial guidelines",
+    "section": "",
+    "text": "Track substantial article ideas in the tada.science GitHub project using:\nWorkstream=Blog\nKind=Content\nAn article can progress through:\n\nIdea\nExploration\nDraft\nTechnical validation\nEditorial review\nPublication\nDistribution\n\nHuman approval is required before publication."
+  },
+  {
+    "objectID": "EDITORIAL.html#distribution",
+    "href": "EDITORIAL.html#distribution",
+    "title": "Editorial guidelines",
+    "section": "",
+    "text": "The website is the canonical publication location.\nLinkedIn and other platforms can be used to distribute adapted versions, excerpts and announcements.\nAdapt the content to the audience and medium rather than automatically reproducing the entire article."
+  },
+  {
+    "objectID": "EDITORIAL.html#sustainability",
+    "href": "EDITORIAL.html#sustainability",
+    "title": "Editorial guidelines",
+    "section": "",
+    "text": "Technical content should contribute to a sustainable open-source practice.\nWhere appropriate, acknowledge funding, explain ongoing development needs and invite collaboration.\nThe blog should help create opportunities for doing more meaningful technical work, without compromising its editorial independence."
   }
 ]
