@@ -5,9 +5,18 @@ on:
 
 name: Quarto Publish
 
+# Deploy one version at a time, in order. A run in progress is
+# never cancelled; a newer pending run replaces an older one.
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
 jobs:
   build-deploy:
+    # Only main is ever published, including manual runs.
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     permissions:
       contents: write
     steps:
