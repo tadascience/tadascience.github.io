@@ -5,3 +5,8 @@
 
 /.quarto/
 /_site/
+
+# Pixi
+.pixi/
+
+**/*.quarto_ipynb
