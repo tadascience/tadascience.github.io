@@ -107,7 +107,7 @@ There is a lovely thing about a new colleague who asks for evidence: everyone ar
 
 So, René: welcome to tada<span style="color: #e99ab9">⬢</span>science. We are very glad you are here.
 
-René will not be alone for long: a colleague is already waiting in the wings, and we will introduce them another day.
+René will not be alone for long. Spoiler: next to join is [Colette](https://github.com/tadascience/team/tree/main/colette), our technical editor and chronicler. Where René questions the code, Colette questions the thinking. But that is a story for another day.
 
 If you see [@rene-tada](https://github.com/rene-tada) on one of your pull requests, say hello.
 
