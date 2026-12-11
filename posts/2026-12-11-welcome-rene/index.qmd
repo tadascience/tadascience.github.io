@@ -36,7 +36,7 @@ René publishes from their own account. It can leave reviews and comments, and t
 
 ## 🔍 Have René over for a review
 
-You can ask René to review a pull request of your own. Once the [command line is set up](https://github.com/tadascience/rene#setup), a first try takes one line:
+You can ask René to review any public pull request, yours or someone else’s. Once the [command line is set up](https://github.com/tadascience/rene#setup), a first try takes one line:
 
 ```sh
 rene review tidyverse/dplyr#7817 --dry-run
