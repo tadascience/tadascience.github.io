@@ -84,6 +84,10 @@ René lists the pull requests that are ready, smallest first, with the method th
 
 René is a persona, not a single model. The thinking behind each review can come from [Claude Code](https://claude.com/claude-code), [Codex](https://github.com/openai/codex) or [Mistral Vibe](https://github.com/mistralai/mistral-vibe), whichever you have installed and logged in to. Choose with `--provider claude`, `--provider codex` or `--provider vibe`, or set a default once. The persona and its principles stay the same. One caveat: deep reviews, which run the code, need a sandbox, and Vibe does not have one yet, so for those pick Claude Code or Codex.
 
+### Teach René your guidelines
+
+René’s principles and methods are plain Markdown files, so you can make them yours. `rene setup --write-persona DIR` writes a starter set. Adapt it to your team’s review guidelines, keep it in your own repository, and point `rene.toml` at it. [How to set it up.](https://github.com/tadascience/rene#setup)
+
 ### Let your coding agent do the asking
 
 Even better, teach your coding agent to ask René on its own. The [`ask-rene` skill](https://github.com/tadascience/rene/tree/main/skills/ask-rene) does just that. Link it into your agent’s skill folder:
