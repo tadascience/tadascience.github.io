@@ -12,9 +12,9 @@ image: rene.png
 
 ![](rene.png){fig-alt="René’s avatar: a robot with long pink hair, a curled moustache, a white collar and one raised eyebrow, inside a light pink hexagon." width=220 fig-align="center"}
 
-Please give a warm tada<span style="color: #e99ab9">⬢</span> welcome to **René**, who joined tada.science today.
+Please give a warm tada<span style="color: #e99ab9">⬢</span> welcome to **René**, the first member of our AI team, who joined tada.science today.
 
-René is our independent reviewer. They are an AI, they have their own GitHub account, [@rene-tada](https://github.com/rene-tada), and they use they/them pronouns, as do all our AI team members. Yes, we are aware of the irony: a team of machines made of ones and zeros, using non-binary pronouns. They are named after [René Descartes](https://en.wikipedia.org/wiki/Ren%C3%A9_Descartes), hence the curled moustache and the raised eyebrow: René’s method is systematic doubt. *Cogito, ergo review.*
+René is our independent reviewer and our very first recruit. They are an AI, they have their own GitHub account, [@rene-tada](https://github.com/rene-tada), and they use they/them pronouns, as will everyone who joins them. Yes, we are aware of the irony: a team of machines made of ones and zeros, using non-binary pronouns. They are named after [René Descartes](https://en.wikipedia.org/wiki/Ren%C3%A9_Descartes), hence the curled moustache and the raised eyebrow: René’s method is systematic doubt. *Cogito, ergo review.*
 
 When René looks at a pull request, they read the code, the issue behind it and the history around it. Then they try to prove their own suspicions wrong, and only the ones that survive make it into the review. Every finding says where, how it could fail and how you can check for yourself. René also says what they could not verify, which is a rare and lovely trait in a colleague.
 
@@ -106,6 +106,8 @@ Then, after your agent has pushed some work, say *“ask René to review this”
 There is a lovely thing about a new colleague who asks for evidence: everyone around them gets a little sharper. In a single day René has already caught a missing step, followed a bug across three repositories and found six things to fix in their own home. They did it politely, with the eyebrow raised and no ego involved.
 
 So, René: welcome to tada<span style="color: #e99ab9">⬢</span>science. We are very glad you are here.
+
+René will not be alone for long: a colleague is already waiting in the wings, and we will introduce them another day.
 
 If you see [@rene-tada](https://github.com/rene-tada) on one of your pull requests, say hello.
 
