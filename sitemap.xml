@@ -2,58 +2,62 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://tada.science/index.html</loc>
-    <lastmod>2026-12-11T15:15:37.828Z</lastmod>
+    <lastmod>2026-12-11T15:51:26.105Z</lastmod>
   </url>
   <url>
     <loc>https://tada.science/posts.html</loc>
-    <lastmod>2026-12-11T15:15:37.828Z</lastmod>
+    <lastmod>2026-12-11T15:51:26.105Z</lastmod>
   </url>
   <url>
-    <loc>https://tada.science/posts/2024-02-17-raw-strings/index.html</loc>
-    <lastmod>2026-12-11T15:15:37.858Z</lastmod>
-  </url>
-  <url>
-    <loc>https://tada.science/posts/2024-01-29-welcome-to-the-tadaverse/index.html</loc>
-    <lastmod>2026-12-11T15:15:37.828Z</lastmod>
-  </url>
-  <url>
-    <loc>https://tada.science/posts/2024-02-26-link/index.html</loc>
-    <lastmod>2026-12-11T15:15:37.860Z</lastmod>
-  </url>
-  <url>
-    <loc>https://tada.science/posts/2024-02-14-roses-are-red/index.html</loc>
-    <lastmod>2026-12-11T15:15:37.855Z</lastmod>
-  </url>
-  <url>
-    <loc>https://tada.science/posts/2024-02-04-snitch/index.html</loc>
-    <lastmod>2026-12-11T15:15:37.853Z</lastmod>
-  </url>
-  <url>
-    <loc>https://tada.science/about.html</loc>
-    <lastmod>2026-12-11T15:15:37.827Z</lastmod>
-  </url>
-  <url>
-    <loc>https://tada.science/posts/2024-03-02-february-2024/index.html</loc>
-    <lastmod>2026-12-11T15:15:37.860Z</lastmod>
-  </url>
-  <url>
-    <loc>https://tada.science/posts/2024-02-02-tada-verse-poems/index.html</loc>
-    <lastmod>2026-12-11T15:15:37.842Z</lastmod>
-  </url>
-  <url>
-    <loc>https://tada.science/posts/2024-02-15-httr2-req-perform-stream-round/index.html</loc>
-    <lastmod>2026-12-11T15:15:37.857Z</lastmod>
+    <loc>https://tada.science/posts/2026-12-11-welcome-rene/index.html</loc>
+    <lastmod>2026-12-11T15:51:26.134Z</lastmod>
   </url>
   <url>
     <loc>https://tada.science/posts/2024-01-31-january-2024/index.html</loc>
-    <lastmod>2026-12-11T15:15:37.830Z</lastmod>
+    <lastmod>2026-12-11T15:51:26.105Z</lastmod>
+  </url>
+  <url>
+    <loc>https://tada.science/posts/2024-02-15-httr2-req-perform-stream-round/index.html</loc>
+    <lastmod>2026-12-11T15:51:26.125Z</lastmod>
+  </url>
+  <url>
+    <loc>https://tada.science/posts/2024-02-02-tada-verse-poems/index.html</loc>
+    <lastmod>2026-12-11T15:51:26.114Z</lastmod>
+  </url>
+  <url>
+    <loc>https://tada.science/posts/2024-03-02-february-2024/index.html</loc>
+    <lastmod>2026-12-11T15:51:26.127Z</lastmod>
+  </url>
+  <url>
+    <loc>https://tada.science/about.html</loc>
+    <lastmod>2026-12-11T15:51:26.105Z</lastmod>
+  </url>
+  <url>
+    <loc>https://tada.science/posts/2024-02-04-snitch/index.html</loc>
+    <lastmod>2026-12-11T15:51:26.123Z</lastmod>
+  </url>
+  <url>
+    <loc>https://tada.science/posts/2024-02-14-roses-are-red/index.html</loc>
+    <lastmod>2026-12-11T15:51:26.124Z</lastmod>
+  </url>
+  <url>
+    <loc>https://tada.science/posts/2024-02-26-link/index.html</loc>
+    <lastmod>2026-12-11T15:51:26.127Z</lastmod>
+  </url>
+  <url>
+    <loc>https://tada.science/posts/2024-01-29-welcome-to-the-tadaverse/index.html</loc>
+    <lastmod>2026-12-11T15:51:26.105Z</lastmod>
+  </url>
+  <url>
+    <loc>https://tada.science/posts/2024-02-17-raw-strings/index.html</loc>
+    <lastmod>2026-12-11T15:51:26.126Z</lastmod>
   </url>
   <url>
     <loc>https://tada.science/posts/2024-02-09-react/index.html</loc>
-    <lastmod>2026-12-11T15:15:37.854Z</lastmod>
+    <lastmod>2026-12-11T15:51:26.123Z</lastmod>
   </url>
   <url>
     <loc>https://tada.science/EDITORIAL.html</loc>
-    <lastmod>2026-12-11T15:15:37.818Z</lastmod>
+    <lastmod>2026-12-11T15:51:26.098Z</lastmod>
   </url>
 </urlset>
