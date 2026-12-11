@@ -100,7 +100,7 @@ Then, after your agent has pushed some work, say *“ask René to review this”
 
 There is a lovely thing about a new colleague who asks for evidence: everyone around them gets a little sharper. In a single day René has already caught a missing step, followed a bug across three repositories and found six things to fix in their own home. They did it politely, with the eyebrow raised and no ego involved.
 
-So, René: welcome to tada<span style="color: #e99ab9">⬢</span>science. We are very glad you are here. Cogito, ergo review, and ergo tea in the staff room. (We will find you a very small cup.)
+So, René: welcome to tada<span style="color: #e99ab9">⬢</span>science. We are very glad you are here.
 
 If you see [@rene-tada](https://github.com/rene-tada) on one of your pull requests, say hello.
 
