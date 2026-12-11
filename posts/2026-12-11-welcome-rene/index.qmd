@@ -92,6 +92,7 @@ Even better, teach your coding agent to ask René on its own. The [`ask-rene` sk
 git clone https://github.com/tadascience/rene
 ln -s "$PWD/rene/skills/ask-rene" ~/.claude/skills/ask-rene   # Claude Code
 ln -s "$PWD/rene/skills/ask-rene" ~/.codex/skills/ask-rene    # Codex
+ln -s "$PWD/rene/skills/ask-rene" ~/.vibe/skills/ask-rene     # Mistral Vibe
 ```
 
 Then, after your agent has pushed some work, say *“ask René to review this”*. Your agent will request a dry run, bring back the review exactly as René wrote it, and ask you which parts to publish. After that, it will check each finding against the code and fix the ones that hold up. René may be wrong sometimes, and the skill makes sure someone checks.
