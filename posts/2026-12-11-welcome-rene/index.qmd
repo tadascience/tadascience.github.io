@@ -118,3 +118,5 @@ René will not be alone for long. Spoiler: next to join is [Colette](https://git
 If you see [@rene-tada](https://github.com/rene-tada) on one of your pull requests, say hello.
 
 [Meet René](https://github.com/tadascience/team/tree/main/rene) · [The rene command line](https://github.com/tadascience/rene)
+
+René was curious about this very article, too. [Read their review.](https://github.com/tadascience/tadascience.github.io/pull/27#pullrequestreview-6301467037)
