@@ -306,3 +306,83 @@
         max-width: 200px;
     }
 }
+
+/* Code and command output
+   Source blocks carry a pink edge. Output (plain fenced blocks and
+   executed results) is quieter: same card, grey edge. */
+
+:root {
+    --tada-pink-deep: #a64e76;
+    --tada-code-bg: #faf7f8;
+    --tada-code-muted: #8a8a8a;
+}
+
+pre,
+div.sourceCode {
+    background: var(--tada-code-bg);
+    border: 1px solid var(--tada-border);
+    border-left: 3px solid var(--tada-pink);
+    border-radius: 0.375rem;
+    color: var(--tada-grey);
+}
+
+div.sourceCode pre {
+    background: transparent;
+    border: 0;
+    border-radius: 0;
+}
+
+pre {
+    padding: 0.85rem 1rem;
+    font-size: 0.875rem;
+    line-height: 1.55;
+}
+
+/* Output: a fenced block without a language, or a knitr/jupyter result */
+pre:not([class*="sourceCode"]):not(.sourceCode),
+.cell-output pre,
+.cell-output-stdout pre {
+    border-left-color: var(--tada-border);
+    background: #f7f7f7;
+}
+
+/* Syntax colours from the tada palette */
+code span.kw,
+code span.fu,
+code span.cf,
+code span.ex,
+code span.bu,
+code span.im {
+    color: var(--tada-pink-deep);
+}
+
+code span.st,
+code span.ss,
+code span.sc {
+    color: var(--tada-grey);
+}
+
+code span.dv,
+code span.fl,
+code span.bn,
+code span.cn {
+    color: var(--tada-pink-deep);
+}
+
+code span.co {
+    color: var(--tada-code-muted);
+    font-style: italic;
+}
+
+code span.op,
+code span.va,
+code span.ot,
+code span.at {
+    color: var(--tada-grey);
+}
+
+@media (max-width: 767px) {
+    pre {
+        font-size: 0.8rem;
+    }
+}
