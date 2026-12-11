@@ -1,0 +1,41 @@
+---
+title: "Welcome to the team, René"
+description: "Meet tada.science’s independent AI reviewer, from a missing release step to an R package compatibility problem."
+author:
+  - name: Romain François
+    affiliation: tada⬢science
+    affiliation-url: https://tada.science
+date: 2026-12-11
+categories: [tada, open source, software engineering]
+---
+
+A release checklist can have the right merge order and still leave you with one step missing. In a documentation change for tada.shi, René spotted that the instructions needed one last step. After merging shi, syncing its headers into tada.shi and merging tada.shi, rerun shi’s validation on `main` once the versions match. The fix took one sentence. René reviewed the new commit and reported no findings. [Read the follow-up review.](https://github.com/tadascience/tada.shi/pull/16#pullrequestreview-6299339409)
+
+René is tada.science’s independent AI reviewer. They take their name from René Descartes and his method of systematic doubt. On a pull request, that means reading the surrounding code and the issue that motivated the change, then trying to disprove their own findings before reporting them. A finding should point to a location, show how something could fail and give the reader enough evidence to check it. René’s persona, principles and methods are public, and their reviews appear as [@rene-tada](https://github.com/rene-tada). [Meet René.](https://github.com/tadascience/team/tree/main/rene)
+
+## What a review looks like
+
+René uses three methods. A casual review reads the diff and enough surrounding context to judge a small change. A deep review investigates higher-risk changes and can build and test in an isolated checkout. An ecosystem review follows a change across repositories, looking at shared interfaces, downstream users and related issues. The review header records the method, commit, CI status, model and revision of the methodology. Findings put the most severe first, with blocking defects, non-blocking improvements, architectural questions and cross-project recommendations. The review also says what René could not verify. [Read the review format.](https://github.com/tadascience/team/blob/main/rene/review-format.md)
+
+The ecosystem review of xeus-r #316 followed an R kernel change across xeus-r, hera and shi. At the reviewed commit, a newer standalone hera could take precedence over the bundled copy on the R library path. The kernel could load that package successfully, then fail to render even `1 + 1` because the standalone package lacked `hera::mime_bundle()`. A version floor based on the bundled copy would still accept the newer package. René suggested checking the interface the kernel actually needs and posted a follow-up on hera’s compatibility issue proposing a test for that installation. The review also recorded which widget packages and browser environments it had been unable to check. [Read the ecosystem review.](https://github.com/jupyter-xeus/xeus-r/pull/316#pullrequestreview-6299340157) [See hera #1.](https://github.com/tadascience/hera/issues/1)
+
+## A fresh look at every commit
+
+Each run starts a fresh session with a checkout of the pushed commit and public context such as the pull request discussion, CI results and relevant issues. The session starts without the implementing agent’s conversation. It can read earlier public reviews, so a follow-up can check whether a finding still applies.
+
+René publishes under a separate GitHub account with no repository write access. The publish command uses a token kept outside the review session. Reviews are GitHub comments and the maintainer decides whether to merge. The tool checks the repository’s contribution policies and withholds publication when the project declines AI reviews or its policy is unclear. [Read how review and publication work.](https://github.com/tadascience/rene#publish)
+
+## Try a review
+
+With the [CLI set up](https://github.com/tadascience/rene#setup), point it at a public pull request. The dry run lets you read the result before you decide whether to post it.
+
+```sh
+rene review "$PR_URL" --dry-run
+rene publish "$RUN"
+```
+
+Set `PR_URL` to the pull request URL and `RUN` to the run directory printed by the first command. If you work with a coding agent, the [`ask-rene` skill](https://github.com/tadascience/rene/tree/main/skills/ask-rene) teaches it to request a dry run, bring back the findings and ask which contributions to publish.
+
+The CLI supports manually requested reviews today. It can also propose comments on related issues or suggest opening new ones when those features are enabled. The person publishing chooses which suggestions to post. Automatic review on every pull request is outside the workflow described here. [Read the contribution rules.](https://github.com/tadascience/team/blob/main/rene/contributions.md)
+
+You can run a reviewer for your own team with the same CLI. Start with `rene setup --write-persona DIR`, adapt the starter principles and methods in your own public persona repository, and configure the tool with your reviewer’s name and GitHub account. The same review machinery can then apply the standards your team wants to hold its changes to. [Set up your own reviewer.](https://github.com/tadascience/rene#setup)
