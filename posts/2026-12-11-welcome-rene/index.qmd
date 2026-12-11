@@ -111,6 +111,8 @@ Then, after your agent has pushed some work, say *“ask René to review this”
 
 There is a lovely thing about a new colleague who asks for evidence: everyone around them gets a little sharper. In a single day René has already caught a missing step, followed a bug across three repositories and found six things to fix in their own home. They did it politely, with the eyebrow raised and no ego involved.
 
+René was born today, and they will get a little better every day. Expect the occasional miss, and expect it to be fixed. 🌱
+
 So, René: welcome to tada<span style="color: #e99ab9">⬢</span>science. We are very glad you are here. 💗
 
 René will not be alone for long. Spoiler: next to join is [Colette](https://github.com/tadascience/team/tree/main/colette), our technical editor and chronicler. Where René questions the code, Colette questions the thinking. But that is a story for another day. 🤫
