@@ -9,6 +9,7 @@ website and technical blog.
 
 - [Quarto](https://quarto.org/) — website and publishing framework.
 - [R](https://www.r-project.org/) — computational content.
+- [Pixi](https://pixi.sh/) — authoring environment.
 - [GitHub Pages](https://pages.github.com/) — hosting.
 - [GitHub Actions](https://github.com/features/actions) — publication.
 
@@ -19,21 +20,28 @@ Clone the repository:
     git clone https://github.com/tadascience/tadascience.github.io.git
     cd tadascience.github.io
 
-Preview the website locally:
+Install [Pixi](https://pixi.sh/), then preview the website locally:
 
-    quarto preview
+    pixi run preview
 
 Render the entire website:
 
-    quarto render
+    pixi run render
+
+The Pixi environment (`pixi.toml`, locked in `pixi.lock`) provides
+the pinned Quarto version, R, knitr and rmarkdown. Add the
+packages a new article needs to `pixi.toml`.
 
 Computational outputs are cached using Quarto's freeze mechanism.
+Existing articles are not expected to re-execute: some rely on
+packages or services that are no longer available.
 
 ## Structure
 
 | Path | Purpose |
 | --- | --- |
 | `_quarto.yml` | Website configuration |
+| `pixi.toml` | Authoring environment |
 | `index.qmd` | Landing page |
 | `about.qmd` | About tada.science |
 | `posts.qmd` | Blog listing |
@@ -64,7 +72,9 @@ Pull requests are rendered by a separate, read-only workflow
 that never publishes. The rendered website is attached to the
 workflow run as an artifact for review.
 
-Both workflows pin the same Quarto version. Update them together.
+Both workflows pin the same Quarto version as `pixi.toml`.
+Update the three together. The pull request check fails if its
+version differs from `pixi.toml`.
 
 Rendered content is deployed to the `gh-pages` branch and
 served at https://tada.science.

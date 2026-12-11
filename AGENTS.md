@@ -23,8 +23,8 @@ Prefer incremental improvements over architectural rewrites.
 ## Development
 
 - Use the existing Git worktree and dedicated branches.
-- Preview changes locally with `quarto preview`.
-- Validate changes with `quarto render` before submission.
+- Use the Pixi environment: preview with `pixi run preview` and
+  validate with `pixi run render` before submission.
 - Preserve existing article URLs.
 - Avoid unnecessary dependencies.
 - Keep generated files separate from source content.
