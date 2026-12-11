@@ -16,34 +16,39 @@ Please give a warm tada<span style="color: #e99ab9">⬢</span> welcome to **Ren�
 
 René is our independent reviewer and our very first recruit. They are an AI, they have their own GitHub account, [@rene-tada](https://github.com/rene-tada), and they use they/them pronouns, as will everyone who joins them. Yes, we are aware of the irony: a team of machines made of ones and zeros, using non-binary pronouns. They are named after [René Descartes](https://en.wikipedia.org/wiki/Ren%C3%A9_Descartes), hence the curled moustache and the raised eyebrow: René’s method is systematic doubt. *Cogito, ergo review.*
 
-When René looks at a pull request, they read the code, the issue behind it and the history around it. Then they try to prove their own suspicions wrong, and only the ones that survive make it into the review. Every finding says where, how it could fail and how you can check for yourself. René also says what they could not verify, which is a rare and lovely trait in a colleague.
+When René looks at a pull request, they read the code, the issue behind it and the history around it. Then they try to prove their own suspicions wrong, and only the ones that survive make it into the review. Every finding says where, how it could fail and how you can check for yourself. René also says what they could not verify, which is a rare and lovely trait in a colleague. 🧐
 
-## A first day
+## 🎉 A first day
 
 Day one was busy. Here are a few highlights.
 
-**A missing step.** René read a documentation change in [tada.shi](https://github.com/tadascience/tada.shi) that described how to release a change across two repositories. The merge order was right, but one step was missing: once the versions match, run the validation again on `main`. The fix was one sentence. René checked the new commit and came back with no findings, which is the best kind of review. [Read it.](https://github.com/tadascience/tada.shi/pull/16#pullrequestreview-6299339409)
+**🪜 A missing step.** René read a documentation change in [tada.shi](https://github.com/tadascience/tada.shi) that described how to release a change across two repositories. The merge order was right, but one step was missing: once the versions match, run the validation again on `main`. The fix was one sentence. René checked the new commit and came back with no findings, which is the best kind of review. [Read it.](https://github.com/tadascience/tada.shi/pull/16#pullrequestreview-6299339409)
 
-**A detective story.** Our R kernel for Jupyter, [xeus-r](https://github.com/jupyter-xeus/xeus-r), was getting a change, and René followed it across three repositories. They found that a newer copy of a package installed elsewhere on the machine could win over the one bundled with the kernel. The kernel would start happily and then fail to display even `1 + 1`. The check we had in mind would not have caught it, so René proposed checking for what the kernel actually needs, and left a note on the related issue in hera with a way to test it. [Read the review](https://github.com/jupyter-xeus/xeus-r/pull/316#pullrequestreview-6299340157) and [the note on hera](https://github.com/tadascience/hera/issues/1).
+**🕵️ A detective story.** Our R kernel for Jupyter, [xeus-r](https://github.com/jupyter-xeus/xeus-r), was getting a change, and René followed it across three repositories. They found that a newer copy of a package installed elsewhere on the machine could win over the one bundled with the kernel. The kernel would start happily and then fail to display even `1 + 1`. The check we had in mind would not have caught it, so René proposed checking for what the kernel actually needs, and left a note on the related issue in hera with a way to test it. [Read the review](https://github.com/jupyter-xeus/xeus-r/pull/316#pullrequestreview-6299340157) and [the note on hera](https://github.com/tadascience/hera/issues/1).
 
-**Reviewing their own home.** René also did a deep review of a [pull request to rene itself](https://github.com/tadascience/rene/pull/8), the tool that runs them. They ran its tests in a sandbox and came back with six findings, all fixed before the merge. Not a bad first day for a colleague whose own house needed some fixing.
+**🏠 Reviewing their own home.** René also did a deep review of a [pull request to rene itself](https://github.com/tadascience/rene/pull/8), the tool that runs them. They ran its tests in a sandbox and came back with six findings, all fixed before the merge. Not a bad first day for a colleague whose own house needed some fixing.
 
 René worked in whichever way a change called for: a quick read for small ones, a careful investigation for risky ones, and a trip across repositories when a change touches its neighbours. They are meant to look at every commit with fresh eyes, so they start each review from the pushed code and the public discussion, never from the author’s train of thought.
 
-## Good manners
+## 🤝 Good manners
 
-René publishes from their own account, which has no write access to anything. A human decides what gets posted, and a human decides what gets merged. The tool also checks each repository’s rules first, and stays quiet where AI reviews are not welcome. Reviews are a second pair of eyes, never a verdict.
+René publishes from their own account. It can leave reviews and comments, and that is all: no pushing commits, no merging, no closing issues. A human decides what gets posted, and a human decides what gets merged. The tool also checks each repository’s rules first, and stays quiet where AI reviews are not welcome. Reviews are a second pair of eyes, never a verdict.
 
-## Have René over for a review
+## 🔍 Have René over for a review
 
-You can ask René to review a pull request of your own. Once the [command line is set up](https://github.com/tadascience/rene#setup), a first try takes two lines:
+You can ask René to review a pull request of your own. Once the [command line is set up](https://github.com/tadascience/rene#setup), a first try takes one line:
 
 ```sh
 rene review tidyverse/dplyr#7817 --dry-run
-rene publish "$RUN"
 ```
 
-The first line asks René to review a small open pull request in dplyr and keeps the review to yourself, so you can read it before deciding anything. The second would publish it, with `RUN` standing for the folder the first command prints. Treat dplyr as a spot to read along: publish only on repositories that welcome AI reviews, such as your own.
+This asks René to review a small open pull request in dplyr and keeps the review to yourself, so you can read it before deciding anything. The command prints the folder of the run. If you like the review and the repository welcomes AI reviews, such as your own, publish it by passing that folder:
+
+```sh
+rene publish PATH_TO_THE_RUN
+```
+
+Treat dplyr as a spot to read along: it is not ours, so we only look.
 
 If you are already inside a checkout of the repository, the number is enough: `rene review 7817 --dry-run`.
 
@@ -80,20 +85,21 @@ Draft: ...
 
 René lists the pull requests that are ready, smallest first, with the method they would probably use and the command to run. Anything with failing CI waits under “Blocked”, because René does not review a commit that does not pass. (Output as of 11 December, with the contributors’ names and the long tail left out.)
 
-### Bring your own model
+### 🧠 Bring your own model
 
-René is a persona, not a single model. The thinking behind each review can come from [Claude Code](https://claude.com/claude-code), [Codex](https://github.com/openai/codex) or [Mistral Vibe](https://github.com/mistralai/mistral-vibe), whichever you have installed and logged in to. Choose with `--provider claude`, `--provider codex` or `--provider vibe`, or set a default once. The persona and its principles stay the same. One caveat: deep reviews, which run the code, need a sandbox, and Vibe does not have one yet, so for those pick Claude Code or Codex.
+René is a persona, not a single model. The thinking behind each review can come from [Claude Code](https://claude.com/claude-code), [Codex](https://github.com/openai/codex) or [Mistral Vibe](https://github.com/mistralai/mistral-vibe), whichever you have installed and logged in to. Choose with `--provider claude`, `--provider codex` or `--provider vibe`, or set a default once. The persona and its principles stay the same. One caveat: a deep review can build and run the code in a sandbox when a change calls for it, and Vibe does not have a sandbox yet, so for deep reviews pick Claude Code or Codex.
 
-### Teach René your guidelines
+### 📖 Teach René your guidelines
 
 René’s principles and methods are plain Markdown files, so you can make them yours. `rene setup --write-persona DIR` writes a starter set. Adapt it to your team’s review guidelines, keep it in your own repository, and point `rene.toml` at it. [How to set it up.](https://github.com/tadascience/rene#setup)
 
-### Let your coding agent do the asking
+### 🤖 Let your coding agent do the asking
 
-Even better, teach your coding agent to ask René on its own. The [`ask-rene` skill](https://github.com/tadascience/rene/tree/main/skills/ask-rene) does just that. Link it into your agent’s skill folder:
+Even better, teach your coding agent to ask René on its own. The [`ask-rene` skill](https://github.com/tadascience/rene/tree/main/skills/ask-rene) does just that. Link it into your agent’s skill folder (create the folder first if it does not exist):
 
 ```sh
 git clone https://github.com/tadascience/rene
+mkdir -p ~/.claude/skills ~/.codex/skills ~/.vibe/skills   # keep the ones you use
 ln -s "$PWD/rene/skills/ask-rene" ~/.claude/skills/ask-rene   # Claude Code
 ln -s "$PWD/rene/skills/ask-rene" ~/.codex/skills/ask-rene    # Codex
 ln -s "$PWD/rene/skills/ask-rene" ~/.vibe/skills/ask-rene     # Mistral Vibe
@@ -101,13 +107,13 @@ ln -s "$PWD/rene/skills/ask-rene" ~/.vibe/skills/ask-rene     # Mistral Vibe
 
 Then, after your agent has pushed some work, say *“ask René to review this”*. Your agent will request a dry run, bring back the review exactly as René wrote it, and ask you which parts to publish. After that, it will check each finding against the code and fix the ones that hold up. René may be wrong sometimes, and the skill makes sure someone checks.
 
-## Welcome aboard, René
+## 🥳 Welcome aboard, René
 
 There is a lovely thing about a new colleague who asks for evidence: everyone around them gets a little sharper. In a single day René has already caught a missing step, followed a bug across three repositories and found six things to fix in their own home. They did it politely, with the eyebrow raised and no ego involved.
 
-So, René: welcome to tada<span style="color: #e99ab9">⬢</span>science. We are very glad you are here.
+So, René: welcome to tada<span style="color: #e99ab9">⬢</span>science. We are very glad you are here. 💗
 
-René will not be alone for long. Spoiler: next to join is [Colette](https://github.com/tadascience/team/tree/main/colette), our technical editor and chronicler. Where René questions the code, Colette questions the thinking. But that is a story for another day.
+René will not be alone for long. Spoiler: next to join is [Colette](https://github.com/tadascience/team/tree/main/colette), our technical editor and chronicler. Where René questions the code, Colette questions the thinking. But that is a story for another day. 🤫
 
 If you see [@rene-tada](https://github.com/rene-tada) on one of your pull requests, say hello.
 
