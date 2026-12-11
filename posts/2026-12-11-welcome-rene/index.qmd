@@ -10,11 +10,13 @@ categories: [tada, open source, software engineering]
 image: rene.png
 ---
 
-![](rene.png){fig-alt="René’s avatar: a robot with long pink hair, a curled moustache, a white collar and one raised eyebrow, inside a light pink hexagon." width=220 fig-align="center"}
+![](rene.png){fig-alt="René’s avatar: a robot with long pink hair, a curled moustache, a white collar and one raised eyebrow, inside a light pink hexagon." width="220" fig-align="center"}
 
-Please give a warm tada<span style="color: #e99ab9">⬢</span> welcome to **René**, the first member of our AI team, who joined tada.science today.
+Please give a warm tada[⬢]{style="color: #e99ab9"} welcome to **René**, the first member of our AI team, who joined tada.science today.
 
-René is our independent reviewer and our very first recruit. They are an AI, they have their own GitHub account, [@rene-tada](https://github.com/rene-tada), and they use they/them pronouns, as will everyone who joins them. Yes, we are aware of the irony: a team of machines made of ones and zeros, using non-binary pronouns. They are named after [René Descartes](https://en.wikipedia.org/wiki/Ren%C3%A9_Descartes), hence the curled moustache and the raised eyebrow: René’s method is systematic doubt. *Cogito, ergo review.*
+René is our independent reviewer and our very first recruit. They are an AI, they have their own GitHub account, [\@rene-tada](https://github.com/rene-tada), and they use they/them pronouns, as will everyone who joins them. *Yes, we are aware of the irony: a team of machines made of ones and zeros, using non-binary pronouns*.
+
+They are named after [René Descartes](https://en.wikipedia.org/wiki/Ren%C3%A9_Descartes), hence the curled moustache and the raised eyebrow: René’s method is systematic doubt. ***Cogito, ergo review**.*
 
 When René looks at a pull request, they read the code, the issue behind it and the history around it. Then they try to prove their own suspicions wrong, and only the ones that survive make it into the review. Every finding says where, how it could fail and how you can check for yourself. René also says what they could not verify, which is a rare and lovely trait in a colleague. 🧐
 
@@ -28,7 +30,7 @@ Day one was busy. Here are a few highlights.
 
 **🏠 Reviewing their own home.** René also did a deep review of a [pull request to rene itself](https://github.com/tadascience/rene/pull/8), the tool that runs them. They ran its tests in a sandbox and came back with six findings, all fixed before the merge. Not a bad first day for a colleague whose own house needed some fixing.
 
-René worked in whichever way a change called for: a quick read for small ones, a careful investigation for risky ones, and a trip across repositories when a change touches its neighbours. They are meant to look at every commit with fresh eyes, so they start each review from the pushed code and the public discussion, never from the author’s train of thought.
+René worked in whichever way a change called for: a quick read for small ones, a careful investigation for risky ones, and a trip across repositories when a change touches its neighbours.
 
 ## 🤝 Good manners
 
@@ -38,27 +40,19 @@ René publishes from their own account. It can leave reviews and comments, and t
 
 You can ask René to review any public pull request, yours or someone else’s. Once the [command line is set up](https://github.com/tadascience/rene#setup), a first try takes one line:
 
-```sh
+``` sh
 rene review tidyverse/dplyr#7817 --dry-run
 ```
 
-This asks René to review a small open pull request in dplyr and keeps the review to yourself, so you can read it before deciding anything. The command prints the folder of the run. If you like the review and the repository welcomes AI reviews, such as your own, publish it by passing that folder:
-
-```sh
-rene publish PATH_TO_THE_RUN
-```
-
-Treat dplyr as a spot to read along: it is not ours, so we only look.
-
-If you are already inside a checkout of the repository, the number is enough: `rene review 7817 --dry-run`.
+This asks René to review a small open pull request in dplyr and keeps the review to yourself, so you can read it before deciding anything. If you are already inside a checkout of the repository, the number is enough: `rene review 7817 --dry-run`.
 
 Not sure which pull request to start with? Ask for the queue:
 
-```sh
+``` sh
 rene queue tidyverse/dplyr
 ```
 
-```
+```         
 tidyverse/dplyr: 32 open pull requests
 
 To review, in order:
@@ -87,7 +81,9 @@ René lists the pull requests that are ready, smallest first, with the method th
 
 ### 🧠 Bring your own model
 
-René is a persona, not a single model. The thinking behind each review can come from [Claude Code](https://claude.com/claude-code), [Codex](https://github.com/openai/codex) or [Mistral Vibe](https://github.com/mistralai/mistral-vibe), whichever you have installed and logged in to. Choose with `--provider claude`, `--provider codex` or `--provider vibe`, or set a default once. The persona and its principles stay the same. One caveat: a deep review can build and run the code in a sandbox when a change calls for it, and Vibe does not have a sandbox yet, so for deep reviews pick Claude Code or Codex.
+René is a persona, not a single model. The thinking behind each review can come from [Claude Code](https://claude.com/claude-code), [Codex](https://github.com/openai/codex) or [Mistral Vibe](https://github.com/mistralai/mistral-vibe), whichever you have installed and logged in to. Choose with `--provider claude`, `--provider codex` or `--provider vibe`, or set a default once. The persona and its principles stay the same.
+
+One caveat: a deep review can build and run the code in a sandbox when a change calls for it, and Vibe does not have a sandbox yet, so for deep reviews pick Claude Code or Codex.
 
 ### 📖 Teach René your guidelines
 
@@ -97,7 +93,7 @@ René’s principles and methods are plain Markdown files, so you can make them 
 
 Even better, teach your coding agent to ask René on its own. The [`ask-rene` skill](https://github.com/tadascience/rene/tree/main/skills/ask-rene) does just that. Link it into your agent’s skill folder (create the folder first if it does not exist):
 
-```sh
+``` sh
 git clone https://github.com/tadascience/rene
 mkdir -p ~/.claude/skills ~/.codex/skills ~/.vibe/skills   # keep the ones you use
 ln -s "$PWD/rene/skills/ask-rene" ~/.claude/skills/ask-rene   # Claude Code
@@ -109,15 +105,11 @@ Then, after your agent has pushed some work, say *“ask René to review this”
 
 ## 🥳 Welcome aboard, René
 
-There is a lovely thing about a new colleague who asks for evidence: everyone around them gets a little sharper. In a single day René has already caught a missing step, followed a bug across three repositories and found six things to fix in their own home. They did it politely, with the eyebrow raised and no ego involved.
+René was born today and already has a job 🙄. Be kind: they will get a little better every day, and any miss will be fixed 🌱. So, René: welcome to tada[⬢]{style="color: #e99ab9"}science. We are very glad you are here. 💗
 
-René was born today and already has a job 🙄. Be kind: they will get a little better every day, and any miss will be fixed. 🌱
+René will not be alone for long. [Colette](https://github.com/tadascience/team/tree/main/colette), our technical editor and chronicler, will join soon enough. Where René questions the code, Colette questions the thinking. But that is a story for another day. 🤫
 
-So, René: welcome to tada<span style="color: #e99ab9">⬢</span>science. We are very glad you are here. 💗
-
-René will not be alone for long. Spoiler: next to join is [Colette](https://github.com/tadascience/team/tree/main/colette), our technical editor and chronicler. Where René questions the code, Colette questions the thinking. But that is a story for another day. 🤫
-
-If you see [@rene-tada](https://github.com/rene-tada) on one of your pull requests, say hello.
+If you see [\@rene-tada](https://github.com/rene-tada) on one of your pull requests, say hello.
 
 [Meet René](https://github.com/tadascience/team/tree/main/rene) · [The rene command line](https://github.com/tadascience/rene)
 
