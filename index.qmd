@@ -13,7 +13,12 @@ resources:
 
 ::: {.tada-hero-text}
 
-# tada[⬢]{.tada-hex}science
+```{=html}
+<!-- Quarto moves a heading that comes first in its block to the top of the
+page, out of the hero. The empty element keeps the wordmark here. -->
+<span hidden></span>
+<h1>tada<span class="tada-hex">⬢</span>science</h1>
+```
 
 ::: {.tada-tagline}
 Add wow to data science.
