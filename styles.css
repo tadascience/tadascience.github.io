@@ -10,7 +10,9 @@
 
 .tada-hero {
     padding: clamp(2.5rem, 5vw, 4rem) 0;
-    max-width: 900px;
+    display: grid;
+    gap: 3rem;
+    align-items: center;
 }
 
 .tada-hero h1 {
@@ -18,6 +20,17 @@
     font-weight: 400;
     letter-spacing: -0.05em;
     line-height: 1.1;
+}
+
+@media (min-width: 992px) {
+    .tada-hero {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 27rem);
+    }
+
+    /* Next to the team, the wordmark must stay on one line. */
+    .tada-hero h1 {
+        font-size: min(8vw, 6.75rem);
+    }
 }
 
 .tada-tagline {
@@ -384,5 +397,103 @@ code span.at {
 @media (max-width: 767px) {
     pre {
         font-size: 0.8rem;
+    }
+}
+
+/* The team, as a honeycomb around the tada hexagon. The avatars share that
+   hexagon (tadascience/team, visual-identity.md), so they fit together. */
+
+.tada-team {
+    max-width: 27rem;
+    width: 100%;
+    margin-inline: auto;
+    text-align: center;
+    font-size: 0.95rem;
+}
+
+.tada-team a {
+    color: var(--tada-grey);
+}
+
+.tada-comb {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-bottom: 1rem;
+    overflow: visible;
+}
+
+/* The outline of the piece shows hover and focus instead. */
+.tada-comb a {
+    outline: none;
+    text-decoration: none;
+}
+
+.tada-comb-centre {
+    fill: var(--tada-pink);
+}
+
+.tada-comb-edge {
+    fill: none;
+    stroke: transparent;
+    stroke-width: 14;
+    stroke-linejoin: round;
+}
+
+.tada-comb-empty {
+    fill: #ffffff;
+    stroke: #b5b5b5;
+    stroke-width: 6;
+    stroke-dasharray: 26 18;
+}
+
+.tada-comb a:hover .tada-comb-edge,
+.tada-comb a:focus-visible .tada-comb-edge {
+    stroke: var(--tada-grey);
+    stroke-dasharray: none;
+}
+
+.tada-comb text {
+    fill: #333333;
+    text-anchor: middle;
+    pointer-events: none;
+}
+
+.tada-comb-name {
+    font-family: var(--tada-font-handwritten);
+    font-size: 76px;
+}
+
+.tada-comb-role {
+    font-size: 46px;
+}
+
+/* The name of the piece under the pointer, or focused, shows in the centre. */
+.tada-comb-label {
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 120ms ease;
+}
+
+.tada-comb a:hover .tada-comb-label,
+.tada-comb a:focus-visible .tada-comb-label {
+    opacity: 1;
+}
+
+/* A focused piece and a hovered one would write over each other. */
+.tada-comb:has(a:hover) a:focus-visible:not(:hover) .tada-comb-label {
+    opacity: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .tada-comb-piece {
+        animation: tada-comb-in 700ms cubic-bezier(0.2, 0.8, 0.3, 1) backwards;
+    }
+}
+
+@keyframes tada-comb-in {
+    from {
+        opacity: 0;
+        transform: translate(var(--x), var(--y));
     }
 }
