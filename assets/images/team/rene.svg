@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- tada.science AI team avatar: René -->
+  <!-- Shared: white canvas, light pink hexagon with tada-pink rim, grey robot head
+       with dark screen face, bolt ears, antenna topped by the tada hexagon. -->
+  <!-- René: long pink hair and moustache, white collar (after Descartes),
+       one raised eyebrow (systematic doubt). -->
+  <defs>
+    <clipPath id="hex">
+      <polygon points="256,16 463.8,136 463.8,376 256,496 48.2,376 48.2,136"/>
+    </clipPath>
+  </defs>
+  <rect width="512" height="512" fill="#ffffff"/>
+  <polygon points="256,16 463.8,136 463.8,376 256,496 48.2,376 48.2,136" fill="#f7d4e2"/>
+
+  <g clip-path="url(#hex)">
+  <g transform="translate(256 482) scale(0.86) translate(-256 -496)">
+  <g stroke="#444444" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+    <!-- body -->
+    <path d="M92,520 C92,446 160,410 256,410 C352,410 420,446 420,520 Z" fill="#444444"/>
+    <!-- hair, back -->
+    <path d="M256,122 C170,120 112,162 106,240 C100,312 106,372 84,424 Q118,436 140,414 Q162,436 190,412 L190,240 Z
+             M256,122 C342,120 400,162 406,240 C412,312 406,372 428,424 Q394,436 372,414 Q350,436 322,412 L322,240 Z"
+          fill="#e99ab9" stroke="#a64e76" stroke-width="7"/>
+    <!-- neck -->
+    <rect x="234" y="370" width="44" height="44" rx="6" fill="#bdbdbd"/>
+    <!-- collar -->
+    <path d="M256,410 L196,404 Q192,444 240,450 Z M256,410 L316,404 Q320,444 272,450 Z" fill="#ffffff" stroke-width="7"/>
+  </g>
+
+  <g stroke="#444444" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+    <!-- antenna -->
+    <line x1="256" y1="150" x2="256" y2="96"/>
+    <polygon points="256,58 273.3,68 273.3,88 256,98 238.7,88 238.7,68" fill="#e99ab9" stroke-width="7"/>
+    <!-- ears -->
+    <rect x="116" y="244" width="30" height="58" rx="9" fill="#444444"/>
+    <rect x="366" y="244" width="30" height="58" rx="9" fill="#444444"/>
+    <!-- head -->
+    <rect x="140" y="166" width="232" height="210" rx="46" fill="#f2f2f2"/>
+    <!-- screen -->
+    <rect x="168" y="214" width="176" height="126" rx="28" fill="#444444"/>
+    <!-- fringe -->
+    <path d="M144,222 C146,160 198,136 256,138 C314,136 366,160 368,222 C346,196 304,186 262,198 L256,176 L250,198 C208,186 166,196 144,222 Z"
+          fill="#e99ab9" stroke="#a64e76" stroke-width="7"/>
+  </g>
+
+  <!-- face on the screen -->
+  <g fill="none" stroke="#e99ab9" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="218" cy="274" r="14" fill="#e99ab9" stroke="none"/>
+    <rect x="280" y="268" width="34" height="12" rx="6" fill="#e99ab9" stroke="none"/>
+    <path d="M200,248 L236,250" stroke-width="7"/>
+    <path d="M278,246 L316,232" stroke-width="7"/>
+    <path d="M256,306 Q240,296 226,304 Q216,312 212,300 M256,306 Q272,296 286,304 Q296,312 300,300" stroke-width="6"/>
+    <path d="M244,324 Q258,326 270,320" stroke-width="5"/>
+  </g>
+  </g>
+  </g>
+</svg>

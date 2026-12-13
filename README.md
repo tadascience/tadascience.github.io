@@ -39,6 +39,7 @@ Computational outputs are cached using Quarto's freeze mechanism.
 | `posts.qmd` | Blog listing |
 | `posts/` | Blog articles |
 | `styles.css` | Custom styling |
+| `assets/images/team/` | Copies of the avatars in [tadascience/team](https://github.com/tadascience/team) |
 | `_extensions/` | Quarto extensions |
 | `_freeze/` | Frozen computational outputs |
 | `AGENTS.md` | Development and contribution conventions |
