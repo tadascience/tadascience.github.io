@@ -41,50 +41,52 @@ and expanding ecosystems.
 ::: {.tada-team}
 
 ```{=html}
-<svg class="tada-comb" viewBox="-657 -631 1315 1262" role="group" aria-label="The tada.science team">
+<!-- The attributes keep the drawing presentable without styles.css, or with an
+older copy of it from the browser's cache. -->
+<svg class="tada-comb" width="432" text-anchor="middle" fill="#333333" viewBox="-657 -631 1315 1262" role="group" aria-label="The tada.science team">
   <defs><clipPath id="tada-comb-hex"><polygon points="0,-238.8 206.761,-119.4 206.761,119.4 0,238.8 -206.761,119.4 -206.761,-119.4"/></clipPath></defs>
-  <polygon class="tada-comb-centre" points="0,-240 207.8,-120 207.8,120 0,240 -207.8,120 -207.8,-120"/>
+  <polygon class="tada-comb-centre" fill="#e99ab9" points="0,-240 207.8,-120 207.8,120 0,240 -207.8,120 -207.8,-120"/>
   <a href="about.html" aria-label="Romain François, founder">
     <g transform="translate(-217.8 -377.2)"><g class="tada-comb-piece" style="--x:-76px;--y:-132px">
       <image href="assets/images/romain.jpeg" x="-240" y="-240" width="480" height="480" clip-path="url(#tada-comb-hex)"/>
-      <polygon class="tada-comb-edge" points="0,-236.4 204.683,-118.2 204.683,118.2 0,236.4 -204.683,118.2 -204.683,-118.2"/>
+      <polygon class="tada-comb-edge" fill="none" points="0,-236.4 204.683,-118.2 204.683,118.2 0,236.4 -204.683,118.2 -204.683,-118.2"/>
     </g></g>
-    <g class="tada-comb-label"><text class="tada-comb-name" y="0">Romain</text><text class="tada-comb-role" y="62">founder</text></g>
+    <g class="tada-comb-label" opacity="0"><text class="tada-comb-name" font-size="76" y="0">Romain</text><text class="tada-comb-role" y="62">founder</text></g>
   </a>
   <a href="https://github.com/tadascience/team/tree/main/rene" aria-label="René, AI agent, independent software reviewer">
     <g transform="translate(217.8 -377.2)"><g class="tada-comb-piece" style="--x:76px;--y:-132px">
       <image href="assets/images/team/rene.svg" x="-256" y="-256" width="512" height="512" clip-path="url(#tada-comb-hex)"/>
-      <polygon class="tada-comb-edge" points="0,-236.4 204.683,-118.2 204.683,118.2 0,236.4 -204.683,118.2 -204.683,-118.2"/>
+      <polygon class="tada-comb-edge" fill="none" points="0,-236.4 204.683,-118.2 204.683,118.2 0,236.4 -204.683,118.2 -204.683,-118.2"/>
     </g></g>
-    <g class="tada-comb-label"><text class="tada-comb-name" y="0">René</text><text class="tada-comb-role" y="62">AI reviewer</text></g>
+    <g class="tada-comb-label" opacity="0"><text class="tada-comb-name" font-size="76" y="0">René</text><text class="tada-comb-role" y="62">AI reviewer</text></g>
   </a>
   <a href="https://github.com/tadascience/team/tree/main/colette" aria-label="Colette, AI agent, technical editor and chronicler">
     <g transform="translate(-435.6 0.0)"><g class="tada-comb-piece" style="--x:-152px;--y:0px">
       <image href="assets/images/team/colette.svg" x="-256" y="-256" width="512" height="512" clip-path="url(#tada-comb-hex)"/>
-      <polygon class="tada-comb-edge" points="0,-236.4 204.683,-118.2 204.683,118.2 0,236.4 -204.683,118.2 -204.683,-118.2"/>
+      <polygon class="tada-comb-edge" fill="none" points="0,-236.4 204.683,-118.2 204.683,118.2 0,236.4 -204.683,118.2 -204.683,-118.2"/>
     </g></g>
-    <g class="tada-comb-label"><text class="tada-comb-name" y="0">Colette</text><text class="tada-comb-role" y="62">AI chronicler</text></g>
+    <g class="tada-comb-label" opacity="0"><text class="tada-comb-name" font-size="76" y="0">Colette</text><text class="tada-comb-role" y="62">AI chronicler</text></g>
   </a>
   <a href="https://github.com/tadascience/team/tree/main/octavie" aria-label="Octavie, AI agent, GitHub identity curator">
     <g transform="translate(435.6 0.0)"><g class="tada-comb-piece" style="--x:152px;--y:0px">
       <image href="assets/images/team/octavie.svg" x="-256" y="-256" width="512" height="512" clip-path="url(#tada-comb-hex)"/>
-      <polygon class="tada-comb-edge" points="0,-236.4 204.683,-118.2 204.683,118.2 0,236.4 -204.683,118.2 -204.683,-118.2"/>
+      <polygon class="tada-comb-edge" fill="none" points="0,-236.4 204.683,-118.2 204.683,118.2 0,236.4 -204.683,118.2 -204.683,-118.2"/>
     </g></g>
-    <g class="tada-comb-label"><text class="tada-comb-name" y="0">Octavie</text><text class="tada-comb-role" y="62">AI curator</text></g>
+    <g class="tada-comb-label" opacity="0"><text class="tada-comb-name" font-size="76" y="0">Octavie</text><text class="tada-comb-role" y="62">AI curator</text></g>
   </a>
   <a href="https://github.com/tadascience/team/tree/main/marcel" aria-label="Marcel, AI agent, development environment housekeeping">
     <g transform="translate(-217.8 377.2)"><g class="tada-comb-piece" style="--x:-76px;--y:132px">
       <image href="assets/images/team/marcel.svg" x="-256" y="-256" width="512" height="512" clip-path="url(#tada-comb-hex)"/>
-      <polygon class="tada-comb-edge" points="0,-236.4 204.683,-118.2 204.683,118.2 0,236.4 -204.683,118.2 -204.683,-118.2"/>
+      <polygon class="tada-comb-edge" fill="none" points="0,-236.4 204.683,-118.2 204.683,118.2 0,236.4 -204.683,118.2 -204.683,-118.2"/>
     </g></g>
-    <g class="tada-comb-label"><text class="tada-comb-name" y="0">Marcel</text><text class="tada-comb-role" y="62">AI housekeeper</text></g>
+    <g class="tada-comb-label" opacity="0"><text class="tada-comb-name" font-size="76" y="0">Marcel</text><text class="tada-comb-role" y="62">AI housekeeper</text></g>
   </a>
   <a href="#contact" aria-label="You? Let's talk">
     <g transform="translate(217.8 377.2)"><g class="tada-comb-piece" style="--x:76px;--y:132px">
-      <polygon class="tada-comb-edge tada-comb-empty" points="0,-234 202.605,-117 202.605,117 0,234 -202.605,117 -202.605,-117"/>
-      <text class="tada-comb-name" y="32">You?</text>
+      <polygon class="tada-comb-edge tada-comb-empty" fill="#ffffff" stroke="#b5b5b5" stroke-width="6" points="0,-234 202.605,-117 202.605,117 0,234 -202.605,117 -202.605,-117"/>
+      <text class="tada-comb-name" font-size="76" y="32">You?</text>
     </g></g>
-    <g class="tada-comb-label"><text class="tada-comb-role" y="16">Let’s talk</text></g>
+    <g class="tada-comb-label" opacity="0"><text class="tada-comb-role" y="16">Let’s talk</text></g>
   </a>
 </svg>
 ```
