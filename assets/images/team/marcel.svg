@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- tada.science AI team avatar: Marcel -->
+  <!-- Shared: white canvas, a hexagon, grey robot head with dark screen face,
+       bolt ears, antenna topped by the tada-pink hexagon. -->
+  <!-- Marcel: a hexagon the yellow of a madeleine; slate-blue hair parted in
+       the middle, a drooping moustache, heavy eyelids and an orchid in the
+       buttonhole, after Proust; a broom on the shoulder. -->
+  <defs>
+    <clipPath id="hex">
+      <polygon points="256,16 463.8,136 463.8,376 256,496 48.2,376 48.2,136"/>
+    </clipPath>
+  </defs>
+  <rect width="512" height="512" fill="#ffffff"/>
+  <polygon points="256,16 463.8,136 463.8,376 256,496 48.2,376 48.2,136" fill="#fbe6a6"/>
+
+  <g clip-path="url(#hex)">
+  <g transform="translate(256 482) scale(0.86) translate(-256 -496)">
+  <!-- broom, over the shoulder -->
+  <g transform="translate(400 214) scale(0.9) translate(-400 -214)" stroke="#444444" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M396,500 L435,214" fill="none" stroke-width="24"/>
+    <path d="M396,500 L435,214" fill="none" stroke="#b5793f" stroke-width="12"/>
+    <path d="M416,200 C402,170 396,130 398,92 L424,104 L444,90 L464,108 L490,104
+             C484,142 472,178 456,206 Z" fill="#e0a63c" stroke-width="8"/>
+    <path d="M426,186 L422,130 M439,188 L445,128 M450,190 L466,136" fill="none" stroke="#9a6a1c" stroke-width="6"/>
+    <path d="M413,194 L459,200 L456,222 L412,216 Z" fill="#e99ab9" stroke-width="7"/>
+  </g>
+  <g stroke="#444444" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+    <!-- body -->
+    <path d="M92,520 C92,446 160,410 256,410 C352,410 420,446 420,520 Z" fill="#444444"/>
+    <!-- hair, back: short, over the ears -->
+    <path d="M256,126 C176,122 118,160 112,232 Q110,262 124,272 L190,262 L190,200 Z
+             M256,126 C336,122 394,160 400,232 Q402,262 388,272 L322,262 L322,200 Z"
+          fill="#6f86b5" stroke="#3b4d78" stroke-width="7"/>
+    <!-- neck -->
+    <rect x="234" y="370" width="44" height="44" rx="6" fill="#bdbdbd"/>
+    <!-- shirt front and bow tie -->
+    <path d="M214,408 L256,478 L298,408 Z" fill="#ffffff" stroke-width="7"/>
+    <path d="M256,426 L222,410 L222,444 Z M256,426 L290,410 L290,444 Z" fill="#e99ab9" stroke-width="6"/>
+  </g>
+
+  <!-- orchid in the buttonhole -->
+  <g transform="translate(316 440) scale(0.82) translate(-330 -452)" fill="#ffffff" stroke="#a64e76" stroke-width="4" stroke-linejoin="round">
+    <ellipse cx="330" cy="437" rx="9" ry="14"/>
+    <ellipse cx="315" cy="452" rx="14" ry="9"/>
+    <ellipse cx="345" cy="452" rx="14" ry="9"/>
+    <ellipse cx="330" cy="466" rx="10" ry="13" fill="#e99ab9"/>
+  </g>
+
+  <g stroke="#444444" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+    <!-- antenna -->
+    <line x1="256" y1="150" x2="256" y2="96"/>
+    <polygon points="256,58 273.3,68 273.3,88 256,98 238.7,88 238.7,68" fill="#e99ab9" stroke-width="7"/>
+    <!-- ears -->
+    <rect x="116" y="244" width="30" height="58" rx="9" fill="#444444"/>
+    <rect x="366" y="244" width="30" height="58" rx="9" fill="#444444"/>
+    <!-- head -->
+    <rect x="140" y="166" width="232" height="210" rx="46" fill="#f2f2f2"/>
+    <!-- screen -->
+    <rect x="168" y="214" width="176" height="126" rx="28" fill="#444444"/>
+    <!-- hair, front: parted in the middle, smoothed to each side -->
+    <path d="M256,140 C188,130 136,166 138,236 C158,206 226,212 256,140 Z
+             M256,140 C324,130 376,166 374,236 C354,206 286,212 256,140 Z"
+          fill="#6f86b5" stroke="#3b4d78" stroke-width="7"/>
+  </g>
+
+  <!-- face on the screen -->
+  <g fill="none" stroke="#e99ab9" stroke-linecap="round" stroke-linejoin="round">
+    <!-- heavy-lidded eyes -->
+    <path d="M204,268 H236 A16,16 0 0 1 204,268 Z" fill="#e99ab9" stroke-width="5"/>
+    <path d="M276,268 H308 A16,16 0 0 1 276,268 Z" fill="#e99ab9" stroke-width="5"/>
+    <path d="M200,250 Q216,240 234,244" stroke-width="6"/>
+    <path d="M278,244 Q296,240 312,250" stroke-width="6"/>
+    <!-- drooping moustache -->
+    <path d="M256,300 C242,292 222,298 210,318 C228,320 246,316 256,308 C266,316 284,320 302,318 C290,298 270,292 256,300 Z"
+          fill="#e99ab9" stroke-width="4"/>
+    <path d="M246,326 Q256,331 266,326" stroke-width="5"/>
+  </g>
+  </g>
+  </g>
+</svg>
