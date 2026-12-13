@@ -22,8 +22,17 @@ jobs:
       - name: Set up Quarto
         uses: quarto-dev/quarto-actions/setup@v2
         with:
-          # Keep in sync with publish.yml.
+          # Keep in sync with publish.yml and pixi.toml.
           version: 1.11.9
+
+      - name: Check Quarto version against pixi.toml
+        run: |
+          expected=$(sed -n 's/^quarto = "==\(.*\)"$/\1/p' pixi.toml)
+          actual=$(quarto --version)
+          if [ "$expected" != "$actual" ]; then
+            echo "::error file=pixi.toml::Quarto is $actual in CI but '$expected' in pixi.toml"
+            exit 1
+          fi
 
       - name: Render website
         uses: quarto-dev/quarto-actions/render@v2
