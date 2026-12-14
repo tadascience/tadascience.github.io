@@ -144,6 +144,6 @@ plot(december, extent = "activity") +
   theme_rhythm(accent = "#315CB2")
 ```
 
-rhythm is brand new and not on CRAN yet. Quarters and years are next. I vibe wrote it using [Claude Code](https://claude.com/claude-code), which explains some of the dark ribbons too.
+rhythm is brand new and not on CRAN yet. It also draws [quarters and years](https://tada.science/rhythm/articles/rhythm.html). I vibe wrote it using [Claude Code](https://claude.com/claude-code), which explains some of the dark ribbons too.
 
 Try it on your own month, and [tell me](https://github.com/tadascience/rhythm/issues) what is missing.
