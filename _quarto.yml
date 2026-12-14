@@ -17,6 +17,12 @@ website:
         href: index.qmd#projects
       - text: Blog
         href: posts.qmd
+      - text: Journal
+        href: https://tada.science/journal/
+      - text: "<span role='img' aria-label='Packages' title='Packages'>📦</span>"
+        menu:
+          - text: rhythm
+            href: https://tada.science/rhythm/
       - text: About
         href: about.qmd
       - text: Let's talk
