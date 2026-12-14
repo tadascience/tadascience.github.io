@@ -1,5 +1,5 @@
 ---
-title: "Finding my rhythm with R"
+title: "Finding your rhythm with R"
 description: "rhythm is a new R package that draws when things happened. A day, a week and a month of my own activity."
 author:
   - name: Romain François
