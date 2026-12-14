@@ -101,7 +101,7 @@ A dark ribbon means many events, and many events do not mean much work. A day of
 pak::pak("tadascience/rhythm")
 ```
 
-All it needs is a data frame with a `time` and an `activity`. `github_activity()` makes one for anybody on GitHub:
+All it needs is a data frame with a `time` and an `activity`. [`github_activity()`](https://tada.science/rhythm/reference/github_activity.html) makes one for anybody on GitHub:
 
 ```{r}
 #| eval: false
@@ -118,7 +118,7 @@ The graphs above use some of my own public activity since the start of December:
 #| eval: false
 ```
 
-Then `rhythm()` takes a period, and `plot()` draws it. This is the day:
+Then [`rhythm()`](https://tada.science/rhythm/reference/rhythm.html) takes a period, and [`plot()`](https://tada.science/rhythm/reference/plot.rhythm.html) draws it. This is the day:
 
 ```{r}
 #| ref-label: day
