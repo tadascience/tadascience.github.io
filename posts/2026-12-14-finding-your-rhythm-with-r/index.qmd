@@ -41,7 +41,7 @@ There is a row per project, a dot for each moment it was active, and a ribbon wh
 
 ## A day
 
-Last Friday was [René's first day](../2026-12-11-welcome-rene/index.qmd).
+Last Friday was [René's first day](../2026-12-11-welcome-rene/index.qmd), but my rhythm reminds me, with context, that this is not the only thing that happened on that day.
 
 ```{r}
 #| label: day
@@ -52,7 +52,9 @@ friday <- rhythm(activity, "2026-12-11", groups = groups, tz = "Europe/Paris")
 plot(friday)
 ```
 
-A dot is half an hour. Widgets came first, just after 7:00, then a quick tour of the R kernel and shi around 9:00. Most of the rest of the day went to the team: `team` in the morning, then `rene`, then `colette`, each one starting before the previous one was done. `tadascience.github.io` is the article about René, among other things.
+Some Jupyter Widgets triage came first, just after 7:00, then a quick tour of the R kernel and shi around 9:00. Most of the rest of the day went to the team: `team` in the morning, then `rene`, then `colette`, each one starting before the previous one was done. `tadascience.github.io` is the article about René, among other things.
+
+`lumiere` was a fun experiment about collecting data from letterboxd, I'll write a dedicated article about this experiment and its limitations later.
 
 ## A week
 
@@ -65,7 +67,7 @@ week <- rhythm(activity, "2026-W50", groups = groups, tz = "Europe/Paris")
 plot(week)
 ```
 
-Now a dot is a day, and there are two weeks in this one. The R kernel and shi are at their darkest on Thursday, and calm on Friday. That is when the AI team starts. It goes on over the weekend, and `colette` has its busiest day on Sunday.
+Now a dot is a day, and there are two weeks in this one. The R kernel and shi are at their darkest on Thursday, and calm on Friday. That is when the AI team starts. It goes on over the weekend, and `colette` has their busiest day on Sunday, they are becoming a shiny app.
 
 ## December, so far
 
@@ -142,6 +144,6 @@ plot(december, extent = "activity") +
   theme_rhythm(accent = "#315CB2")
 ```
 
-rhythm is brand new and not on CRAN yet. Quarters and years are next. I wrote it with [Claude Code](https://claude.com/claude-code), which explains some of the dark ribbons too.
+rhythm is brand new and not on CRAN yet. Quarters and years are next. I vibe wrote it using [Claude Code](https://claude.com/claude-code), which explains some of the dark ribbons too.
 
 Try it on your own month, and [tell me](https://github.com/tadascience/rhythm/issues) what is missing.
