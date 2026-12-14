@@ -115,6 +115,28 @@ ul.task-list li input[type="checkbox"] {
     <a class="nav-link" href="../../posts.html"> 
 <span class="menu-text">Blog</span></a>
   </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-span-aria-hiddentrue📓span-journal" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text"><span aria-hidden="true">📓</span> Journal</span>
+    </a>
+    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-span-aria-hiddentrue📓span-journal">    
+        <li>
+    <a class="dropdown-item" href="https://tada.science/journal/">
+ <span class="dropdown-text">All entries</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-span-roleimg-aria-labelpackages-titlepackages📦span" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text"><span role="img" aria-label="Packages" title="Packages">📦</span></span>
+    </a>
+    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-span-roleimg-aria-labelpackages-titlepackages📦span">    
+        <li>
+    <a class="dropdown-item" href="https://tada.science/rhythm/">
+ <span class="dropdown-text">rhythm</span></a>
+  </li>  
+    </ul>
+  </li>
   <li class="nav-item">
     <a class="nav-link" href="../../about.html"> 
 <span class="menu-text">About</span></a>
@@ -219,6 +241,42 @@ link::auto(keep_braces = FALSE, keep_pkg_prefix = FALSE)
 
 
 </main> <!-- /main -->
+<script>
+// The journal is published on its own schedule, so its latest day and month
+// are read from its sitemap. Without them, the menu still has "All entries".
+(async () => {
+  const journal = "https://tada.science/journal/";
+  const all = document.querySelector(`.navbar .dropdown-item[href="${journal}"]`);
+  if (!all) return;
+
+  let sitemap;
+  try {
+    const response = await fetch(journal + "sitemap.xml");
+    if (!response.ok) return;
+    sitemap = await response.text();
+  } catch {
+    return;
+  }
+
+  const days = sitemap.match(/\d{4}-\d{2}-\d{2}(?=\.html)/g);
+  if (!days) return;
+  const day = days.sort().at(-1);
+  const month = day.slice(0, 7).replace("-", "/");
+
+  const label = (options) =>
+    new Date(day).toLocaleDateString("en-GB", { timeZone: "UTC", ...options });
+
+  const add = (text, path) => {
+    const item = all.closest("li").cloneNode(true);
+    const link = item.querySelector("a");
+    link.href = journal + path;
+    link.querySelector(".dropdown-text").textContent = text;
+    all.closest("li").before(item);
+  };
+  add(label({ weekday: "long", day: "numeric", month: "long" }), `${month}/${day}.html`);
+  add(label({ month: "long", year: "numeric" }), `${month}/`);
+})();
+</script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
