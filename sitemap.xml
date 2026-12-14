@@ -1,67 +1,67 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://tada.science/index.html</loc>
-    <lastmod>2026-12-14T12:17:24.447Z</lastmod>
-  </url>
-  <url>
-    <loc>https://tada.science/posts.html</loc>
-    <lastmod>2026-12-14T12:17:24.447Z</lastmod>
-  </url>
-  <url>
-    <loc>https://tada.science/posts/2024-02-09-react/index.html</loc>
-    <lastmod>2026-12-14T12:17:24.473Z</lastmod>
-  </url>
-  <url>
-    <loc>https://tada.science/posts/2024-02-17-raw-strings/index.html</loc>
-    <lastmod>2026-12-14T12:17:24.477Z</lastmod>
-  </url>
-  <url>
-    <loc>https://tada.science/posts/2024-01-29-welcome-to-the-tadaverse/index.html</loc>
-    <lastmod>2026-12-14T12:17:24.447Z</lastmod>
-  </url>
-  <url>
-    <loc>https://tada.science/posts/2024-02-26-link/index.html</loc>
-    <lastmod>2026-12-14T12:17:24.479Z</lastmod>
-  </url>
-  <url>
-    <loc>https://tada.science/posts/2024-02-14-roses-are-red/index.html</loc>
-    <lastmod>2026-12-14T12:17:24.474Z</lastmod>
-  </url>
-  <url>
     <loc>https://tada.science/posts/2024-02-04-snitch/index.html</loc>
-    <lastmod>2026-12-14T12:17:24.472Z</lastmod>
-  </url>
-  <url>
-    <loc>https://tada.science/about.html</loc>
-    <lastmod>2026-12-14T12:17:24.446Z</lastmod>
-  </url>
-  <url>
-    <loc>https://tada.science/posts/2024-03-02-february-2024/index.html</loc>
-    <lastmod>2026-12-14T12:17:24.479Z</lastmod>
+    <lastmod>2026-12-14T13:50:55.521Z</lastmod>
   </url>
   <url>
     <loc>https://tada.science/posts/2024-02-02-tada-verse-poems/index.html</loc>
-    <lastmod>2026-12-14T12:17:24.461Z</lastmod>
+    <lastmod>2026-12-14T13:50:55.511Z</lastmod>
   </url>
   <url>
-    <loc>https://tada.science/posts/2024-02-15-httr2-req-perform-stream-round/index.html</loc>
-    <lastmod>2026-12-14T12:17:24.476Z</lastmod>
+    <loc>https://tada.science/posts/2024-03-02-february-2024/index.html</loc>
+    <lastmod>2026-12-14T13:50:55.528Z</lastmod>
   </url>
   <url>
-    <loc>https://tada.science/posts/2024-01-31-january-2024/index.html</loc>
-    <lastmod>2026-12-14T12:17:24.449Z</lastmod>
+    <loc>https://tada.science/posts/2024-02-09-react/index.html</loc>
+    <lastmod>2026-12-14T13:50:55.522Z</lastmod>
   </url>
   <url>
-    <loc>https://tada.science/posts/2026-12-11-welcome-rene/index.html</loc>
-    <lastmod>2026-12-14T12:17:24.490Z</lastmod>
+    <loc>https://tada.science/posts/2024-01-29-welcome-to-the-tadaverse/index.html</loc>
+    <lastmod>2026-12-14T13:50:55.497Z</lastmod>
   </url>
   <url>
     <loc>https://tada.science/posts/2026-12-14-finding-your-rhythm-with-r/index.html</loc>
-    <lastmod>2026-12-14T12:17:24.492Z</lastmod>
+    <lastmod>2026-12-14T13:50:55.539Z</lastmod>
   </url>
   <url>
     <loc>https://tada.science/EDITORIAL.html</loc>
-    <lastmod>2026-12-14T12:17:24.429Z</lastmod>
+    <lastmod>2026-12-14T13:50:55.482Z</lastmod>
+  </url>
+  <url>
+    <loc>https://tada.science/about.html</loc>
+    <lastmod>2026-12-14T13:50:55.496Z</lastmod>
+  </url>
+  <url>
+    <loc>https://tada.science/posts.html</loc>
+    <lastmod>2026-12-14T13:50:55.496Z</lastmod>
+  </url>
+  <url>
+    <loc>https://tada.science/index.html</loc>
+    <lastmod>2026-12-14T13:50:55.496Z</lastmod>
+  </url>
+  <url>
+    <loc>https://tada.science/posts/2024-02-14-roses-are-red/index.html</loc>
+    <lastmod>2026-12-14T13:50:55.523Z</lastmod>
+  </url>
+  <url>
+    <loc>https://tada.science/posts/2024-02-17-raw-strings/index.html</loc>
+    <lastmod>2026-12-14T13:50:55.526Z</lastmod>
+  </url>
+  <url>
+    <loc>https://tada.science/posts/2024-02-26-link/index.html</loc>
+    <lastmod>2026-12-14T13:50:55.528Z</lastmod>
+  </url>
+  <url>
+    <loc>https://tada.science/posts/2026-12-11-welcome-rene/index.html</loc>
+    <lastmod>2026-12-14T13:50:55.537Z</lastmod>
+  </url>
+  <url>
+    <loc>https://tada.science/posts/2024-02-15-httr2-req-perform-stream-round/index.html</loc>
+    <lastmod>2026-12-14T13:50:55.525Z</lastmod>
+  </url>
+  <url>
+    <loc>https://tada.science/posts/2024-01-31-january-2024/index.html</loc>
+    <lastmod>2026-12-14T13:50:55.498Z</lastmod>
   </url>
 </urlset>
