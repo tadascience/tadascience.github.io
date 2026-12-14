@@ -18,7 +18,7 @@ website:
       - text: Blog
         href: posts.qmd
       # assets/journal-menu.html adds the latest day and its month.
-      - text: "<span role='img' aria-label='Journal' title='Journal'>📓</span>"
+      - text: "<span aria-hidden='true'>📓</span> Journal"
         menu:
           - text: All entries
             href: https://tada.science/journal/
