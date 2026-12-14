@@ -5,4 +5,8 @@ listing:
   type: default
   sort: "date desc"
   categories: true
+  feed:
+    description: "The tada.science blog: R, software engineering and open source."
 ---
+
+[Subscribe with RSS](posts.xml)
