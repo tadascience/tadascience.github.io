@@ -16,7 +16,7 @@ format:
 
 <a href="https://tada.science/rhythm/"><img src="logo.svg" alt="The rhythm logo: coloured ribbons with small white dots, in a light pink hexagon." align="right" height="160" style="margin: 10px"/></a>
 
-I keep a [journal](https://tada.science/journal/) of my public work, with a graph of which projects I was on, and when. I liked the graph enough to want it elsewhere, so this morning it became a package: [rhythm](https://tada.science/rhythm/).
+I recently started to keep a [journal](https://tada.science/journal/) of my public work, with a graph of which projects I was on, and when. I liked the graph enough to want it elsewhere, so this morning it became a package: [rhythm](https://tada.science/rhythm/).
 
 ```{r}
 #| eval: false
