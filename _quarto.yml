@@ -17,6 +17,15 @@ website:
         href: index.qmd#projects
       - text: Blog
         href: posts.qmd
+      # assets/journal-menu.html adds the latest day and its month.
+      - text: "<span aria-hidden='true'>📓</span> Journal"
+        menu:
+          - text: All entries
+            href: https://tada.science/journal/
+      - text: "<span role='img' aria-label='Packages' title='Packages'>📦</span>"
+        menu:
+          - text: rhythm
+            href: https://tada.science/rhythm/
       - text: About
         href: about.qmd
       - text: Let's talk
@@ -27,6 +36,7 @@ format:
     theme: cosmo
     css: styles.css
     toc: true
+    include-after-body: assets/journal-menu.html
 
 editor: visual
 
