@@ -14,33 +14,9 @@ format:
     fig-dpi: 150
 ---
 
-<a href="https://tada.science/rhythm/"><img src="logo.svg" alt="The rhythm logo: coloured ribbons with small white dots, in a light pink hexagon." align="right" height="160" style="margin: 10px"/></a>
-
-I recently started to keep a [journal](https://tada.science/journal/) of my public work, with a graph of which projects I was on, and when. I liked the graph enough to want it elsewhere, so today it became a package: [rhythm](https://tada.science/rhythm/).
-
 ```{r}
-#| eval: false
-pak::pak("tadascience/rhythm")
-```
-
-There is a row per project, a dot for each moment it was active, and a ribbon where it went on. The darker the ribbon, the more happened, a bit like the heat on the map of a running app.
-
-## Some data
-
-All it needs is a data frame with a `time` and an `activity`. `github_activity()` makes one for anybody on GitHub:
-
-```{r}
-#| eval: false
-library(rhythm)
-
-activity <- github_activity("octocat", "this month")
-plot(rhythm(activity, "this month"))
-```
-
-Here I use some of my own public activity since the start of December: commits, issues opened, and pull requests opened and merged. Projects that belong together share a colour.
-
-```{r}
-#| message: false
+#| label: data
+#| include: false
 library(rhythm)
 library(lubridate)
 
@@ -57,12 +33,19 @@ groups <- list(
 )
 ```
 
+<a href="https://tada.science/rhythm/"><img src="logo.svg" alt="The rhythm logo: coloured ribbons with small white dots, in a light pink hexagon." align="right" height="160" style="margin: 10px"/></a>
+
+I recently started to keep a [journal](https://tada.science/journal/) of my public work, with a graph of which projects I was on, and when. I liked the graph enough to want it elsewhere, so today it became a package: [rhythm](https://tada.science/rhythm/).
+
+There is a row per project, a dot for each moment it was active, and a ribbon where it went on. The darker the ribbon, the more happened, a bit like the heat on the map of a running app. Projects that belong together share a colour.
+
 ## A day
 
 Last Friday was [René's first day](../2026-12-11-welcome-rene/index.qmd).
 
 ```{r}
 #| label: day
+#| echo: false
 #| fig-height: 5.6
 #| fig-alt: "Activity on Friday 11 December 2026, with a row per repository and a dot per half hour. Four widget repositories are active around 7:00, the team repository from 8:00 to 13:30, rene from 10:30 to 14:30, and colette from 11:00 to 17:30."
 friday <- rhythm(activity, "2026-12-11", groups = groups, tz = "Europe/Paris")
@@ -75,6 +58,7 @@ A dot is half an hour. Widgets came first, just after 7:00, then a quick tour of
 
 ```{r}
 #| label: week
+#| echo: false
 #| fig-height: 7.6
 #| fig-alt: "Activity from Monday 7 to Sunday 13 December 2026, with a row per repository and a dot per day. xeus-r and shi are darkest from Tuesday to Thursday. The AI team starts on Friday and continues over the weekend."
 week <- rhythm(activity, "2026-W50", groups = groups, tz = "Europe/Paris")
@@ -87,6 +71,7 @@ Now a dot is a day, and there are two weeks in this one. The R kernel and shi ar
 
 ```{r}
 #| label: month
+#| echo: false
 #| fig-height: 8.2
 #| fig-alt: "Activity from 1 to 14 December 2026, with a row per repository and a dot per day. xeus-r has a long ribbon from the 2nd to the 12th. The last row is rhythm, with a single dot on the 14th. The rest of the month is paler."
 december <- rhythm(
@@ -106,6 +91,44 @@ And on the last row, a single dot: that is `rhythm` itself, this morning.
 ## What it does not say
 
 A dark ribbon means many events, and many events do not mean much work. A day of thinking has no commits. rhythm has no scores and no goals, and no opinion on what a good rhythm is. I like to look at mine, and that is all it is for.
+
+## Draw yours
+
+```{r}
+#| eval: false
+pak::pak("tadascience/rhythm")
+```
+
+All it needs is a data frame with a `time` and an `activity`. `github_activity()` makes one for anybody on GitHub:
+
+```{r}
+#| eval: false
+library(rhythm)
+
+activity <- github_activity("octocat", "this month")
+plot(rhythm(activity, "this month"))
+```
+
+The graphs above use some of my own public activity since the start of December: commits, issues opened, and pull requests opened and merged. `groups` says which projects belong together.
+
+```{r}
+#| ref-label: data
+#| eval: false
+```
+
+Then `rhythm()` takes a period, and `plot()` draws it. This is the day:
+
+```{r}
+#| ref-label: day
+#| eval: false
+```
+
+The week is `"2026-W50"`, and the month is `"2026-12"`, with `known_until` to say when the data stops:
+
+```{r}
+#| ref-label: month
+#| eval: false
+```
 
 ## It is a ggplot
 
