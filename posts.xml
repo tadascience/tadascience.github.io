@@ -1,0 +1,1813 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
+      xmlns:media="http://search.yahoo.com/mrss/" 
+      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
+      xmlns:dc="http://purl.org/dc/elements/1.1/" 
+      version="2.0">
+<channel>
+<title>tada⬢science</title>
+<link>https://tada.science/posts.html</link>
+<atom:link href="https://tada.science/posts.xml" rel="self" type="application/rss+xml"/>
+<description>The tada.science blog: R, software engineering and open source.</description>
+<generator>quarto-1.11.9</generator>
+<lastBuildDate>Mon, 14 Dec 2026 00:00:00 GMT</lastBuildDate>
+<item>
+  <title>Finding your rhythm with R</title>
+  <dc:creator>Romain François</dc:creator>
+  <link>https://tada.science/posts/2026-12-14-finding-your-rhythm-with-r/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p><a href="https://tada.science/rhythm/"><img src="https://tada.science/posts/2026-12-14-finding-your-rhythm-with-r/logo.svg" alt="The rhythm logo: coloured ribbons with small white dots, in a light pink hexagon." align="right" height="160" style="margin: 10px"></a></p>
+<p>I recently started to keep a <a href="https://tada.science/journal/">journal</a> of my public work, with a graph of which projects I was on, and when. I liked the graph enough to want it elsewhere, so today it became a package: <a href="https://tada.science/rhythm/">rhythm</a>.</p>
+<p>There is a row per project, a dot for each moment it was active, and a ribbon where it went on. The darker the ribbon, the more happened, a bit like the heat on the map of a running app. Projects that belong together share a colour.</p>
+<section id="a-day" class="level2">
+<h2 class="anchored" data-anchor-id="a-day">A day</h2>
+<p>Last Friday was <a href="../../posts/2026-12-11-welcome-rene/index.html">René’s first day</a>, but my rhythm reminds me, with context, that this is not the only thing that happened on that day.</p>
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="https://tada.science/posts/2026-12-14-finding-your-rhythm-with-r/index_files/figure-html/day-1.png" class="img-fluid figure-img" alt="Activity on Friday 11 December 2026, with a row per repository and a dot per half hour. Four widget repositories are active around 7:00, the team repository from 8:00 to 13:30, rene from 10:30 to 14:30, and colette from 11:00 to 17:30." width="1425"></p>
+</figure>
+</div>
+</div>
+</div>
+<p>Some <a href="https://github.com/tadascience/jupyter.widgets.base">Jupyter Widgets</a> triage came first, just after 7:00, then a quick tour of the <a href="https://github.com/jupyter-xeus/xeus-r">R kernel</a> and <a href="https://github.com/tadascience/shi">shi</a> around 9:00. Most of the rest of the day went to the team: <a href="https://github.com/tadascience/team"><code>team</code></a> in the morning, then <a href="https://github.com/tadascience/rene"><code>rene</code></a>, then <a href="https://github.com/tadascience/colette"><code>colette</code></a>, each one starting before the previous one was done. <a href="https://github.com/tadascience/tadascience.github.io"><code>tadascience.github.io</code></a> is the article about René, among other things.</p>
+<p><a href="https://github.com/tadascience/lumiere"><code>lumiere</code></a> was a fun experiment about collecting data from letterboxd, I’ll write a dedicated article about this experiment and its limitations later.</p>
+</section>
+<section id="a-week" class="level2">
+<h2 class="anchored" data-anchor-id="a-week">A week</h2>
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="https://tada.science/posts/2026-12-14-finding-your-rhythm-with-r/index_files/figure-html/week-1.png" class="img-fluid figure-img" alt="Activity from Monday 7 to Sunday 13 December 2026, with a row per repository and a dot per day. xeus-r and shi are darkest from Tuesday to Thursday. The AI team starts on Friday and continues over the weekend." width="1425"></p>
+</figure>
+</div>
+</div>
+</div>
+<p>Now a dot is a day, and there are two weeks in this one. The <a href="https://github.com/jupyter-xeus/xeus-r">R kernel</a> and <a href="https://github.com/tadascience/shi">shi</a> are at their darkest on Thursday, and calm on Friday. That is when the AI team starts. It goes on over the weekend, and <a href="https://github.com/tadascience/colette"><code>colette</code></a> has their busiest day on Sunday, they are becoming a shiny app.</p>
+</section>
+<section id="december-so-far" class="level2">
+<h2 class="anchored" data-anchor-id="december-so-far">December, so far</h2>
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="https://tada.science/posts/2026-12-14-finding-your-rhythm-with-r/index_files/figure-html/month-1.png" class="img-fluid figure-img" alt="Activity from 1 to 14 December 2026, with a row per repository and a dot per day. xeus-r has a long ribbon from the 2nd to the 12th. The last row is rhythm, with a single dot on the 14th. The rest of the month is paler." width="1425"></p>
+</figure>
+</div>
+</div>
+</div>
+<p><a href="https://github.com/jupyter-xeus/xeus-r"><code>xeus-r</code></a> is the long ribbon. It goes over the first weekend, but gets lighter there: there was nothing on that Sunday, and no dot either. On the right, the month is paler because nothing is known about it yet, which is not the same as nothing happening.</p>
+<p>And on the last row, a single dot: that is <a href="https://github.com/tadascience/rhythm"><code>rhythm</code></a> itself, this morning.</p>
+</section>
+<section id="what-it-does-not-say" class="level2">
+<h2 class="anchored" data-anchor-id="what-it-does-not-say">What it does not say</h2>
+<p>A dark ribbon means many events, and many events do not mean much work. A day of thinking has no commits. rhythm has no scores and no goals, and no opinion on what a good rhythm is. I like to look at mine, and that is all it is for.</p>
+</section>
+<section id="draw-yours" class="level2">
+<h2 class="anchored" data-anchor-id="draw-yours">Draw yours</h2>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1">pak<span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">::</span><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">pak</span>(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"tadascience/rhythm"</span>)</span></code></pre></div></div>
+</div>
+<p>All it needs is a data frame with a <code>time</code> and an <code>activity</code>. <a href="https://tada.science/rhythm/reference/github_activity.html"><code>github_activity()</code></a> makes one for anybody on GitHub:</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">library</span>(rhythm)</span>
+<span id="cb2-2"></span>
+<span id="cb2-3">activity <span class="ot" style="color: #003B4F;
+background-color: null;
+font-style: inherit;">&lt;-</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">github_activity</span>(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"octocat"</span>, <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"this month"</span>)</span>
+<span id="cb2-4"><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">plot</span>(<span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">rhythm</span>(activity, <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"this month"</span>))</span></code></pre></div></div>
+</div>
+<p>The graphs above use some of my own public activity since the start of December: commits, issues opened, and pull requests opened and merged. <code>groups</code> says which projects belong together.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">library</span>(rhythm)</span>
+<span id="cb3-2"><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">library</span>(lubridate)</span>
+<span id="cb3-3"></span>
+<span id="cb3-4">activity <span class="ot" style="color: #003B4F;
+background-color: null;
+font-style: inherit;">&lt;-</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">read.csv</span>(</span>
+<span id="cb3-5">  <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"https://raw.githubusercontent.com/tadascience/rhythm/main/data-raw/romainfrancois.csv"</span></span>
+<span id="cb3-6">)</span>
+<span id="cb3-7">activity<span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">$</span>time <span class="ot" style="color: #003B4F;
+background-color: null;
+font-style: inherit;">&lt;-</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">ymd_hm</span>(activity<span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">$</span>time, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">tz =</span> <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Europe/Paris"</span>)</span>
+<span id="cb3-8"></span>
+<span id="cb3-9">groups <span class="ot" style="color: #003B4F;
+background-color: null;
+font-style: inherit;">&lt;-</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">list</span>(</span>
+<span id="cb3-10">  <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"R kernel"</span> <span class="ot" style="color: #003B4F;
+background-color: null;
+font-style: inherit;">=</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">c</span>(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"*/xeus-r"</span>, <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"tadascience/hera"</span>),</span>
+<span id="cb3-11">  <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"shi"</span> <span class="ot" style="color: #003B4F;
+background-color: null;
+font-style: inherit;">=</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">c</span>(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"tadascience/shi"</span>, <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"tadascience/tada.shi"</span>),</span>
+<span id="cb3-12">  <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Widgets"</span> <span class="ot" style="color: #003B4F;
+background-color: null;
+font-style: inherit;">=</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">c</span>(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"jupyter-xeus/xeus"</span>, <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"tadascience/*widget*"</span>),</span>
+<span id="cb3-13">  <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"AI team"</span> <span class="ot" style="color: #003B4F;
+background-color: null;
+font-style: inherit;">=</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">paste0</span>(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"tadascience/"</span>, <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">c</span>(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"colette"</span>, <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"rene"</span>, <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"team"</span>, <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"skills"</span>))</span>
+<span id="cb3-14">)</span></code></pre></div></div>
+</div>
+<p>Then <a href="https://tada.science/rhythm/reference/rhythm.html"><code>rhythm()</code></a> takes a period, and <a href="https://tada.science/rhythm/reference/plot.rhythm.html"><code>plot()</code></a> draws it. This is the day:</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb4-1">friday <span class="ot" style="color: #003B4F;
+background-color: null;
+font-style: inherit;">&lt;-</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">rhythm</span>(activity, <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"2026-12-11"</span>, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">groups =</span> groups, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">tz =</span> <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Europe/Paris"</span>)</span>
+<span id="cb4-2"><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">plot</span>(friday)</span></code></pre></div></div>
+</div>
+<p>The week is <code>"2026-W50"</code>, and the month is <code>"2026-12"</code>, with <code>known_until</code> to say when the data stops:</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1">december <span class="ot" style="color: #003B4F;
+background-color: null;
+font-style: inherit;">&lt;-</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">rhythm</span>(</span>
+<span id="cb5-2">  activity,</span>
+<span id="cb5-3">  <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"2026-12"</span>,</span>
+<span id="cb5-4">  <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">groups =</span> groups,</span>
+<span id="cb5-5">  <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">known_until =</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">ymd_hm</span>(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"2026-12-14 11:48"</span>, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">tz =</span> <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Europe/Paris"</span>),</span>
+<span id="cb5-6">  <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">tz =</span> <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Europe/Paris"</span></span>
+<span id="cb5-7">)</span>
+<span id="cb5-8"><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">plot</span>(december)</span></code></pre></div></div>
+</div>
+</section>
+<section id="it-is-a-ggplot" class="level2">
+<h2 class="anchored" data-anchor-id="it-is-a-ggplot">It is a ggplot</h2>
+<p>So change it with <code>+</code>:</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb6-1"><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">plot</span>(december, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">extent =</span> <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"activity"</span>) <span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">+</span></span>
+<span id="cb6-2">  <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">theme_rhythm</span>(<span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">accent =</span> <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"#315CB2"</span>)</span></code></pre></div></div>
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="https://tada.science/posts/2026-12-14-finding-your-rhythm-with-r/index_files/figure-html/theme-1.png" class="img-fluid figure-img" alt="The same month with a blue background, cut a day after the last activity." width="1425"></p>
+</figure>
+</div>
+</div>
+</div>
+<p>rhythm is brand new and not on CRAN yet. It also draws <a href="https://tada.science/rhythm/articles/rhythm.html">quarters and years</a>. I vibe wrote it using <a href="https://claude.com/claude-code">Claude Code</a>, which explains some of the dark ribbons too.</p>
+<p>Try it on your own month, and <a href="https://github.com/tadascience/rhythm/issues">tell me</a> what is missing.</p>
+
+
+</section>
+
+ ]]></description>
+  <category>R</category>
+  <category>package</category>
+  <category>rhythm</category>
+  <category>ggplot2</category>
+  <guid>https://tada.science/posts/2026-12-14-finding-your-rhythm-with-r/</guid>
+  <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+  <media:content url="https://tada.science/posts/2026-12-14-finding-your-rhythm-with-r/month.png" medium="image" type="image/png" height="124" width="144"/>
+</item>
+<item>
+  <title>Welcome to the team, René</title>
+  <dc:creator>Romain François</dc:creator>
+  <link>https://tada.science/posts/2026-12-11-welcome-rene/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://tada.science/posts/2026-12-11-welcome-rene/rene.png" class="img-fluid quarto-figure quarto-figure-center figure-img" alt="René’s avatar: a robot with long pink hair, a curled moustache, a white collar and one raised eyebrow, inside a light pink hexagon." width="220"></p>
+</figure>
+</div>
+<p>Please give a warm tada<span style="color: #e99ab9">⬢</span> welcome to <strong>René</strong>, the first member of our AI team, who joined tada.science today.</p>
+<p>René is our independent reviewer and our very first recruit. They are an AI, they have their own GitHub account, <a href="https://github.com/rene-tada">@rene-tada</a>, and they use they/them pronouns, as will everyone who joins them. <em>Yes, we are aware of the irony: a team of machines made of ones and zeros, using non-binary pronouns</em>.</p>
+<p>They are named after <a href="https://en.wikipedia.org/wiki/Ren%C3%A9_Descartes">René Descartes</a>, hence the curled moustache and the raised eyebrow: René’s method is systematic doubt. <em><strong>Cogito, ergo review</strong>.</em></p>
+<p>When René looks at a pull request, they read the code, the issue behind it and the history around it. Then they try to prove their own suspicions wrong, and only the ones that survive make it into the review. Every finding says where, how it could fail and how you can check for yourself. René also says what they could not verify, which is a rare and lovely trait in a colleague. 🧐</p>
+<section id="a-first-day" class="level2">
+<h2 class="anchored" data-anchor-id="a-first-day">🎉 A first day</h2>
+<p>Day one was busy. Here are a few highlights.</p>
+<p><strong>🪜 A missing step.</strong> René read a documentation change in <a href="https://github.com/tadascience/tada.shi">tada.shi</a> that described how to release a change across two repositories. The merge order was right, but one step was missing: once the versions match, run the validation again on <code>main</code>. The fix was one sentence. René checked the new commit and came back with no findings, which is the best kind of review. <a href="https://github.com/tadascience/tada.shi/pull/16#pullrequestreview-6299339409">Read it.</a></p>
+<p><strong>🕵️ A detective story.</strong> Our R kernel for Jupyter, <a href="https://github.com/jupyter-xeus/xeus-r">xeus-r</a>, was getting a change, and René followed it across three repositories. They found that a newer copy of a package installed elsewhere on the machine could win over the one bundled with the kernel. The kernel would start happily and then fail to display even <code>1 + 1</code>. The check we had in mind would not have caught it, so René proposed checking for what the kernel actually needs, and left a note on the related issue in hera with a way to test it. <a href="https://github.com/jupyter-xeus/xeus-r/pull/316#pullrequestreview-6299340157">Read the review</a> and <a href="https://github.com/tadascience/hera/issues/1">the note on hera</a>.</p>
+<p><strong>🏠 Reviewing their own home.</strong> René also did a deep review of a <a href="https://github.com/tadascience/rene/pull/8">pull request to rene itself</a>, the tool that runs them. They ran its tests in a sandbox and came back with six findings, all fixed before the merge. Not a bad first day for a colleague whose own house needed some fixing.</p>
+<p>René worked in whichever way a change called for: a quick read for small ones, a careful investigation for risky ones, and a trip across repositories when a change touches its neighbours.</p>
+</section>
+<section id="good-manners" class="level2">
+<h2 class="anchored" data-anchor-id="good-manners">🤝 Good manners</h2>
+<p>René publishes from their own account. It can leave reviews and comments, and that is all: no pushing commits, no merging, no closing issues. A human decides what gets posted, and a human decides what gets merged. The tool also checks each repository’s rules first, and stays quiet where AI reviews are not welcome. Reviews are a second pair of eyes, never a verdict.</p>
+</section>
+<section id="have-rené-over-for-a-review" class="level2">
+<h2 class="anchored" data-anchor-id="have-rené-over-for-a-review">🔍 Have René over for a review</h2>
+<p>You can ask René to review any public pull request, yours or someone else’s. Once the <a href="https://github.com/tadascience/rene#setup">command line is set up</a>, a first try takes one line:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1" style="background: #f1f3f5;"><pre class="sourceCode sh code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><span class="ex" style="color: null;
+background-color: null;
+font-style: inherit;">rene</span> review tidyverse/dplyr#7817 <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">--dry-run</span></span></code></pre></div></div>
+<p>This asks René to review a small open pull request in dplyr and keeps the review to yourself, so you can read it before deciding anything. If you are already inside a checkout of the repository, the number is enough: <code>rene review 7817 --dry-run</code>.</p>
+<p>Not sure which pull request to start with? Ask for the queue:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2" style="background: #f1f3f5;"><pre class="sourceCode sh code-with-copy"><code class="sourceCode bash"><span id="cb2-1"><span class="ex" style="color: null;
+background-color: null;
+font-style: inherit;">rene</span> queue tidyverse/dplyr</span></code></pre></div></div>
+<pre><code>tidyverse/dplyr: 32 open pull requests
+
+To review, in order:
+  1. #7847 Update copy-to.R (3 lines)
+     not reviewed yet
+     likely: casual
+     $ rene review tidyverse/dplyr#7847 --dry-run
+  2. #7803 chore: update readme to use `.by` instead of `group_by()` (14 lines)
+     not reviewed yet
+     likely: casual
+     $ rene review tidyverse/dplyr#7803 --dry-run
+  3. #7817 add examples for `if_any()`/`if_all()` to `filter()` docs (20 lines)
+     not reviewed yet
+     likely: casual
+     $ rene review tidyverse/dplyr#7817 --dry-run
+  4. #7829 Use dev roxygen2 + doc listing (750 lines)
+     not reviewed yet
+     likely: deep. large change (750 lines)
+     $ rene review tidyverse/dplyr#7829 --dry-run
+
+Blocked: ...
+Draft: ...</code></pre>
+<p>René lists the pull requests that are ready, smallest first, with the method they would probably use and the command to run. Anything with failing CI waits under “Blocked”, because René does not review a commit that does not pass. (Output as of 11 December, with the contributors’ names and the long tail left out.)</p>
+<section id="bring-your-own-model" class="level3">
+<h3 class="anchored" data-anchor-id="bring-your-own-model">🧠 Bring your own model</h3>
+<p>René is a persona, not a single model. The thinking behind each review can come from <a href="https://claude.com/claude-code">Claude Code</a>, <a href="https://github.com/openai/codex">Codex</a> or <a href="https://github.com/mistralai/mistral-vibe">Mistral Vibe</a>, whichever you have installed and logged in to. Choose with <code>--provider claude</code>, <code>--provider codex</code> or <code>--provider vibe</code>, or set a default once. The persona and its principles stay the same.</p>
+<p>One caveat: a deep review can build and run the code in a sandbox when a change calls for it, and Vibe does not have a sandbox yet, so for deep reviews pick Claude Code or Codex.</p>
+</section>
+<section id="teach-rené-your-guidelines" class="level3">
+<h3 class="anchored" data-anchor-id="teach-rené-your-guidelines">📖 Teach René your guidelines</h3>
+<p>René’s principles and methods are plain Markdown files, so you can make them yours. <code>rene setup --write-persona DIR</code> writes a starter set. Adapt it to your team’s review guidelines, keep it in your own repository, and point <code>rene.toml</code> at it. <a href="https://github.com/tadascience/rene#setup">How to set it up.</a></p>
+</section>
+<section id="let-your-coding-agent-do-the-asking" class="level3">
+<h3 class="anchored" data-anchor-id="let-your-coding-agent-do-the-asking">🤖 Let your coding agent do the asking</h3>
+<p>Even better, teach your coding agent to ask René on its own. The <a href="https://github.com/tadascience/rene/tree/main/skills/ask-rene"><code>ask-rene</code> skill</a> does just that. Link it into your agent’s skill folder (create the folder first if it does not exist):</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4" style="background: #f1f3f5;"><pre class="sourceCode sh code-with-copy"><code class="sourceCode bash"><span id="cb4-1"><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">git</span> clone https://github.com/tadascience/rene</span>
+<span id="cb4-2"><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">mkdir</span> <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">-p</span> ~/.claude/skills ~/.codex/skills ~/.vibe/skills   <span class="co" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;"># keep the ones you use</span></span>
+<span id="cb4-3"><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">ln</span> <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">-s</span> <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"</span><span class="va" style="color: #111111;
+background-color: null;
+font-style: inherit;">$PWD</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">/rene/skills/ask-rene"</span> ~/.claude/skills/ask-rene   <span class="co" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;"># Claude Code</span></span>
+<span id="cb4-4"><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">ln</span> <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">-s</span> <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"</span><span class="va" style="color: #111111;
+background-color: null;
+font-style: inherit;">$PWD</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">/rene/skills/ask-rene"</span> ~/.codex/skills/ask-rene    <span class="co" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;"># Codex</span></span>
+<span id="cb4-5"><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">ln</span> <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">-s</span> <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"</span><span class="va" style="color: #111111;
+background-color: null;
+font-style: inherit;">$PWD</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">/rene/skills/ask-rene"</span> ~/.vibe/skills/ask-rene     <span class="co" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;"># Mistral Vibe</span></span></code></pre></div></div>
+<p>Then, after your agent has pushed some work, say <em>“ask René to review this”</em>. Your agent will request a dry run, bring back the review exactly as René wrote it, and ask you which parts to publish. After that, it will check each finding against the code and fix the ones that hold up. René may be wrong sometimes, and the skill makes sure someone checks.</p>
+</section>
+</section>
+<section id="welcome-aboard-rené" class="level2">
+<h2 class="anchored" data-anchor-id="welcome-aboard-rené">🥳 Welcome aboard, René</h2>
+<p>René was born today and already has a job 🙄. Be kind: they will get a little better every day, and any miss will be fixed 🌱. So, René: welcome to tada<span style="color: #e99ab9">⬢</span>science. We are very glad you are here. 💗</p>
+<p>René will not be alone for long. <a href="https://github.com/tadascience/team/tree/main/colette">Colette</a>, our technical editor and chronicler, will join soon enough. Where René questions the code, Colette questions the thinking. But that is a story for another day. 🤫</p>
+<p>If you see <a href="https://github.com/rene-tada">@rene-tada</a> on one of your pull requests, say hello.</p>
+<p><a href="https://github.com/tadascience/team/tree/main/rene">Meet René</a> · <a href="https://github.com/tadascience/rene">The rene command line</a></p>
+<p>René was curious about this very article, too. <a href="https://github.com/tadascience/tadascience.github.io/pull/27#pullrequestreview-6301467037">Read their review.</a></p>
+
+
+</section>
+
+ ]]></description>
+  <category>tada</category>
+  <category>open source</category>
+  <category>software engineering</category>
+  <guid>https://tada.science/posts/2026-12-11-welcome-rene/</guid>
+  <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+  <media:content url="https://tada.science/posts/2026-12-11-welcome-rene/rene.png" medium="image" type="image/png" height="144" width="144"/>
+</item>
+<item>
+  <title>February 2024</title>
+  <dc:creator>Romain François</dc:creator>
+  <link>https://tada.science/posts/2024-03-02-february-2024/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<div class="cell">
+<div class="cell-output-display">
+<bslib-tooltip placement="auto" bsoptions="[]" data-require-bs-version="5" data-require-bs-caller="tooltip()">
+<template></template>
+
+</bslib-tooltip>
+</div>
+</div>
+<p>tada <span style="color: pink">⬢</span> science is.</p>
+<blockquote class="instagram-media blockquote" data-instgrm-permalink="https://www.instagram.com/reel/C3S7PQIq7gb/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14" style=" background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:540px; min-width:326px; padding:0; width:99.375%; width:-webkit-calc(100% - 2px); width:calc(100% - 2px);">
+<div style="padding:16px;">
+<a href="https://www.instagram.com/reel/C3S7PQIq7gb/?utm_source=ig_embed&amp;utm_campaign=loading" style=" background:#FFFFFF; line-height:0; padding:0 0; text-align:center; text-decoration:none; width:100%;" target="_blank">
+<div style=" display: flex; flex-direction: row; align-items: center;">
+<div style="background-color: #F4F4F4; border-radius: 50%; flex-grow: 0; height: 40px; margin-right: 14px; width: 40px;">
+
+</div>
+<div style="display: flex; flex-direction: column; flex-grow: 1; justify-content: center;">
+<div style=" background-color: #F4F4F4; border-radius: 4px; flex-grow: 0; height: 14px; margin-bottom: 6px; width: 100px;">
+
+</div>
+<div style=" background-color: #F4F4F4; border-radius: 4px; flex-grow: 0; height: 14px; width: 60px;">
+
+</div>
+</div>
+</div>
+<div style="padding: 19% 0;">
+
+</div>
+<div style="display:block; height:50px; margin:0 auto 12px; width:50px;">
+<svg width="50px" height="50px" viewbox="0 0 60 60" version="1.1" xmlns="https://www.w3.org/2000/svg" xlink="https://www.w3.org/1999/xlink">
+<g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd"><g transform="translate(-511.000000, -20.000000)" fill="#000000"><g><path d="M556.869,30.41 C554.814,30.41 553.148,32.076 553.148,34.131 C553.148,36.186 554.814,37.852 556.869,37.852 C558.924,37.852 560.59,36.186 560.59,34.131 C560.59,32.076 558.924,30.41 556.869,30.41 M541,60.657 C535.114,60.657 530.342,55.887 530.342,50 C530.342,44.114 535.114,39.342 541,39.342 C546.887,39.342 551.658,44.114 551.658,50 C551.658,55.887 546.887,60.657 541,60.657 M541,33.886 C532.1,33.886 524.886,41.1 524.886,50 C524.886,58.899 532.1,66.113 541,66.113 C549.9,66.113 557.115,58.899 557.115,50 C557.115,41.1 549.9,33.886 541,33.886 M565.378,62.101 C565.244,65.022 564.756,66.606 564.346,67.663 C563.803,69.06 563.154,70.057 562.106,71.106 C561.058,72.155 560.06,72.803 558.662,73.347 C557.607,73.757 556.021,74.244 553.102,74.378 C549.944,74.521 548.997,74.552 541,74.552 C533.003,74.552 532.056,74.521 528.898,74.378 C525.979,74.244 524.393,73.757 523.338,73.347 C521.94,72.803 520.942,72.155 519.894,71.106 C518.846,70.057 518.197,69.06 517.654,67.663 C517.244,66.606 516.755,65.022 516.623,62.101 C516.479,58.943 516.448,57.996 516.448,50 C516.448,42.003 516.479,41.056 516.623,37.899 C516.755,34.978 517.244,33.391 517.654,32.338 C518.197,30.938 518.846,29.942 519.894,28.894 C520.942,27.846 521.94,27.196 523.338,26.654 C524.393,26.244 525.979,25.756 528.898,25.623 C532.057,25.479 533.004,25.448 541,25.448 C548.997,25.448 549.943,25.479 553.102,25.623 C556.021,25.756 557.607,26.244 558.662,26.654 C560.06,27.196 561.058,27.846 562.106,28.894 C563.154,29.942 563.803,30.938 564.346,32.338 C564.756,33.391 565.244,34.978 565.378,37.899 C565.522,41.056 565.552,42.003 565.552,50 C565.552,57.996 565.522,58.943 565.378,62.101 M570.82,37.631 C570.674,34.438 570.167,32.258 569.425,30.349 C568.659,28.377 567.633,26.702 565.965,25.035 C564.297,23.368 562.623,22.342 560.652,21.575 C558.743,20.834 556.562,20.326 553.369,20.18 C550.169,20.033 549.148,20 541,20 C532.853,20 531.831,20.033 528.631,20.18 C525.438,20.326 523.257,20.834 521.349,21.575 C519.376,22.342 517.703,23.368 516.035,25.035 C514.368,26.702 513.342,28.377 512.574,30.349 C511.834,32.258 511.326,34.438 511.181,37.631 C511.035,40.831 511,41.851 511,50 C511,58.147 511.035,59.17 511.181,62.369 C511.326,65.562 511.834,67.743 512.574,69.651 C513.342,71.625 514.368,73.296 516.035,74.965 C517.703,76.634 519.376,77.658 521.349,78.425 C523.257,79.167 525.438,79.673 528.631,79.82 C531.831,79.965 532.853,80.001 541,80.001 C549.148,80.001 550.169,79.965 553.369,79.82 C556.562,79.673 558.743,79.167 560.652,78.425 C562.623,77.658 564.297,76.634 565.965,74.965 C567.633,73.296 568.659,71.625 569.425,69.651 C570.167,67.743 570.674,65.562 570.82,62.369 C570.966,59.17 571,58.147 571,50 C571,41.851 570.966,40.831 570.82,37.631"></path></g></g></g>
+</svg>
+</div>
+<div style="padding-top: 8px;">
+<div style=" color:#3897f0; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:550; line-height:18px;">
+View this post on Instagram
+</div>
+</div>
+<div style="padding: 12.5% 0;">
+
+</div>
+<div style="display: flex; flex-direction: row; margin-bottom: 14px; align-items: center;">
+<div>
+<div style="background-color: #F4F4F4; border-radius: 50%; height: 12.5px; width: 12.5px; transform: translateX(0px) translateY(7px);">
+
+</div>
+<div style="background-color: #F4F4F4; height: 12.5px; transform: rotate(-45deg) translateX(3px) translateY(1px); width: 12.5px; flex-grow: 0; margin-right: 14px; margin-left: 2px;">
+
+</div>
+<div style="background-color: #F4F4F4; border-radius: 50%; height: 12.5px; width: 12.5px; transform: translateX(9px) translateY(-18px);">
+
+</div>
+</div>
+<div style="margin-left: 8px;">
+<div style=" background-color: #F4F4F4; border-radius: 50%; flex-grow: 0; height: 20px; width: 20px;">
+
+</div>
+<div style=" width: 0; height: 0; border-top: 2px solid transparent; border-left: 6px solid #f4f4f4; border-bottom: 2px solid transparent; transform: translateX(16px) translateY(-4px) rotate(30deg)">
+
+</div>
+</div>
+<div style="margin-left: auto;">
+<div style=" width: 0px; border-top: 8px solid #F4F4F4; border-right: 8px solid transparent; transform: translateY(16px);">
+
+</div>
+<div style=" background-color: #F4F4F4; flex-grow: 0; height: 12px; width: 16px; transform: translateY(-4px);">
+
+</div>
+<div style=" width: 0; height: 0; border-top: 8px solid #F4F4F4; border-left: 8px solid transparent; transform: translateY(-4px) translateX(8px);">
+
+</div>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; flex-grow: 1; justify-content: center; margin-bottom: 24px;">
+<div style=" background-color: #F4F4F4; border-radius: 4px; flex-grow: 0; height: 14px; margin-bottom: 6px; width: 224px;">
+
+</div>
+<div style=" background-color: #F4F4F4; border-radius: 4px; flex-grow: 0; height: 14px; width: 144px;">
+
+</div>
+</div>
+</a>
+<p style=" color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; line-height:17px; margin-bottom:0; margin-top:8px; overflow:hidden; padding:8px 0 7px; text-align:center; text-overflow:ellipsis; white-space:nowrap;">
+<a href="https://www.instagram.com/reel/C3S7PQIq7gb/?utm_source=ig_embed&amp;utm_campaign=loading" style=" color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:normal; line-height:17px; text-decoration:none;" target="_blank">A post shared by tada⬢science (<span class="citation" data-cites="tada.science">@tada.science</span>)</a>
+</p>
+</div>
+</blockquote>
+<script async="" src="//www.instagram.com/embed.js"></script>
+<p>We’ll get to <em>what</em> it is and what it does soon enough, but <em>it is</em>, it exists as a company, where as before it was just a name I used. We might start to <em>we</em> more than we I as a consequence, but for now let me wrap what happened in february.</p>
+<section id="ai-poetry" class="level2">
+<h2 class="anchored" data-anchor-id="ai-poetry">AI poetry</h2>
+<p>We started off by adding the <bslib-tooltip placement="auto" bsoptions="[]" data-require-bs-version="5" data-require-bs-caller="tooltip()"> <template>Write poems about R packages — verse • tada</template> <a href="https://tada.tada.science/reference/verse.html" class="r-link-call" target="_blank">tada::verse()</a> </bslib-tooltip> function to generate <a href="../2024-02-02-tada-verse-poems/">praise poetry</a> using ChatGPT through the <bslib-tooltip placement="auto" bsoptions="[]" data-require-bs-version="5" data-require-bs-caller="tooltip()"> <template>GitHub - mlverse/chattr</template> <a href="https://github.com/mlverse/chattr" class="r-link-pkg" target="_blank">chattr</a> </bslib-tooltip> 📦.</p>
+<p>This was fun, but quickly opened a can of worms, because <bslib-tooltip placement="auto" bsoptions="[]" data-require-bs-version="5" data-require-bs-caller="tooltip()"> <template>Write poems about R packages — verse • tada</template> <a href="https://tada.tada.science/reference/verse.html" class="r-link-call" target="_blank">tada::verse()</a> </bslib-tooltip> would not work for some packages, because of a bug in <bslib-tooltip placement="auto" bsoptions="[]" data-require-bs-version="5" data-require-bs-caller="tooltip()"> <template>GitHub - mlverse/chattr</template> <a href="https://github.com/mlverse/chattr" class="r-link-pkg" target="_blank">chattr</a> </bslib-tooltip>. At least that’s what I initially assumed, and logged <a href="https://github.com/mlverse/chattr/issues/63">an issue</a> for it.</p>
+<p><img src="https://snitch.tada.science/logo.png" style="margin:5px; float:left" width="80/"> <bslib-tooltip placement="auto" bsoptions="[]" data-require-bs-version="5" data-require-bs-caller="tooltip()"> <template>GitHub - mlverse/chattr</template> <a href="https://github.com/mlverse/chattr" class="r-link-pkg" target="_blank">chattr</a> </bslib-tooltip> is not a trivial package, and so I went on a little debugging quest to find out what the problem was, and developed <bslib-tooltip placement="auto" bsoptions="[]" data-require-bs-version="5" data-require-bs-caller="tooltip()"> <template>GitHub - tadascience/snitch: 🕵️ Spy on R functions and packages 🕸️</template> <a href="https://github.com/tadascience/snitch" class="r-link-pkg" target="_blank">snitch</a> </bslib-tooltip> along the way to help with tracing. <bslib-tooltip placement="auto" bsoptions="[]" data-require-bs-version="5" data-require-bs-caller="tooltip()"> <template>GitHub - tadascience/snitch: 🕵️ Spy on R functions and packages 🕸️</template> <a href="https://github.com/tadascience/snitch" class="r-link-pkg" target="_blank">snitch</a> </bslib-tooltip> has helped, but it is still a little clunky, so it will stay unreleased until it is somewhat better, or just sit in the unreleased 📦 graveyard.</p>
+<p><img src="https://httr2.r-lib.org/logo.png" style="margin:5px; float:left" width="80/"> turned out the underlying problem was a missed opportunity in <bslib-tooltip placement="auto" bsoptions="[]" data-require-bs-version="5" data-require-bs-caller="tooltip()"> <template>Perform HTTP Requests and Process the Responses • httr2</template> <a href="https://httr2.r-lib.org" class="r-link-pkg" target="_blank">httr2</a> </bslib-tooltip>, which was the perfect excuse to dive in, learn about <bslib-tooltip placement="auto" bsoptions="[]" data-require-bs-version="5" data-require-bs-caller="tooltip()"> <template>Perform HTTP Requests and Process the Responses • httr2</template> <a href="https://httr2.r-lib.org" class="r-link-pkg" target="_blank">httr2</a> </bslib-tooltip> and eventually settle with a proposal to add a <code>round=</code> argument to <bslib-tooltip placement="auto" bsoptions="[]" data-require-bs-version="5" data-require-bs-caller="tooltip()"> <template>Perform a request and handle data as it streams back — req_perform_stream • httr2</template> <a href="https://httr2.r-lib.org/reference/req_perform_stream.html" class="r-link-call" target="_blank">httr2::req_perform_stream()</a> </bslib-tooltip>. It has been great working on this with Hadley on the <a href="https://github.com/r-lib/httr2/pull/437">pull request</a>. I sure was easier that we have a lot of experience working together, but I believe we both contributed to the vision and ended up with a simple, nice and extensible way to solve the initial problem. Long story short, when you stream text with <bslib-tooltip placement="auto" bsoptions="[]" data-require-bs-version="5" data-require-bs-caller="tooltip()"> <template>Perform a request and handle data as it streams back — req_perform_stream • httr2</template> <a href="https://httr2.r-lib.org/reference/req_perform_stream.html" class="r-link-call" target="_blank">httr2::req_perform_stream()</a> </bslib-tooltip>, you just do <code>httr2::req_perform_stream(round = "line")</code>.</p>
+<p><img src="https://valentine.tada.science/logo.png" style="margin:5px; float:left" width="80/"> For <bslib-tooltip placement="auto" bsoptions="[]" data-require-bs-version="5" data-require-bs-caller="tooltip()"> <template>GitHub - tadascience/valentine: ❤️ Spread the love for R packages with poetry 🌹</template> <a href="https://github.com/tadascience/valentine" class="r-link-pkg" target="_blank">valentine</a> </bslib-tooltip> we went a different way to engage with ChatGPT and simply use the <bslib-tooltip placement="auto" bsoptions="[]" data-require-bs-version="5" data-require-bs-caller="tooltip()"> <template>GitHub - irudnyts/openai: An R package-wrapper around OpenAI API</template> <a href="https://github.com/irudnyts/openai" class="r-link-pkg" target="_blank">openai</a> </bslib-tooltip> package instead of <bslib-tooltip placement="auto" bsoptions="[]" data-require-bs-version="5" data-require-bs-caller="tooltip()"> <template>GitHub - mlverse/chattr</template> <a href="https://github.com/mlverse/chattr" class="r-link-pkg" target="_blank">chattr</a> </bslib-tooltip>. That loses sreaming along the way, but that’s fine. Now that <bslib-tooltip placement="auto" bsoptions="[]" data-require-bs-version="5" data-require-bs-caller="tooltip()"> <template>Perform a request and handle data as it streams back — req_perform_stream • httr2</template> <a href="https://httr2.r-lib.org/reference/req_perform_stream.html" class="r-link-call" target="_blank">httr2::req_perform_stream()</a> </bslib-tooltip> is more resilient, we can imagine to contribute a streaming feature to <bslib-tooltip placement="auto" bsoptions="[]" data-require-bs-version="5" data-require-bs-caller="tooltip()"> <template>GitHub - irudnyts/openai: An R package-wrapper around OpenAI API</template> <a href="https://github.com/irudnyts/openai" class="r-link-pkg" target="_blank">openai</a> </bslib-tooltip>. Similarly, we might switch to using Gemini and contribute to <bslib-tooltip placement="auto" bsoptions="[]" data-require-bs-version="5" data-require-bs-caller="tooltip()"> <template>GitHub - jhk0530/gemini.R: R package to use Google’s gemini via API on R</template> <a href="https://github.com/jhk0530/gemini.R" class="r-link-pkg" target="_blank">gemini.R</a> </bslib-tooltip> or develop a <code>mistral.ai</code> package to use <a href="https://mistral.ai/">Mistral</a> instead. <bslib-tooltip placement="auto" bsoptions="[]" data-require-bs-version="5" data-require-bs-caller="tooltip()"> <template>GitHub - tadascience/valentine: ❤️ Spread the love for R packages with poetry 🌹</template> <a href="https://github.com/tadascience/valentine" class="r-link-pkg" target="_blank">valentine</a> </bslib-tooltip> was fun to play with.</p>
+</section>
+<section id="react" class="level2">
+<h2 class="anchored" data-anchor-id="react">react</h2>
+<p><img src="https://react.tada.science/logo.png" style="margin:5px; float:left" width="80/"> <bslib-tooltip placement="auto" bsoptions="[]" data-require-bs-version="5" data-require-bs-caller="tooltip()"> <template>GitHub - tadascience/react: ☢️ Reactivity helper for ‘shiny’ ✨</template> <a href="https://github.com/tadascience/react" class="r-link-pkg" target="_blank">react</a> </bslib-tooltip> is a different beast, it was initially meant as a goofy 📦 but it git some engagement on various socials, so it might have more potential than initially envisionned, or maybe this is just because it’s a <bslib-tooltip placement="auto" bsoptions="[]" data-require-bs-version="5" data-require-bs-caller="tooltip()"> <template>Shiny</template> <a href="https://shiny.posit.co/" class="r-link-pkg" target="_blank">shiny</a> </bslib-tooltip> ✨ thing .</p>
+</section>
+<section id="link" class="level2">
+<h2 class="anchored" data-anchor-id="link">link</h2>
+<p>Because February was a slow month, I ended up with some available bandwidth, and decided to time block feb 23 to learn about and initiate contributions to the <a href="https://pharmaverse.org/">pharmaverse</a>. I’m coming to this with extensive experience in a <a href="https://tidyverse.org">different verse</a>, but because the pharma⬡verse is not a trivial collection of packages, I approached the day by initiating a conversation on the slack to collect ideas on how to best allocate my time. I was lucky enough to get ideas from the community, and I look forward to do more in depth pharma⬡verse work in the future.</p>
+<p><img src="https://link.tada.science/logo.png" style="margin:5px; float:left" width="80/"> However, the day quickly evolved to crafting the <bslib-tooltip placement="auto" bsoptions="[]" data-require-bs-version="5" data-require-bs-caller="tooltip()"> <template>Hyperlink Automatic Detection • link</template> <a href="https://link.tada.science/" class="r-link-pkg" target="_blank">link</a> </bslib-tooltip> package that is designed to help with automatically generate links to packages and functions in your quarto/Rmarkdown posts, i.e.&nbsp;these links are generated automatically: <bslib-tooltip placement="auto" bsoptions="[]" data-require-bs-version="5" data-require-bs-caller="tooltip()"> <template>Hyperlink Automatic Detection • link</template> <a href="https://link.tada.science/" class="r-link-pkg" target="_blank">link</a> </bslib-tooltip> and <bslib-tooltip placement="auto" bsoptions="[]" data-require-bs-version="5" data-require-bs-caller="tooltip()"> <template>Apply a function (or functions) across multiple columns — across • dplyr</template> <a href="https://dplyr.tidyverse.org/reference/across.html" class="r-link-call" target="_blank">dplyr::across()</a> </bslib-tooltip>. Kudos to the <bslib-tooltip placement="auto" bsoptions="[]" data-require-bs-version="5" data-require-bs-caller="tooltip()"> <template>Syntax Highlighting and Automatic Linking • downlit</template> <a href="https://downlit.r-lib.org/" class="r-link-pkg" target="_blank">downlit</a> </bslib-tooltip> package that does most of the heavy lifting.</p>
+<p>I like that throughout the day, the solution got more and more generic, to the point that <bslib-tooltip placement="auto" bsoptions="[]" data-require-bs-version="5" data-require-bs-caller="tooltip()"> <template>Hyperlink Automatic Detection • link</template> <a href="https://link.tada.science/" class="r-link-pkg" target="_blank">link</a> </bslib-tooltip> eventually is not pharma⬡verse specific, but rather a general tool to help with blogging … It might be interesting to go further in generality and include the feature automatically in <a href="https://quarto.org/">quarto</a>. To be continued.</p>
+</section>
+<section id="duckdb" class="level2">
+<h2 class="anchored" data-anchor-id="duckdb">duckdb</h2>
+<p><img src="https://r.duckdb.org/logo.png" style="margin:5px; float:left" width="80/"> Last month, I started working with <a href="https://www.cynkra.com/">cynkra</a> on a <a href="https://duckdb.org/">duckdb</a> extension 🦆 that will eventually contribute to <bslib-tooltip placement="auto" bsoptions="[]" data-require-bs-version="5" data-require-bs-caller="tooltip()"> <template>A DuckDB-Backed Version of dplyr • duckplyr</template> <a href="https://duckdblabs.github.io/duckplyr/" class="r-link-pkg" target="_blank">duckplyr</a> </bslib-tooltip>. <bslib-tooltip placement="auto" bsoptions="[]" data-require-bs-version="5" data-require-bs-caller="tooltip()"> <template>A DuckDB-Backed Version of dplyr • duckplyr</template> <a href="https://duckdblabs.github.io/duckplyr/" class="r-link-pkg" target="_blank">duckplyr</a> </bslib-tooltip> is a <bslib-tooltip placement="auto" bsoptions="[]" data-require-bs-version="5" data-require-bs-caller="tooltip()"> <template>A Grammar of Data Manipulation • dplyr</template> <a href="https://dplyr.tidyverse.org" class="r-link-pkg" target="_blank">dplyr</a> </bslib-tooltip> replacement built natively on top of <bslib-tooltip placement="auto" bsoptions="[]" data-require-bs-version="5" data-require-bs-caller="tooltip()"> <template>DBI Package for the DuckDB Database Management System • duckdb</template> <a href="https://r.duckdb.org/" class="r-link-pkg" target="_blank">duckdb</a> </bslib-tooltip>, that’s 😎. I look forward to contribute more to this. If you’re curious about it, the best place is this posit::conf talk from Kirill.</p>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/V9GwSPjKMKw?si=jffUY8JKt1GKvw9c" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="">
+</iframe>
+</section>
+<section id="to-be-continued" class="level2">
+<h2 class="anchored" data-anchor-id="to-be-continued">To be continued</h2>
+<p>That’s a wrap for this wrapup, March will look different for tada <span style="color: pink">⬢</span> science, but the dedication to R is intact.</p>
+<div class="quarto-video"><video id="video_shortcode_videojs_video1" class="video-js vjs-default-skin vjs-big-play-centered vjs-fluid" controls="" preload="auto" data-setup="{}" title=""><source src="luge.mov"></video></div>
+
+
+</section>
+
+ ]]></description>
+  <category>wrapup</category>
+  <guid>https://tada.science/posts/2024-03-02-february-2024/</guid>
+  <pubDate>Sat, 02 Mar 2024 00:00:00 GMT</pubDate>
+  <media:content url="https://tada.science/posts/2024-03-02-february-2024/snow.png" medium="image" type="image/png" height="108" width="144"/>
+</item>
+<item>
+  <title>🔗 link</title>
+  <dc:creator>Romain François</dc:creator>
+  <link>https://tada.science/posts/2024-02-26-link/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<div class="cell">
+<div class="cell-output-display">
+<bslib-tooltip placement="auto" bsoptions="[]" data-require-bs-version="5" data-require-bs-caller="tooltip()">
+<template></template>
+
+</bslib-tooltip>
+</div>
+</div>
+<p><img src="https://tada.science/posts/2024-02-26-link/logo.png" align="left" height="138" style="margin: 10px"></p>
+<p><bslib-tooltip placement="auto" bsoptions="[]" data-require-bs-version="5" data-require-bs-caller="tooltip()"> <template>Hyperlink Automatic Detection • link</template> <a href="https://link.tada.science/" class="r-link-pkg" target="_blank">link</a> </bslib-tooltip> is a simple goofy R 📦 that makes it simple to include links to packages, e.g.&nbsp;<bslib-tooltip placement="auto" bsoptions="[]" data-require-bs-version="5" data-require-bs-caller="tooltip()"> <template>Easily Install and Load the Tidyverse • tidyverse</template> <a href="https://tidyverse.tidyverse.org" class="r-link-pkg" target="_blank">tidyverse</a> </bslib-tooltip>, <bslib-tooltip placement="auto" bsoptions="[]" data-require-bs-version="5" data-require-bs-caller="tooltip()"> <template>A Grammar of Data Manipulation • dplyr</template> <a href="https://dplyr.tidyverse.org" class="r-link-pkg" target="_blank">dplyr</a> </bslib-tooltip> and function calls <bslib-tooltip placement="auto" bsoptions="[]" data-require-bs-version="5" data-require-bs-caller="tooltip()"> <template>Summarise each group down to one row — summarise • dplyr</template> <a href="https://dplyr.tidyverse.org/reference/summarise.html" class="r-link-call" target="_blank">summarise()</a> </bslib-tooltip> <bslib-tooltip placement="auto" bsoptions="[]" data-require-bs-version="5" data-require-bs-caller="tooltip()"> <template>Create a new ggplot — ggplot • ggplot2</template> <a href="https://ggplot2.tidyverse.org/reference/ggplot.html" class="r-link-call" target="_blank">ggplot()</a> </bslib-tooltip> in your <code>.Rmd</code> or <code>.qmd</code> files.</p>
+<p>This works by setting the <bslib-tooltip placement="auto" bsoptions="[]" data-require-bs-version="5" data-require-bs-caller="tooltip()"> <template>knitr - Elegant, flexible, and fast dynamic report generation with R - Yihui Xie | 谢益辉</template> <a href="https://yihui.org/knitr/" class="r-link-pkg" target="_blank">knitr</a> </bslib-tooltip> <code>text</code> hook with <bslib-tooltip placement="auto" bsoptions="[]" data-require-bs-version="5" data-require-bs-caller="tooltip()"> <template>Setup automatic linking — to_pkg • link</template> <a href="http://link.tada.science/reference/auto.html" class="r-link-call" target="_blank">auto()</a> </bslib-tooltip> somewhere in your document. You can learn more about <bslib-tooltip placement="auto" bsoptions="[]" data-require-bs-version="5" data-require-bs-caller="tooltip()"> <template>knitr - Elegant, flexible, and fast dynamic report generation with R - Yihui Xie | 谢益辉</template> <a href="https://yihui.org/knitr/" class="r-link-pkg" target="_blank">knitr</a> </bslib-tooltip> hooks in the <a href="https://blog.djnavarro.net/posts/2023-12-30_knitr-hooks/">Writing knitr hooks</a> article from Danielle Navarro’s <a href="https://blog.djnavarro.net">Notes from a data witch</a> blog.</p>
+<pre><code>```{r}
+#| echo: false
+link::auto(keep_braces = FALSE, keep_pkg_prefix = FALSE)
+```</code></pre>
+<p>The defaults <code>keep_braces = TRUE</code> and <code>keep_pkg_prefix</code> keeps the braces around the 📦 names and the package prefix in the calls. This is popular style but I don’t like it and find it too noisy.</p>
+<p><bslib-tooltip placement="auto" bsoptions="[]" data-require-bs-version="5" data-require-bs-caller="tooltip()"> <template>Hyperlink Automatic Detection • link</template> <a href="https://link.tada.science/" class="r-link-pkg" target="_blank">link</a> </bslib-tooltip> is heavily based on <bslib-tooltip placement="auto" bsoptions="[]" data-require-bs-version="5" data-require-bs-caller="tooltip()"> <template>Syntax Highlighting and Automatic Linking • downlit</template> <a href="https://downlit.r-lib.org/" class="r-link-pkg" target="_blank">downlit</a> </bslib-tooltip> and especially <bslib-tooltip placement="auto" bsoptions="[]" data-require-bs-version="5" data-require-bs-caller="tooltip()"> <template>Generate url for topic/article/package — href_topic • downlit</template> <a href="https://downlit.r-lib.org/reference/href_topic.html" class="r-link-call" target="_blank">href_package()</a> </bslib-tooltip> and <bslib-tooltip placement="auto" bsoptions="[]" data-require-bs-version="5" data-require-bs-caller="tooltip()"> <template>Automatically link inline code — autolink • downlit</template> <a href="https://downlit.r-lib.org/reference/autolink.html" class="r-link-call" target="_blank">autolink()</a> </bslib-tooltip> which do the actual work. We just go the extra mile and make this automatic by means of a <bslib-tooltip placement="auto" bsoptions="[]" data-require-bs-version="5" data-require-bs-caller="tooltip()"> <template>knitr - Elegant, flexible, and fast dynamic report generation with R - Yihui Xie | 谢益辉</template> <a href="https://yihui.org/knitr/" class="r-link-pkg" target="_blank">knitr</a> </bslib-tooltip> hook.</p>
+<p>This very article uses <bslib-tooltip placement="auto" bsoptions="[]" data-require-bs-version="5" data-require-bs-caller="tooltip()"> <template>Setup automatic linking — to_pkg • link</template> <a href="http://link.tada.science/reference/auto.html" class="r-link-call" target="_blank">auto()</a> </bslib-tooltip>, i.e.&nbsp;here is how it looks in rstudio:</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://tada.science/posts/2024-02-26-link/article.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="492"></p>
+</figure>
+</div>
+
+
+
+ ]]></description>
+  <category>R</category>
+  <category>package</category>
+  <category>link</category>
+  <guid>https://tada.science/posts/2024-02-26-link/</guid>
+  <pubDate>Mon, 26 Feb 2024 00:00:00 GMT</pubDate>
+  <media:content url="https://tada.science/posts/2024-02-26-link/logo.png" medium="image" type="image/png" height="172" width="144"/>
+</item>
+<item>
+  <title>🥩 raw strings 🧶</title>
+  <dc:creator>Romain François</dc:creator>
+  <link>https://tada.science/posts/2024-02-17-raw-strings/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p><img src="https://tada.science/posts/2024-02-17-raw-strings/raw.png" align="left" height="138" style="margin: 10px"></p>
+<p>… 🤦‍♂️ so a few days ago, the <a href="valentine.tada.science">valentine</a> 📦 hit CRAN, and on the morning of feb 14, I was eager to post something using it on various socials.</p>
+<p>I had already posted about it a few days ago using typical examples, e.g.&nbsp;<code>valentine::roses("dplyr")</code>, or <code>valentine::roses("data.table")</code> … so I wanted to post something different. 💡 the package had arrived on CRAN so why not inception it and do <code>valentine::roses("valentine")</code>.</p>
+<p>Obviously, the 🤖 does not know anything about an R package called <code>valentine</code>, which is the perfect use case for the <code>hint=</code> argument so can be used to add something to the prompt before it is sent to ChatGPT through the <a href="https://irudnyts.github.io/openai/">irudnyts/openai</a> package.</p>
+<iframe class="linkedin-post" src="https://www.linkedin.com/embed/feed/update/urn:li:activity:7163416742227083264" height="1062" width="504" frameborder="0" allowfullscreen="" title="Embedded post"></iframe>
+<p>I later realised I made a mistake, and so I almost 🗑️ the post to do it again, but then I thought I would write this post instead in the off chance that someone can learn from my mistake.</p>
+<p>Can you spot it ?</p>
+<section id="lets-talk-about-strings" class="level2">
+<h2 class="anchored" data-anchor-id="lets-talk-about-strings">Let’s talk about strings</h2>
+<p>In R, strings can contain <code>"</code> and <code>'</code> characters, the rules are simple. If you are inside a <code>"</code> string, you can have a <code>'</code> character, if you are inside a <code>'</code> string, you can have a <code>"</code> character without needing to escape them:</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"hello 'world'"</span></span></code></pre></div></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>[1] "hello 'world'"</code></pre>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">'bonjour "monde"'</span></span></code></pre></div></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>[1] "bonjour \"monde\""</code></pre>
+</div>
+</div>
+<p>And otherwise you need to escape them</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1"><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"ciao </span><span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">\"</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">mondo</span><span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">\"</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"</span></span></code></pre></div></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>[1] "ciao \"mondo\""</code></pre>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb7-1"><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">'hola </span><span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">\'</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">mundo</span><span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">\'</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">'</span></span></code></pre></div></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>[1] "hola 'mundo'"</code></pre>
+</div>
+</div>
+</section>
+<section id="raw-strings-attached" class="level2">
+<h2 class="anchored" data-anchor-id="raw-strings-attached">raw strings attached</h2>
+<p>🤢 escaping strings is a pain, so R 4.0.0 included raw strings, which you can learn more about in this <a href="https://josiahparry.com/posts/2023-01-19-raw-strings-in-r.html">article</a> from Josiah Parry. Bonus points for the Seinfeld gif.</p>
+<p><img src="https://tada.science/posts/2024-02-17-raw-strings/r400.png" class="img-fluid"></p>
+</section>
+<section id="back-to-valentine-and" class="level2">
+<h2 class="anchored" data-anchor-id="back-to-valentine-and">Back to valentine and 🤦‍♂️</h2>
+<p>We can then use raw strings to include a mix of single and double quotes, which is perfect for our use case here, because we can to augment the prompt <code>valentine::roses()</code> will compose with some information about what the package does.</p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Tip
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>The valentine package was released specially for this years’s valentine’s day, its description is: Uses ‘ChatGPT’ &lt;<a href="https://openai.com/" class="uri">https://openai.com/</a>&gt; to create poems about R packages. Currently contains the roses() function to make “roses are red, …” style poems and the prompt() function to only assemble the prompt without submitting it to ‘ChatGPT’.</p>
+</div>
+</div>
+<p>We have a happy mix of double quotes “roses are red, …” and single quotes: ‘ChatGPT’ so we can use raw strings.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb9" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb9-1">hint <span class="ot" style="color: #003B4F;
+background-color: null;
+font-style: inherit;">&lt;-</span> r<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"( The valentine package was released specially for this years's valentine's day, its description is: Uses 'ChatGPT' &lt;https://openai.com/&gt; to create poems about R packages. Currently contains the roses() function to make "</span>roses are red, ...<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">" style poems and the prompt() function to only assemble the prompt without submitting it to 'ChatGPT'. )"</span></span>
+<span id="cb9-2">hint</span></code></pre></div></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>[1] " The valentine package was released specially for this years's valentine's day, its description is: Uses 'ChatGPT' &lt;https://openai.com/&gt; to create poems about R packages. Currently contains the roses() function to make \"roses are red, ...\" style poems and the prompt() function to only assemble the prompt without submitting it to 'ChatGPT'. "</code></pre>
+</div>
+</div>
+<p>We would just need to supply <code>hint</code> to the corresponding argument, i.e.&nbsp;<code>valentine::roses("valentine", hint = r"( ... )")</code> except that instead 🤦‍♂️ I included <code>"valentine"</code> in the raw string.</p>
+<p>ChatGPT did not care much, but had to work from a weird prompt:</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb11" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb11-1">valentine<span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">::</span><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">prompt</span>(r<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"(valentine"</span>, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">hint =</span> <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"The valentine package [...] it to 'ChatGPT'.))"</span>)</span></code></pre></div></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>Make a 4 lines "roses are red ..." poem about the R package "valentine", hint = "The valentine package [...] it to 'ChatGPT'.)". Include a bunch of emojis. </code></pre>
+</div>
+</div>
+<p>instead of:</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb13" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb13-1">valentine<span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">::</span><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">prompt</span>(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"valentine"</span>, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">hint =</span> r<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"(The valentine package [...] it to 'ChatGPT'.))"</span>)</span></code></pre></div></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>Make a 4 lines "roses are red ..." poem about the R package "valentine". Include a bunch of emojis. The valentine package [...] it to 'ChatGPT'.)</code></pre>
+</div>
+</div>
+
+
+</section>
+
+ ]]></description>
+  <category>R</category>
+  <category>string</category>
+  <category>facepalm</category>
+  <guid>https://tada.science/posts/2024-02-17-raw-strings/</guid>
+  <pubDate>Sat, 17 Feb 2024 00:00:00 GMT</pubDate>
+  <media:content url="https://tada.science/posts/2024-02-17-raw-strings/raw.png" medium="image" type="image/png" height="166" width="144"/>
+</item>
+<item>
+  <title>🧢 httr2::req_perform_stream(round = ) ⚾️</title>
+  <dc:creator>Romain François</dc:creator>
+  <link>https://tada.science/posts/2024-02-15-httr2-req-perform-stream-round/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p><a href="https://httr2.r-lib.org"><img src="https://httr2.r-lib.org/logo.png" align="left" height="138" style="margin: 10px"></a> httr2 is an amazing 📦 from the <code>r-lib</code> team. Built on top of the strong foundations of <code>curl</code>, experience from the previous incarnation with <code>httr</code> and tidy principles and design, <code>httr2</code> is an easy goto for anything api related.</p>
+<p>But … I found a bug 🪲, or let’s call it a missed opportunity 🤓. TL;DR <a href="https://github.com/r-lib/httr2/pull/437">it was fixed</a>. Let’s rewind.</p>
+<section id="in-da-beginning-there-was-emoji" class="level2">
+<h2 class="anchored" data-anchor-id="in-da-beginning-there-was-emoji">In da beginning, there was emoji</h2>
+<p>🎉 aka <code>:tada:</code> is the best emoji, this is not open for debate 😂.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1">(tada <span class="ot" style="color: #003B4F;
+background-color: null;
+font-style: inherit;">&lt;-</span> emo<span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">::</span><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">ji</span>(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"tada"</span>))</span></code></pre></div></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>🎉 </code></pre>
+</div>
+</div>
+<p>Let’s dissect it with the help of 📦 <a href="https://github.com/ThinkR-open/utf8splain"><code>utf8splain</code></a> and <a href="https://github.com/ThinkR-open/uni"><code>uni</code></a> I totally forgot about. <code>tada</code> is a single code point emoji <code>U+1F389</code> aka <code>"\U1F389"</code> in R:</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">cat</span>(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"\U1F389"</span>)</span></code></pre></div></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>🎉</code></pre>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1">dplyr<span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">::</span><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">filter</span>(uni<span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">::</span>code, rune <span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">==</span> <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"U+1F389"</span>)</span></code></pre></div></div>
+<div class="cell-output cell-output-stdout">
+<pre><code># A tibble: 1 × 7
+      id rune    description     block                 countries languages type 
+   &lt;int&gt; &lt;chr&gt;   &lt;chr&gt;           &lt;chr&gt;                 &lt;chr&gt;     &lt;chr&gt;     &lt;chr&gt;
+1 127881 U+1F389 " Party Popper" miscellaneous-symbol… &lt;NA&gt;      &lt;NA&gt;      &lt;NA&gt; </code></pre>
+</div>
+</div>
+<p>In utf-8, i.e.&nbsp;the encoding to rule them all, 🎉 is encoded with 4 bytes that follow the convention explained in <a href="https://en.wikipedia.org/wiki/UTF-8#Encoding">the UTF-8 wikipedia page</a>. <code>11110000</code> : starts with <code>11110</code> to indicate it is a 4 bytes encoded code point (or rune 🀄️), followed by 3 continuation bytes that start with <code>10</code> : <code>10011111, 10001110, 10001001</code>.</p>
+<p>(<em>I still don’t know how to reveal the ansi escape codes in quarto, so using a screenshot instead so that you have colors 🌈).</em></p>
+<div class="quarto-figure quarto-figure-left">
+<figure class="figure">
+<p><img src="https://tada.science/posts/2024-02-15-httr2-req-perform-stream-round/tada.png" class="img-fluid quarto-figure quarto-figure-left figure-img"></p>
+</figure>
+</div>
+<p>Just like 🎉, many characters are encoded using more than on byte in utf-8 and other encodings.</p>
+</section>
+<section id="golem-poem" class="level2">
+<h2 class="anchored" data-anchor-id="golem-poem">golem poem</h2>
+<p>While we’re in <a href="https://thinkr.fr">ThinkR</a> realm (<code>uni</code> and <code>utf8splain</code>) are weekend 📦 we developed when I was working with them 💜, let’s look at what started this side quest of fixing a 🐞 in <code>httr2</code>. In the <a href="https://tada.science/posts/2024-02-02-tada-verse-poems/">tada::verse()</a> post I introduced a function to compose 📦 poems with ChatGPT via the <a href="https://github.com/mlverse/chattr">mlverse/chattr</a> package, and was annoyed that the function would not work to write a <a href="https://thinkr-open.github.io/golem/"><code>golem</code></a> poem.</p>
+<pre><code>&gt; chattr::chattr("Can you write a poem about the R package called 'golem'. Please add a bunch of emojis.")
+Sure! Here's a poem about the R package 'golem' with a bunch of emojis:
+
+Error in `discard()`:
+ℹ In index: 1.
+Caused by error:
+! `.p()` must return a single `TRUE` or `FALSE`, not `NA`.
+Run `rlang::last_trace()` to see where the error occurred.
+Warning messages:
+1: In strsplit(., "data: ") :
+  unable to translate 'data: {"id":"chatcmpl-8nsIIxlfPHfY8BhhuUu7NFsIO57AC","object":"chat.completion.chunk","created":1706897470,"model":"gpt-3.5-turbo-0613","system_fingerprint":null,"choices":[{"index":0,"delta":{"role":"assistant","content":""},"logprobs":null,"finish_re...' to a wide string
+2: In strsplit(., "data: ") : input string 1 is invalid</code></pre>
+<p>That was embarrassing and curbed my enthusiasm about sharing the poem with the team. I still did, but I had to use the normal ChatGPT app like a human instead of the api 😥.</p>
+</section>
+<section id="fixing-mlversechattr" class="level2">
+<h2 class="anchored" data-anchor-id="fixing-mlversechattr">Fixing mlverse/chattr</h2>
+<p><a href="https://github.com/mlverse/chattr">mlerse/chattr</a> is not the only R 📦 that can speak to <code>ChatGPT</code> and I successfully used <a href="https://irudnyts.github.io/openai/">irudnyts/openai</a> for another similar quest with the <code>valentine</code> package that writes <a href="https://tada.science/posts/2024-02-14-roses-are-red/">roses are red …</a> poems about packages. This does work, e.g.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb8-1">valentine<span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">::</span><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">roses</span>(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"golem"</span>)</span></code></pre></div></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>Roses are red, 🌹
+Golem is neat, 💫
+With R package power, 💪
+Coding dreams complete! ✨</code></pre>
+</div>
+</div>
+<p>The advantage of <code>mlverse/chattr</code> though is that is uses streaming to get tokens faster rather than wait for the whole poem to be composed.</p>
+<p>So naturally, I went for a dive on how <code>mlverse/chattr</code> works, using <a href="https://tada.science/posts/2024-02-04-snitch/">snitch</a> to get some understanding of its implementation, and sending <a href="https://github.com/mlverse/chattr/issues/63">a bottle in the issues</a> in case the <code>chattr</code> team wanted to spare my quest.</p>
+<p>I sent a first clunky <a href="https://github.com/mlverse/chattr/pull/64">pull request</a> that did the job, while looking kind of ugly and hacky. When that happens, that’s usually a good sign that this is a solution to the wrong problem, so I abandonned that PR and decided to go earlier in the 📦 chain and look at <a href="https://httr2.r-lib.org">r-lib/httr2</a> because <code>chattr</code> uses <code>httr2::req_perform_stream()</code> to … process the stream.</p>
+<p>The stream from ChatGPT is processed by fixed-size chunks of bytes, and so the problem was that on occasions, these chunks cut an emoji in the middle, which causes issues down the line:</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb10" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb10-1">tad <span class="ot" style="color: #003B4F;
+background-color: null;
+font-style: inherit;">&lt;-</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">charToRaw</span>(tada)[<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span><span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">:</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">3</span>]</span>
+<span id="cb10-2">tad</span></code></pre></div></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>[1] f0 9f 8e</code></pre>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb12" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb12-1"><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">rawToChar</span>(tad)</span></code></pre></div></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>[1] "\xf0\x9f\x8e"</code></pre>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb14" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb14-1"><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">nchar</span>(tad)</span></code></pre></div></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>[1] 2 2 2</code></pre>
+</div>
+</div>
+<p>This confused other parts of the <code>mlverse/chattr</code> codebase.</p>
+</section>
+<section id="fixing-r-libhttr2" class="level2">
+<h2 class="anchored" data-anchor-id="fixing-r-libhttr2">Fixing r-lib/httr2</h2>
+<p>Now that this was reframed as a missed <code>r-lib/httr2</code> opportunity, and I had been looking for an excuse to peep on how <code>httr2</code> works, I deep dived and opened a <a href="https://github.com/r-lib/httr2/pull/437">pull request</a> last week. Hadley started to review it the next day and we 🏓 on it and iterated a few times until we were happy about it.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://tada.science/posts/2024-02-15-httr2-req-perform-stream-round/pr.png" class="img-fluid quarto-figure quarto-figure-center figure-img"></p>
+</figure>
+</div>
+<p>It is now merged, and so will be released as part of the next <code>httr2</code> release, but you can take it for a spin with <code>pak::pak("r-lib/httr2")</code>.</p>
+<p>My initial proposal was to add a <code>req_perform_stream_lines()</code>, based on the idea that if we know the stream is text encoded in utf-8, instead of streaming all the bytes, and taking the risk that chunks might cut emojis or other character mid rune, we can buffer the bytes and process line by line.</p>
+<p>This kind of worked, but we ended up having the two sister functions <code>req_perform_stream()</code> and <code>req_perform_stream_lines()</code> that shared a lot of logic but were different. Something was off.</p>
+<p>We continued to iterate, and Hadley has been as usual generous with reviewing and improving the pull request. Hadley even contributed the tests that allowed us to 🏃‍♂️ the last kilometer 💚.</p>
+<p>We settled on adding the extra argument <code>round=</code> to the <code>req_perform_stream()</code> function, so that instead of processing fixed-size chunks of bytes, the callback function could receive a truncated sequence of bytes.</p>
+<p>Here is the updated documentation for <code>req_perform_stream()</code> :</p>
+<p><img src="https://tada.science/posts/2024-02-15-httr2-req-perform-stream-round/round.png" class="img-fluid"></p>
+<p>The default behavior remains <code>round = "byte"</code> so that the risk of the pull request being dispruptive is minimal, so by default the full chunk of <code>buffer_kb</code> kilobytes is sent to the <code>callback</code>.</p>
+<p>The added value of the pull request though is that you can now <code>round = "line"</code> so that the stream is buffered and cut at the last newline character, a new line is a character that is encoded in a single byte, i.e.&nbsp;its utf-8 representation is the same as its ascii <code>00001010</code> .</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb16" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb16-1">utf8splain<span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">::</span><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">runes</span>(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"</span><span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">\n</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"</span>)</span></code></pre></div></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>utf-8 encoded string with 1 runes
+
+U+000A   0A   00001010    New Line (Nl) : line feed (lf) : end of line (eol) : LF</code></pre>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb18" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb18-1">utf8splain<span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">::</span><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">bytes</span>(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"</span><span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">\n</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"</span>)</span></code></pre></div></div>
+<div class="cell-output cell-output-stdout">
+<pre><code># A tibble: 1 × 4
+     id byte  decimal binary  
+  &lt;int&gt; &lt;raw&gt;   &lt;int&gt; &lt;chr&gt;   
+1     1 0a         10 00001010</code></pre>
+</div>
+</div>
+<p>We also contemplated on implementing <code>round = "utf8"</code> to round at the last valid utf-8 sequence, but we eventually arbitrated that it’s probably not worth it at this stage.</p>
+<p>But <code>round =</code> is flexible enough to accomodate for other ways of rounding, and is passed through the internal <code>httr2::as_round_function()</code> :</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb20" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb20-1">as_round_function <span class="ot" style="color: #003B4F;
+background-color: null;
+font-style: inherit;">&lt;-</span> <span class="cf" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">function</span>(<span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">round =</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">c</span>(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"byte"</span>, <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"line"</span>),</span>
+<span id="cb20-2">                              <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">error_call =</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">caller_env</span>()) {</span>
+<span id="cb20-3">  <span class="cf" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">if</span> (<span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">is.function</span>(round)) {</span>
+<span id="cb20-4">    <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">check_function2</span>(round, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">args =</span> <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"bytes"</span>)</span>
+<span id="cb20-5">    round</span>
+<span id="cb20-6">  } <span class="cf" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">else</span> <span class="cf" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">if</span> (<span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">is.character</span>(round)) {</span>
+<span id="cb20-7">    round <span class="ot" style="color: #003B4F;
+background-color: null;
+font-style: inherit;">&lt;-</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">arg_match</span>(round, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">error_call =</span> error_call)</span>
+<span id="cb20-8">    <span class="cf" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">switch</span>(round,</span>
+<span id="cb20-9">      <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">byte =</span> <span class="cf" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">function</span>(bytes) <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">length</span>(bytes),</span>
+<span id="cb20-10">      <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">line =</span> <span class="cf" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">function</span>(bytes) <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">which</span>(bytes <span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">==</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">charToRaw</span>(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"</span><span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">\n</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"</span>))</span>
+<span id="cb20-11">    )</span>
+<span id="cb20-12">  } <span class="cf" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">else</span> {</span>
+<span id="cb20-13">    cli<span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">::</span><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">cli_abort</span>(</span>
+<span id="cb20-14">      <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">'{.arg round} must be "byte", "line" or a function.'</span>,</span>
+<span id="cb20-15">      <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">call =</span> error_call</span>
+<span id="cb20-16">    )</span>
+<span id="cb20-17">  }</span>
+<span id="cb20-18">}</span></code></pre></div></div>
+</div>
+<p>I’ll talk about <code>cli_abort()</code>, <code>arg_match()</code> and <code>error_call</code> some other day. Working on this pull request was great and I believe we end up with the right solution.</p>
+</section>
+<section id="fixing-mlversechattr-take-2" class="level2">
+<h2 class="anchored" data-anchor-id="fixing-mlversechattr-take-2">Fixing mlverse/chattr, take 2</h2>
+<p>With <code>req_perform_stream(round = "line")</code> it becomes much easier to fix the initial problem, so I could send a second <a href="https://github.com/mlverse/chattr/pull/65">pull request</a> there, and now with the dev version of <code>httr2</code> and the pull request of <code>chattr</code> we can finally enjoy the <code>golem</code> poem:</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb21" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb21-1"><span class="co" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;"># pak::pak("mlverse/chattr#65")</span></span>
+<span id="cb21-2">chattr<span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">::</span><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">chattr_use</span>(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"gpt35"</span>)</span></code></pre></div></div>
+<div class="cell-output cell-output-stderr">
+<pre><code></code></pre>
+</div>
+<div class="cell-output cell-output-stderr">
+<pre><code>── chattr </code></pre>
+</div>
+<div class="cell-output cell-output-stderr">
+<pre><code>• Provider: Open AI - Chat Completions</code></pre>
+</div>
+<div class="cell-output cell-output-stderr">
+<pre><code>• Path/URL: https://api.openai.com/v1/chat/completions</code></pre>
+</div>
+<div class="cell-output cell-output-stderr">
+<pre><code>• Model: gpt-3.5-turbo</code></pre>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb27" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb27-1">tada<span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">::</span><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">verse</span>(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"golem"</span>)</span></code></pre></div></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>Sure! Here's a poem about the R package 'golem' with a bunch of emojis:
+
+🌟 In the land of R, a package was born,
+🔧 Its name was 'golem', a tool to adorn.
+🏗️ With 🧱 and 🏗️, it built apps with ease,
+🌈 Adding colors and interactivity, oh please!
+
+📦 'Golem' wrapped up shiny, like a gift,
+🎁 Making web apps with a magical lift.
+🌐 It brought the power of the web to R,
+🖥️ Creating interfaces that would take you far.
+
+🔮 With 'golem', your app could be grand,
+🎨 Customizing the UI with a wave of your hand.
+📊 Visualizations, charts, and graphs,
+📝 All made possible with 'golem's' crafts.
+
+🔒 Security was 'golem's' top priority,
+🔐 Protecting your app with utmost sincerity.
+🔁 Continuous integration, deployment made smooth,
+🚀 Launching your app with a confident groove.
+
+🌟 So, if you seek to build apps with flair,
+🔧 'Golem' is the package that's beyond compare.
+🏗️ With its help, your dreams will come true,
+🌈 Creating web apps that will surely woo!</code></pre>
+</div>
+</div>
+
+
+</section>
+
+ ]]></description>
+  <category>package</category>
+  <category>httr2</category>
+  <category>R</category>
+  <category>emoji</category>
+  <guid>https://tada.science/posts/2024-02-15-httr2-req-perform-stream-round/</guid>
+  <pubDate>Thu, 15 Feb 2024 00:00:00 GMT</pubDate>
+  <media:content url="https://httr2.r-lib.org/logo.png" medium="image" type="image/png"/>
+</item>
+<item>
+  <title>🌹 Spread the 💜 for R 📦 with valentine::roses()</title>
+  <dc:creator>Romain François</dc:creator>
+  <link>https://tada.science/posts/2024-02-14-roses-are-red/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p><a href="https://valentine.tada.science"><img src="https://tada.science/posts/2024-02-14-roses-are-red/logo.png" align="left" height="138"></a> To get ready, <em>at least in the R world</em> 😝, for Valentine’s day, I’ve cooked a little R 📦 to spread the love by generating <em>Roses are Red, …</em> poems about packages using ChatGPT though the <a href="https://irudnyts.github.io/openai/">openai</a> package.</p>
+<p>You can install it with <code>pak::pak("tadascience/valentine")</code> and perhaps it will be released to CRAN in time for Valentine’s day, it’s in the pipeline.</p>
+<p>If you are not already set with an <code>OPENAI_API_KEY</code>, see you later in this article, otherwise let’s make some 🤖 poetry 🪶 📝</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1">valentine<span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">::</span><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">roses</span>(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"tidyverse"</span>)</span></code></pre></div></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>🌹 Roses are red, 📦
+✨ tidyverse is my love, 💕
+💡 It makes coding fun, 🤩
+🌈 With tidy data, I rise above! 📊</code></pre>
+</div>
+</div>
+<p>You can tweak the prompt that is sent with the <code>hint=</code> argument.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1">valentine<span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">::</span><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">roses</span>(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"lubridate"</span>, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">hint =</span> <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"make it kinky"</span>)</span></code></pre></div></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>Roses are red 🌹
+Lubridate keeps time in your bed 🕒💤
+Date parsing and manipulation so fine 😍💃
+It's the R package that sparks a kinky line! 🔥😉</code></pre>
+</div>
+</div>
+<p>Before you can use <code>valentine::roses()</code> you need to be setup with an API key you can get from <a href="https://platform.openai.com/account/api-keys">OpenAI</a>. Once you’re there, click the “Create new secret key”, name it whatever you like:</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://tada.science/posts/2024-02-14-roses-are-red/openai-key.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="384"></p>
+</figure>
+</div>
+<p>And then copy the secret key.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://tada.science/posts/2024-02-14-roses-are-red/openai-key-2.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="384"></p>
+</figure>
+</div>
+<p>… and store it in your <code>.Renviron</code> file, e.g.&nbsp;by using <code>usethis::edit_r_environ()</code></p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://tada.science/posts/2024-02-14-roses-are-red/renviron.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="384"></p>
+</figure>
+</div>
+<p>Restart R, and 🦆</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1">valentine<span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">::</span><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">roses</span>(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"data.table"</span>)</span></code></pre></div></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>Roses are 🔴, 
+Data.table is 💪,
+Efficient and 🚀,
+It's a 🎁 to me!</code></pre>
+</div>
+</div>
+
+
+
+ ]]></description>
+  <category>package</category>
+  <category>valentine</category>
+  <category>poetry</category>
+  <category>ai</category>
+  <category>love</category>
+  <guid>https://tada.science/posts/2024-02-14-roses-are-red/</guid>
+  <pubDate>Wed, 14 Feb 2024 00:00:00 GMT</pubDate>
+  <media:content url="https://tada.science/posts/2024-02-14-roses-are-red/logo.png" medium="image" type="image/png" height="145" width="144"/>
+</item>
+<item>
+  <title>📦 react</title>
+  <dc:creator>Romain François</dc:creator>
+  <link>https://tada.science/posts/2024-02-09-react/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p><a href="https://react.tada.science"><img src="https://tada.science/posts/2024-02-09-react/react.png" align="left" height="138"></a> I’ve had a few opportunities to do some shiny apps recently, and an old itch resurfaced, and so what I tend to do in those situations is make a package 📦, so let me introduce the <a href="https://react.tada.science">react</a> package. it’s on CRAN already, so you can get it the usual ways.</p>
+<p>Perhaps you are here because you believe this has something to do with <a href="https://react.dev">React</a>, and in that case I’m sorry to disappoint. However, please stay, I won’t use much of your time 🐇.</p>
+<p>Take this code for a simple shiny server function:</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1">server <span class="ot" style="color: #003B4F;
+background-color: null;
+font-style: inherit;">&lt;-</span> <span class="cf" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">function</span>(input, output) {</span>
+<span id="cb1-2"></span>
+<span id="cb1-3">  dataInput <span class="ot" style="color: #003B4F;
+background-color: null;
+font-style: inherit;">&lt;-</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">reactive</span>({</span>
+<span id="cb1-4">    <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">getSymbols</span>(input<span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">$</span>symb, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">src =</span> <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"yahoo"</span>,</span>
+<span id="cb1-5">               <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">from =</span> input<span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">$</span>dates[<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span>],</span>
+<span id="cb1-6">               <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">to =</span> input<span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">$</span>dates[<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2</span>],</span>
+<span id="cb1-7">               <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">auto.assign =</span> <span class="cn" style="color: #8f5902;
+background-color: null;
+font-style: inherit;">FALSE</span>)</span>
+<span id="cb1-8">  })</span>
+<span id="cb1-9"></span>
+<span id="cb1-10">  output<span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">$</span>plot <span class="ot" style="color: #003B4F;
+background-color: null;
+font-style: inherit;">&lt;-</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">renderPlot</span>({</span>
+<span id="cb1-11">    <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">chartSeries</span>(<span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">dataInput</span>(), <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">theme =</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">chartTheme</span>(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"white"</span>),</span>
+<span id="cb1-12">                <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">type =</span> <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"line"</span>, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">log.scale =</span> input<span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">$</span>log, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">TA =</span> <span class="cn" style="color: #8f5902;
+background-color: null;
+font-style: inherit;">NULL</span>)</span>
+<span id="cb1-13">  })</span>
+<span id="cb1-14"></span>
+<span id="cb1-15">}</span></code></pre></div></div>
+</div>
+<p>It defines the <code>dataInput</code> reactive, and then uses it in the <code>renderPlot(expr=)</code> context by calling the function, i.e.&nbsp;<code>dataInput()</code> . The issue that I have with this is that one cannot distinguish easily between a call to a reactive expression, and a simple function call, e.g.&nbsp;a <code>geom_point()</code> call.</p>
+<p>The <code>react</code> package is there to help with this <em>insignificant</em> problem. Given the same reactive, with this 📦 you can instead invoke it with one of these forms: <code>react$dataInput</code> , <code>react[dataInput]</code> or <code>react[dataInput()]</code> so that the server code becomes for example:</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1">server <span class="ot" style="color: #003B4F;
+background-color: null;
+font-style: inherit;">&lt;-</span> <span class="cf" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">function</span>(input, output) {</span>
+<span id="cb2-2"></span>
+<span id="cb2-3">  dataInput <span class="ot" style="color: #003B4F;
+background-color: null;
+font-style: inherit;">&lt;-</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">reactive</span>({</span>
+<span id="cb2-4">    <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">getSymbols</span>(input<span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">$</span>symb, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">src =</span> <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"yahoo"</span>,</span>
+<span id="cb2-5">               <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">from =</span> input<span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">$</span>dates[<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span>],</span>
+<span id="cb2-6">               <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">to =</span> input<span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">$</span>dates[<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2</span>],</span>
+<span id="cb2-7">               <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">auto.assign =</span> <span class="cn" style="color: #8f5902;
+background-color: null;
+font-style: inherit;">FALSE</span>)</span>
+<span id="cb2-8">  })</span>
+<span id="cb2-9"></span>
+<span id="cb2-10">  output<span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">$</span>plot <span class="ot" style="color: #003B4F;
+background-color: null;
+font-style: inherit;">&lt;-</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">renderPlot</span>({</span>
+<span id="cb2-11">    <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">chartSeries</span>(react<span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">$</span>dataInput, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">theme =</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">chartTheme</span>(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"white"</span>),</span>
+<span id="cb2-12">                <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">type =</span> <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"line"</span>, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">log.scale =</span> input<span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">$</span>log, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">TA =</span> <span class="cn" style="color: #8f5902;
+background-color: null;
+font-style: inherit;">NULL</span>)</span>
+<span id="cb2-13">  })</span>
+<span id="cb2-14"></span>
+<span id="cb2-15">}</span></code></pre></div></div>
+</div>
+<p>What I like about this is that it makes inputs and reactive look more alike, and also makes it easier to search for reactive calls in your ide, etc …</p>
+<p>The dev version also make <code>react</code> an identity function, so that you can have a 4th alternative: <code>react(dataInput())</code> and here the idea is that you’d also wrap inputs, e.g.&nbsp;<code>react(input$symb)</code> for improved discoverability. This will, unless I realize it’s dumb 😵‍💫 be released in the spring 🌱 version of <code>react</code></p>
+
+
+
+ ]]></description>
+  <category>package</category>
+  <category>react</category>
+  <category>shiny</category>
+  <guid>https://tada.science/posts/2024-02-09-react/</guid>
+  <pubDate>Fri, 09 Feb 2024 00:00:00 GMT</pubDate>
+  <media:content url="https://tada.science/posts/2024-02-09-react/react.png" medium="image" type="image/png" height="140" width="144"/>
+</item>
+<item>
+  <title>snitch</title>
+  <dc:creator>Romain François</dc:creator>
+  <link>https://tada.science/posts/2024-02-04-snitch/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p><a href="https://snitch.tada.science"><img src="https://tada.science/posts/2024-02-04-snitch/logo.png" align="left" height="138"></a></p>
+<p>The snitch 📦 is one of those weekend experiments. In this particular case, it comes from <em>I don’t know how to use base::trace() and I want a thing that tells me how a particular function is called,</em> so I want to spy on a function.</p>
+<p>The name and logo of the package might be because I’ve started to read the first Harry Potter book to my 6 years old daughter 🧙.</p>
+<p>DALL-E gave a decent logo once I removed explicit HP references 🤷‍♂️, i.e.&nbsp;<em>“a small gold colored spherical object with wings”</em> instead of <em>“the golden snitch”:</em></p>
+<blockquote class="blockquote">
+<p>Can you make an hexagon logo for an R package called snitch, inspired by a small gold colored spherical object with wings. The package goal is to spy on function calls.</p>
+</blockquote>
+<p>Anyway 🤖, let’s dive in, you can install it with <code>pak::pak("tadascience/snitch")</code> I’m not sure at this point this will make its way to CRAN.</p>
+<p>The package has <code>snitch::fun()</code> to spy on a function … <em>(I don’t know how to get the colors in quarto so let’s go with a screenshot)</em>. You first get a <a href="https://cli.r-lib.org/reference/cli_rule.html">rule</a> with breadcrumbs of functions that are spyed on, and then their arguments, courtesy of <code>ls.str()</code> :</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://tada.science/posts/2024-02-04-snitch/fun.png" class="img-fluid quarto-figure quarto-figure-center figure-img"></p>
+</figure>
+</div>
+<p>… and <code>snitch::pkg()</code> to spy on functions from a package.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">suppressPackageStartupMessages</span>(<span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">library</span>(dplyr))</span>
+<span id="cb1-2">snitch<span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">::</span><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">pkg</span>(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"dplyr"</span>, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">pattern =</span> <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"^summarise_"</span>)</span>
+<span id="cb1-3"></span>
+<span id="cb1-4">mtcars <span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">%&gt;%</span></span>
+<span id="cb1-5">  <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">summarise</span>(<span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">mean =</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">mean</span>(disp), <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">n =</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">n</span>())</span></code></pre></div></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>── summarise_cols ──────────────────────────────────────────────────────────────
+   by : List of 3
+    $ type : chr "ungrouped"
+    $ names: chr(0) 
+    $ data : tibble [1 × 1] (S3: tbl_df/tbl/data.frame)
+   data : 'data.frame': 32 obs. of  11 variables:
+    $ mpg : num  21 21 22.8 21.4 18.7 18.1 14.3 24.4 22.8 19.2 ...
+    $ cyl : num  6 6 4 6 8 6 8 4 4 6 ...
+    $ disp: num  160 160 108 258 360 ...
+    $ hp  : num  110 110 93 110 175 105 245 62 95 123 ...
+    $ drat: num  3.9 3.9 3.85 3.08 3.15 2.76 3.21 3.69 3.92 3.92 ...
+    $ wt  : num  2.62 2.88 2.32 3.21 3.44 ...
+    $ qsec: num  16.5 17 18.6 19.4 17 ...
+    $ vs  : num  0 0 1 1 0 1 0 1 1 1 ...
+    $ am  : num  1 1 1 0 0 0 0 0 0 0 ...
+    $ gear: num  4 4 4 3 3 3 3 4 4 4 ...
+    $ carb: num  4 4 1 1 2 1 4 2 2 4 ...
+   dots : List of 2
+    $ mean: language ~mean(disp)
+    $ n   : language ~n()
+   error_call : &lt;environment: 0x107937698&gt; 
+   verb :  chr "summarise"
+── summarise_cols ⬢ FUN ────────────────────────────────────────────────────────
+   mask : Classes 'DataMask', 'R6' &lt;DataMask&gt;
+     Public:
+       add_one: function (name, chunks, result) 
+       clone: function (deep = FALSE) 
+       current_cols: function (vars) 
+       current_key: function () 
+       current_non_group_vars: function () 
+       current_rows: function () 
+       current_vars: function () 
+       eval_all: function (quo) 
+       eval_all_filter: function (quos, env_filter) 
+       eval_all_mutate: function (quo) 
+       eval_all_summarise: function (quo) 
+       forget: function () 
+       get_current_data: function (groups = TRUE) 
+       get_current_group_id: function () 
+       get_current_group_id_mutable: function () 
+       get_current_group_size: function () 
+       get_current_group_size_mutable: function () 
+       get_keys: function () 
+       get_rlang_mask: function () 
+       get_rows: function () 
+       get_size: function () 
+       get_used: function () 
+       initialize: function (data, by, verb, error_call) 
+       is_grouped: function () 
+       is_rowwise: function () 
+       pick_current: function (vars) 
+       remove: function (name) 
+       resolve: function (name) 
+       set_current_group: function (group) 
+       unused_vars: function () 
+     Private:
+       by_names: 
+       chops: environment
+       current_data: list
+       env_current_group_info: environment
+       env_mask_bindings: environment
+       grouped: FALSE
+       keys: tbl_df, tbl, data.frame
+       rows: vctrs_list_of, vctrs_vctr, list
+       rowwise: FALSE
+       size: 32
+       verb: summarise 
+   quo :  language ~mean(disp)
+── summarise_cols ⬢ FUN ────────────────────────────────────────────────────────
+   mask : Classes 'DataMask', 'R6' &lt;DataMask&gt;
+     Public:
+       add_one: function (name, chunks, result) 
+       clone: function (deep = FALSE) 
+       current_cols: function (vars) 
+       current_key: function () 
+       current_non_group_vars: function () 
+       current_rows: function () 
+       current_vars: function () 
+       eval_all: function (quo) 
+       eval_all_filter: function (quos, env_filter) 
+       eval_all_mutate: function (quo) 
+       eval_all_summarise: function (quo) 
+       forget: function () 
+       get_current_data: function (groups = TRUE) 
+       get_current_group_id: function () 
+       get_current_group_id_mutable: function () 
+       get_current_group_size: function () 
+       get_current_group_size_mutable: function () 
+       get_keys: function () 
+       get_rlang_mask: function () 
+       get_rows: function () 
+       get_size: function () 
+       get_used: function () 
+       initialize: function (data, by, verb, error_call) 
+       is_grouped: function () 
+       is_rowwise: function () 
+       pick_current: function (vars) 
+       remove: function (name) 
+       resolve: function (name) 
+       set_current_group: function (group) 
+       unused_vars: function () 
+     Private:
+       by_names: 
+       chops: environment
+       current_data: list
+       env_current_group_info: environment
+       env_mask_bindings: environment
+       grouped: FALSE
+       keys: tbl_df, tbl, data.frame
+       rows: vctrs_list_of, vctrs_vctr, list
+       rowwise: FALSE
+       size: 32
+       verb: summarise 
+   quo :  language ~n()
+── summarise_build ─────────────────────────────────────────────────────────────
+   by : List of 3
+    $ type : chr "ungrouped"
+    $ names: chr(0) 
+    $ data : tibble [1 × 1] (S3: tbl_df/tbl/data.frame)
+   cols : List of 3
+    $ new    :List of 2
+    $ sizes  : int 1
+    $ all_one: logi TRUE</code></pre>
+</div>
+<div class="cell-output cell-output-stdout">
+<pre><code>      mean  n
+1 230.7219 32</code></pre>
+</div>
+</div>
+<p>Is it useful, I don’t know, but I like it, and I prefer typing <code>snitch::fun()</code> than remembering how to use <code>trace()</code>.</p>
+
+
+
+ ]]></description>
+  <category>R</category>
+  <category>snitch</category>
+  <guid>https://tada.science/posts/2024-02-04-snitch/</guid>
+  <pubDate>Sun, 04 Feb 2024 00:00:00 GMT</pubDate>
+  <media:content url="https://tada.science/posts/2024-02-04-snitch/logo.png" medium="image" type="image/png" height="144" width="144"/>
+</item>
+<item>
+  <title>tada::verse() poetry</title>
+  <dc:creator>Romain François</dc:creator>
+  <link>https://tada.science/posts/2024-02-02-tada-verse-poems/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p>I just received the <em>Thanks, on its way to CRAN</em> email 📧 about the <a href="tada.tada.science">tada</a> package 🎉, so it’s a good time for a celebration, and what better way to celebrate than with a dash of poetry.</p>
+<p>The <code>@dev</code> version gains a <code>verse()</code> function to write poetry about R packages, thanks for the heavy lifting of the <a href="https://mlverse.github.io/chattr/">mlverse/chattr</a> 📦. We try to maintain a <code>@main</code> branch that could be released at any time, and <code>chattr</code> is not yet released. We hope it will be for the spring 🌤️ release of <a href="tada.tada.science">tada</a>, but it will be for the meantime available in the <code>@dev</code> branch.</p>
+<div class="cell">
+<div class="cell-output cell-output-stderr">
+<pre><code></code></pre>
+</div>
+<div class="cell-output cell-output-stderr">
+<pre><code>── chattr </code></pre>
+</div>
+<div class="cell-output cell-output-stderr">
+<pre><code>• Provider: Open AI - Chat Completions</code></pre>
+</div>
+<div class="cell-output cell-output-stderr">
+<pre><code>• Path/URL: https://api.openai.com/v1/chat/completions</code></pre>
+</div>
+<div class="cell-output cell-output-stderr">
+<pre><code>• Model: gpt-3.5-turbo</code></pre>
+</div>
+</div>
+<p>So let’s dive right in and do some <a href="https://ggplot2.tidyverse.org">ggplot2</a> poetry 🪶</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://tada.science/posts/2024-02-02-tada-verse-poems/ggplot2.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="692"></p>
+</figure>
+</div>
+<p>For additional fun, we can write some poetry about a random package we discover with <a href="https://tada.tada.science/reference/pkg_roulette.html">tada::pkg_roulette()</a></p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb6-1">tada<span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">::</span><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">pkg_roulette</span>() <span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">|&gt;</span> tada<span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">::</span><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">verse</span>()</span></code></pre></div></div>
+</div>
+<div class="quarto-video"><video id="video_shortcode_videojs_video1" class="video-js vjs-default-skin vjs-big-play-centered vjs-fluid" controls="" preload="auto" data-setup="{}" title=""><source src="poetry.mov"></video></div>
+
+
+
+ ]]></description>
+  <category>R</category>
+  <category>ai</category>
+  <category>poetry</category>
+  <category>tada</category>
+  <guid>https://tada.science/posts/2024-02-02-tada-verse-poems/</guid>
+  <pubDate>Fri, 02 Feb 2024 00:00:00 GMT</pubDate>
+  <media:content url="https://tada.science/posts/2024-02-02-tada-verse-poems/image.png" medium="image" type="image/png" height="105" width="144"/>
+</item>
+<item>
+  <title>January 2024</title>
+  <dc:creator>Romain François</dc:creator>
+  <link>https://tada.science/posts/2024-01-31-january-2024/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p>It’s already time to sunset 🌅 january, so let’s obey the tradition of rounding up what happened on the previous month. Ok this is mostly a motivational tradition at this point, as it has happened exactly zero times in the past, but you gotta start somewhere right ?!</p>
+<section id="xeus-r" class="level2">
+<h2 class="anchored" data-anchor-id="xeus-r">xeus-r</h2>
+<p>This has been in the <code>|&gt;</code> line for a while, but we finally were able to announce the initial version of <a href="https://github.com/jupyter-xeus/xeus-r">xeus-r</a> and write 📝 about it <a href="https://blog.jupyter.org/meet-xeus-r-a-future-proof-jupyter-kernel-for-r-1adc5fdd09ab">the Jupyter blog</a>. <code>xeus-r</code> is a Jupyter kernel for R that is, as the name implies, based on the strong foundations of <a href="https://github.com/jupyter-xeus/xeus">Xeus</a>. Working on bootstrapping this project with the <a href="https://quantstack.net/">QuantStack</a> team has been a privilege. Our vision is that it is going to open many doors for the intersection of Jupyter and R users. There is still a lot to do, let’s go 🚀.</p>
+</section>
+<section id="tadascience" class="level2">
+<h2 class="anchored" data-anchor-id="tadascience">tada⬢science</h2>
+<p>I bought the <a href="https://tada.science">tada⬢science</a> domain a while back, but did not do much with it apart from leaving some breadcrumbs 🍞 here and there, but I’ve now bit the bullet 🚄 and dived in to <a href="https://quarto.org/">quarto</a> to start structuring the site and this blog. It’s early days at the time of writing this wrapup, i.e.&nbsp;the landing page mostly contain a 🎉 emoji, but what else do you need really, that’s the best emoji.</p>
+<p>I’ve asked ChatGPT what a tada scientist is, and this is one of this cases where the 🤖 was a bit unimaginative and gave me the typo treatment:</p>
+<blockquote class="blockquote">
+<p><em>It seems like there might be a typo in your question. Did you mean to ask about a “data scientist”? A data scientist is a professional who uses scientific methods, processes, algorithms, and systems to extract knowledge and insights from structured and unstructured data. They often apply their skills in statistics, data analysis, and machine learning to analyze data and generate actionable insights. If this is not what you meant, could you please clarify your question?</em></p>
+</blockquote>
+<p>… I would have prefered an hallucination 💭 in that instance, so I guess we are going to have to invent what is a tada⬢science, I’ll expand on that over time, but we can start with a new spin on the practice of data science. Let’s go from tidy data to tada duty 🤝.</p>
+</section>
+<section id="tada" class="level2">
+<h2 class="anchored" data-anchor-id="tada">tada 🎉</h2>
+<p>The <a href="tada.tada.science">tada</a> 📦 was born and is currently in the release process 🏓 with <a href="cran.r-project.org">CRAN</a>. It currently only ships the <code>pkg_roulette()</code> function for a fun and engaging way to discover new R packages. You can find our more (not really) about it in <a href="../../posts/2024-01-29-welcome-to-the-tadaverse/">this blog post</a> but if you’re in a rush, here it is again.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://tada.science/posts/2024-01-29-welcome-to-the-tadaverse/roulette.gif" class="img-fluid quarto-figure quarto-figure-center figure-img" width="429"></p>
+</figure>
+</div>
+<p>This was received with a bit of curiosity and enthusiasm <em>and a drop of “is that it?”</em> from the community when I posted about it on linkedin and various other socials. I can relate to both the enthusiasm and the frustration, it’s a 🐣 package at this point. It will serve as a host for various tools to support the practice of tada⬢science.</p>
+<iframe class="linkedin-post" src="https://www.linkedin.com/embed/feed/update/urn:li:activity:7157690935936499713" height="1062" width="504" frameborder="0" allowfullscreen="" title="Embedded post"></iframe>
+</section>
+<section id="you-r" class="level2">
+<h2 class="anchored" data-anchor-id="you-r">You &amp; R</h2>
+<p>One of my commitments for 2024 is the <em>You &amp; R</em> podcast, which I hinted at in this <a href="https://www.linkedin.com/posts/romain-francois_im-happy-to-share-so-lets-do-some-activity-7142468020257386496-ZjC_">linkedin post</a>. I received many applications through the survey I shared with the post, and I can’t wait to get started and have these conversations. <em>You &amp; R</em> is meant to be people centered safe place where we exchange stories about how we relate to R. I’ll invite people <code>across()</code> 😉 the spectrum of trajectories. No matter where you ® in your journey with our favorite data science tool, your story matters, and we’re all in this together. I want to hear and amplify stories about new R users who give us the privilege to hop on board this ⛵️ with us, as well as more experience R users.</p>
+<p>I’m currently in the process of gearing up 🎙️🎧 🎥 and learning about things 🛠️ like <a href="https://riverside.fm/">riverside</a>, so please bear with my while I upskill and stay tuned 🎶 for more <em>You &amp; R</em> news.</p>
+</section>
+<section id="bandwidth" class="level2">
+<h2 class="anchored" data-anchor-id="bandwidth">Bandwidth 🧘‍♂️</h2>
+<p>There is currently some available bandwidth here, so if you need a tada⬢scientist to help you with an R thing, please reach out, <a href="https://www.linkedin.com/in/romain-francois/">linkedin</a> is probably your safest bet right now, but I’m also in other socials 🦅 🦋 🐘 🧶. I’m confident you’ll find me.</p>
+</section>
+<section id="never-search-alone" class="level2">
+<h2 class="anchored" data-anchor-id="never-search-alone">Never Search Alone</h2>
+<p>I’ve enrolled in a <em>Job Search Council</em> following the approach described in the <a href="https://www.phyl.org">Never Search Alone</a> book 📖. Although, I would not say I’m actually job hunting per se, the approach and the group I’ve joined 💜 is flexible enough to accommodate the particularities of the tada⬢science journey. Finding about about <a href="https://www.phyl.org/">Never Search Alone</a> has been a pivotal moment in my transition from my previous work life. As much as fast reading the book front to cover in two days was exciting, actually doing the work with a JSC is another level, I would recommend it to anyone going through a work cross roads moment.</p>
+<p>Let’s see how it goes, but I’ll probably write about how I’m adapting the NSA approach to my specifics.</p>
+</section>
+<section id="reading" class="level2">
+<h2 class="anchored" data-anchor-id="reading">Reading</h2>
+<p>I’m committed to step up my reading habits, because there are a lot more things I want to apply my curiosity too. Last month I read <a href="https://www.learningtoscale.fr">Learning To Scale</a> with my reading partner. Thanks again <a href="https://www.linkedin.com/in/dianebeldame/">Diane</a> 👸 for the recommendation, and the book. <a href="https://amzn.eu/d/fstN3Hw">Learning to Lead, Leading to Learn</a> is next on my list on the same theme.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://tada.science/posts/2024-01-31-january-2024/scale.jpg" class="img-fluid quarto-figure quarto-figure-center figure-img" width="477"></p>
+</figure>
+</div>
+<p>Also finished <a href="https://alchemycoaching.life">Unbroken: the Trauma response is never wrong</a> on a totally different topic. <a href="https://alchemycoaching.life/podcasts">The trauma tapes</a> is one of my favourite podcasts and the book goes further.</p>
+<p><a href="https://open.spotify.com/show/122imavATqSE7eCyXIcqZL">What Now, with Trevor Noah</a> is an another one of my favourite podcasts, and the episode featuring Kerry Washington is what converted me to sign up to Audible. This is a fascinating story. Next on my Audible queue is Viola Davis’s <em>Finding Me</em>.</p>
+<p>On the more technical front, I’ll go through <a href="https://cppstd20.com">C++20: the complete guide</a> because there seems to be a lot of interesting new things happening in C++ 🤓🚀.</p>
+
+
+</section>
+
+ ]]></description>
+  <category>wrapup</category>
+  <guid>https://tada.science/posts/2024-01-31-january-2024/</guid>
+  <pubDate>Wed, 31 Jan 2024 00:00:00 GMT</pubDate>
+  <media:content url="https://tada.science/posts/2024-01-31-january-2024/pelote.png" medium="image" type="image/png" height="90" width="144"/>
+</item>
+<item>
+  <title>Welcome to the tada⬢verse</title>
+  <dc:creator>Romain François</dc:creator>
+  <link>https://tada.science/posts/2024-01-29-welcome-to-the-tadaverse/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p>This is the first article for the tada<span style="color:pink; font-size: 120%">⬢</span>science blog, so before we deep dive into changing the world, let’s have some fun 🛝.</p>
+<p>When I <a href="https://www.linkedin.com/posts/romain-francois_im-happy-to-share-so-lets-do-some-activity-7142468020257386496-ZjC_">linkedined</a> about the <em>You &amp; R</em> upcoming podcast 🎙️ back in December, I shared some code on <a href="https://bit.ly/you-and-R">the survey</a> with potential guests.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://tada.science/posts/2024-01-29-welcome-to-the-tadaverse/survey.png" class="img-fluid quarto-figure quarto-figure-center figure-img"></p>
+</figure>
+</div>
+<p>… but as I’m getting ready to launch 🚀 soon - more on that shortly 🕥 🕥 🕗 🕔 - I wanted something a bit more fun, so I wrote the <code>pkg_roulette()</code> function this morning and giftwrapped 🎁 it up as the <a href="https://tada.tada.science">tada</a> package that is on its way to CRAN. Over time, <a href="https://tada.tada.science">tada</a> will get more tools and will serve as a host for all things tada<span style="color:pink; font-size: 120%">⬢</span>science.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">library</span>(tada)</span></code></pre></div></div>
+<div class="cell-output cell-output-stderr">
+<pre><code>
+  🎉🎉                               🎉🎉
+  🎉🎉                               🎉🎉
+🎉🎉🎉🎉🎉🎉     🎉🎉🎉🎉🎉       🎉🎉🎉🎉🎉     🎉🎉🎉🎉🎉
+  🎉🎉                🎉🎉     🎉🎉   🎉🎉            🎉🎉
+  🎉🎉          🎉🎉🎉🎉🎉🎉   🎉🎉     🎉🎉   🎉🎉🎉🎉🎉🎉🎉
+  🎉🎉  🎉      🎉🎉     🎉🎉  🎉🎉     🎉🎉   🎉🎉      🎉🎉
+   🎉🎉🎉🎉      🎉🎉🎉🎉🎉     🎉🎉🎉🎉🎉🎉     🎉🎉🎉🎉🎉🎉</code></pre>
+</div>
+</div>
+<p>The <a href="http://tada.tada.science/reference/pkg_roulette.html">pkg_roulette()</a> gives you the <code>time=</code> and <code>n=</code> arguments to control how long the roulette runs and how many packages it shows. It goes increasingly slowly during that time. You can also control the colors it uses with the <code>cols=</code> argument. But you don’t need to, the defaults are fine.</p>
+<p><img src="https://tada.science/posts/2024-01-29-welcome-to-the-tadaverse/roulette.gif" class="img-fluid"></p>
+<p><a href="https://tada.tada.science">tada</a> is on its way to CRAN, but you don’t need to wait, and you can start using it right now with:</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1">pak<span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">::</span><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">pak</span>(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"tadascience/tada"</span>)</span></code></pre></div></div>
+</div>
+<p>💡 You have ideas to improve it, awesome 👍 let’s chat about it on <a href="https://github.com/tadascience/tada">github</a>, on <a href="https://www.linkedin.com/posts/romain-francois_welcome-to-the-tadaverse-i-played-activity-7157690935936499713-gxoA">linkedin</a>, on <a href="https://x.com/romain_francois/status/1751951394439913520?s=20">X</a>, on <a href="https://bsky.app/profile/romainfrancois.bsky.social/post/3kk4ov2vgs52v">bluesky</a>, on <a href="https://mastodon.social/@romainfrancois/111839335940660715">mastodon</a>, on <a href="https://www.threads.net/@romain_francois">threads</a> or however you usually get in touch.</p>
+<p>🦘 don’t go too far, I’ll be back in this blog.</p>
+
+
+
+ ]]></description>
+  <category>tada</category>
+  <category>package</category>
+  <category>R</category>
+  <guid>https://tada.science/posts/2024-01-29-welcome-to-the-tadaverse/</guid>
+  <pubDate>Mon, 29 Jan 2024 00:00:00 GMT</pubDate>
+  <media:content url="https://tada.science/posts/2024-01-29-welcome-to-the-tadaverse/mini.png" medium="image" type="image/png" height="82" width="144"/>
+</item>
+</channel>
+</rss>
