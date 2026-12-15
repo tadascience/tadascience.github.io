@@ -43,7 +43,7 @@ and expanding ecosystems.
 ```{=html}
 <!-- The attributes keep the drawing presentable without styles.css, or with an
 older copy of it from the browser's cache. -->
-<svg class="tada-comb" width="432" text-anchor="middle" fill="#333333" viewBox="-657 -631 1315 1639" role="group" aria-label="The tada.science team">
+<svg class="tada-comb" width="333" text-anchor="middle" fill="#333333" viewBox="-657 -631 1315 1639" role="group" aria-label="The tada.science team">
   <defs><clipPath id="tada-comb-hex"><polygon points="0,-238.8 206.761,-119.4 206.761,119.4 0,238.8 -206.761,119.4 -206.761,-119.4"/></clipPath></defs>
   <polygon class="tada-comb-centre" fill="#e99ab9" points="0,-240 207.8,-120 207.8,120 0,240 -207.8,120 -207.8,-120"/>
   <a href="about.html" aria-label="Romain François, founder">
