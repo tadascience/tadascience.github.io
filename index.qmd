@@ -43,7 +43,7 @@ and expanding ecosystems.
 ```{=html}
 <!-- The attributes keep the drawing presentable without styles.css, or with an
 older copy of it from the browser's cache. -->
-<svg class="tada-comb" width="333" text-anchor="middle" fill="#333333" viewBox="-657 -631 1315 1639" role="group" aria-label="The tada.science team">
+<svg class="tada-comb" width="514" text-anchor="middle" fill="#333333" viewBox="-657 -631 1565 1262" role="group" aria-label="The tada.science team">
   <defs><clipPath id="tada-comb-hex"><polygon points="0,-238.8 206.761,-119.4 206.761,119.4 0,238.8 -206.761,119.4 -206.761,-119.4"/></clipPath></defs>
   <polygon class="tada-comb-centre" fill="#e99ab9" points="0,-240 207.8,-120 207.8,120 0,240 -207.8,120 -207.8,-120"/>
   <a href="about.html" aria-label="Romain François, founder">
@@ -89,7 +89,7 @@ older copy of it from the browser's cache. -->
     <g class="tada-comb-label" opacity="0"><text class="tada-comb-name" font-size="76" y="0">Simone</text><text class="tada-comb-role" y="62">AI planner</text></g>
   </a>
   <a href="#contact" aria-label="You? Let's talk">
-    <g transform="translate(0 754.4)"><g class="tada-comb-piece" style="--x:0px;--y:264px">
+    <g transform="translate(653.4 377.2)"><g class="tada-comb-piece" style="--x:228px;--y:132px">
       <polygon class="tada-comb-edge tada-comb-empty" fill="#ffffff" stroke="#b5b5b5" stroke-width="6" points="0,-234 202.605,-117 202.605,117 0,234 -202.605,117 -202.605,-117"/>
       <text class="tada-comb-name" font-size="76" y="32">You?</text>
     </g></g>

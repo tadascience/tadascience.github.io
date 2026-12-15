@@ -417,9 +417,7 @@ code span.at {
 
 .tada-comb {
     display: block;
-    /* Seven cells and a centre, in the height that six took: 1262 / 1639. */
-    width: 77%;
-    margin-inline: auto;
+    width: 100%;
     height: auto;
     margin-bottom: 1rem;
     overflow: visible;
