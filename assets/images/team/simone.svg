@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- tada.science AI team avatar: Simone -->
+  <!-- Shared: white canvas, a hexagon, grey robot head with dark screen face,
+       bolt ears, antenna topped by the tada-pink hexagon. -->
+  <!-- Simone: a lavender hexagon; a short chestnut bob under a teal beret,
+       after Simone Weil; a small hourglass pendant,
+       for the time there is; a level, attentive gaze. -->
+  <defs>
+    <clipPath id="hex">
+      <polygon points="256,16 463.8,136 463.8,376 256,496 48.2,376 48.2,136"/>
+    </clipPath>
+  </defs>
+  <rect width="512" height="512" fill="#ffffff"/>
+  <polygon points="256,16 463.8,136 463.8,376 256,496 48.2,376 48.2,136" fill="#e2d6f3"/>
+
+  <g clip-path="url(#hex)">
+  <g transform="translate(256 482) scale(0.86) translate(-256 -496)">
+  <g stroke="#444444" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+    <!-- body -->
+    <path d="M92,520 C92,446 160,410 256,410 C352,410 420,446 420,520 Z" fill="#444444"/>
+    <!-- hair, back: a short bob ending below the ears -->
+    <path d="M128,206 C120,280 122,330 142,350 L370,350 C390,330 392,280 384,206 Z"
+          fill="#7a4a2a" stroke="#4a2c18" stroke-width="7"/>
+    <!-- neck -->
+    <rect x="234" y="370" width="44" height="44" rx="6" fill="#bdbdbd"/>
+  </g>
+
+  <!-- hourglass pendant on a pink cord -->
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path d="M226,412 L256,444 L286,412" fill="none" stroke="#e99ab9" stroke-width="7"/>
+    <path d="M238,446 L274,446 L256,468 L274,490 L238,490 L256,468 Z"
+          fill="#ffffff" stroke="#e99ab9" stroke-width="6"/>
+    <path d="M246,484 L256,474 L266,484 Z" fill="#e99ab9"/>
+  </g>
+
+  <g stroke="#444444" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+    <!-- ears -->
+    <rect x="116" y="244" width="30" height="58" rx="9" fill="#444444"/>
+    <rect x="366" y="244" width="30" height="58" rx="9" fill="#444444"/>
+    <!-- head -->
+    <rect x="140" y="166" width="232" height="210" rx="46" fill="#f2f2f2"/>
+    <!-- screen -->
+    <rect x="168" y="214" width="176" height="126" rx="28" fill="#444444"/>
+    <!-- hair, front: a straight fringe -->
+    <path d="M138,232 C140,184 186,160 256,160 C326,160 372,184 374,232
+             C330,214 300,206 256,206 C212,206 182,214 138,232 Z"
+          fill="#7a4a2a" stroke="#4a2c18" stroke-width="7"/>
+    <!-- beret, tilted to the right, with its band -->
+    <path d="M122,190 C104,132 200,96 290,104 C368,110 420,140 398,192
+             C330,174 190,172 122,190 Z"
+          fill="#2f7378" stroke="#1d4a4d" stroke-width="7"/>
+    <path d="M128,188 C200,170 330,172 394,190" fill="none" stroke="#1d4a4d" stroke-width="10"/>
+    <!-- antenna, through the beret -->
+    <line x1="256" y1="140" x2="256" y2="96"/>
+    <polygon points="256,58 273.3,68 273.3,88 256,98 238.7,88 238.7,68" fill="#e99ab9" stroke-width="7"/>
+  </g>
+
+  <!-- face on the screen: a level, attentive gaze and a small smile -->
+  <g fill="none" stroke="#e99ab9" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="220" cy="278" r="12" fill="#e99ab9" stroke="none"/>
+    <circle cx="292" cy="278" r="12" fill="#e99ab9" stroke="none"/>
+    <path d="M200,248 L238,248" stroke-width="7"/>
+    <path d="M274,248 L312,248" stroke-width="7"/>
+    <path d="M240,316 Q256,326 272,316" stroke-width="6"/>
+  </g>
+  </g>
+  </g>
+</svg>
