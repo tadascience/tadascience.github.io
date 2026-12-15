@@ -24,6 +24,8 @@ website:
             href: https://tada.science/journal/
       - text: "<span role='img' aria-label='Packages' title='Packages'>📦</span>"
         menu:
+          - text: hera
+            href: https://r-jupyter.github.io/hera/
           - text: rhythm
             href: https://tada.science/rhythm/
       - text: About
