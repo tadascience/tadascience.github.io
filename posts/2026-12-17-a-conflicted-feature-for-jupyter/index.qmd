@@ -96,7 +96,7 @@ There is also [something to ask of conflicted](https://github.com/r-lib/conflict
 
 ## Try it
 
-You don't have to wait for the releases. With [pixi](https://pixi.sh), on macOS or Linux, the preview builds everything in one folder, and opens the notebook of the screenshots:
+You don't have to wait for xeus-r 1.0.0 to try this. With [pixi](https://pixi.sh), on macOS or Linux, the preview builds everything in one folder, and opens the notebook of the screenshots:
 
 ```bash
 git clone https://github.com/r-jupyter/jupyterlab-r-conflicted
