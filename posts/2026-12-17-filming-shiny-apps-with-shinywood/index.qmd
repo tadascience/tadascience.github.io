@@ -43,7 +43,7 @@ A movie is worth a thousand clicks 🍿:
 
 ## The script
 
-Nobody held the mouse. This is "Reactivity", an example app that comes with "The shiny" 😱, and this is all it took:
+Nobody held the mouse. This is the example "reactivity" app that comes with 😱 *The Shiny* 😱, and this is the script:
 
 ``` r
 library(shinywood)
