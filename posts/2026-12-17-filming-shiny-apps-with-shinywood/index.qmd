@@ -1,0 +1,117 @@
+---
+title: "A movie is worth a thousand words"
+description: "shinywood is a new R package that films demo videos of Shiny apps from a script. When the app changes, run the script again."
+author:
+  - name: Romain François
+    affiliation: tada⬢science
+    affiliation-url: https://tada.science
+date: 2026-12-17
+categories: [R, shiny, package, shinywood]
+image: "https://images.unsplash.com/photo-1594663805807-29a7cc1847c0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY1ODMyfDB8MXxhbGx8fHx8fHx8fHwxNzk3NTMzMDMwfA&ixlib=rb-4.1.0&q=80&w=1080"
+image-alt: "The Hollywood sign on its hill, under a pink and orange sunset"
+photo:
+  url: "https://unsplash.com/photos/white-concrete-building-on-top-of-mountain-during-sunset-6QDvwq2Fjsc?utm_source=iconographe&utm_medium=referral"
+  author: "Venti Views"
+---
+
+![](https://images.unsplash.com/photo-1594663805807-29a7cc1847c0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY1ODMyfDB8MXxhbGx8fHx8fHx8fHwxNzk3NTMzMDMwfA&ixlib=rb-4.1.0&q=80&w=1080){fig-alt="The Hollywood sign on its hill, under a pink and orange sunset"}
+
+::: photo-credit
+Photo by [Venti Views](https://unsplash.com/@ventiviews?utm_source=iconographe&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=iconographe&utm_medium=referral) [Found with [`iconographe`](https://github.com/tadascience/iconographe)]{.photo-found}
+:::
+
+<a href="https://tada.science/shinywood/"><img src="logo.svg" alt="The shinywood logo: a clapperboard with a bar chart and a mouse pointer, in a pink hexagon." align="right" height="140" style="margin: 10px"/></a>
+
+A demo video of a Shiny app is out of date as soon as the app changes, and then nobody remakes it. With [shinywood](https://tada.science/shinywood/), the video is an R script. When the app changes, run it again.
+
+::: {.callout-important title="Romain"}
+What was the moment that made you want this? And why "shinywood"?
+:::
+
+## The movie
+
+```{=html}
+<video src="https://tada.science/shinywood/articles/reactivity.mp4"
+  poster="https://tada.science/shinywood/articles/reactivity.jpg"
+  width="1280" height="720" preload="none" controls muted playsinline
+  style="width: 100%; height: auto; border: 1px solid var(--tada-border)"
+  aria-label="The Reactivity example app of shiny. The pointer opens the menu of datasets and chooses cars: the summary and the table change. Then it clicks on the caption, the view zooms in on it, and Speed and stopping distance is typed, which becomes the title of the page. The view zooms out."></video>
+```
+
+## The script
+
+Nobody held the mouse. This is "Reactivity", an example app that comes with shiny, and this is all it took:
+
+``` r
+library(shinywood)
+
+app <- system.file("examples-shiny", "03_reactivity", package = "shiny")
+
+movie(app, "reactivity.mp4") |>
+  say("The page follows what you choose", seconds = 2) |>
+  click("dataset") |>
+  click("[data-value=cars]") |>
+  pause(1) |>
+  say("And what you type") |>
+  click("caption") |>
+  zoom_in("caption", zoom = 1.8) |>
+  type("Speed and stopping distance", replace = TRUE) |>
+  pause(1.5) |>
+  zoom_out() |>
+  pause(1) |>
+  expect_text("h3", "Speed and stopping distance") |>
+  expect_text("summary", "dist") |>
+  film()
+```
+
+`movie()` and the steps only describe: nothing happens before `film()`, which plays them in the real app. The pointer, the captions and the zoom come from shinywood. So does what you don't see: it waits for Shiny between steps, and does not film the wait.
+
+## The blooper
+
+Then someone replaces `cars` with `faithful` in the app, and forgets about the video. The same script now says:
+
+```
+Error:
+! Step 3 of 13 failed: `click("[data-value=cars]")`.
+ℹ This is what it looked like: 'reactivity-failed.jpg'.
+Caused by error:
+! Nothing on the page matches `"[data-value=cars]"`.
+```
+
+![`reactivity-failed.jpg`: the menu is open, and `cars` is not there.](reactivity-failed.jpg){fig-alt="The Reactivity app with its menu of datasets open. The choices are rock, pressure and faithful. The caption says: The page follows what you choose."}
+
+No video is better than a wrong one.
+
+## Now showing
+
+Commit the script, not the video, and film when your website is built. The repository is also a [GitHub action](https://tada.science/shinywood/articles/github-actions.html):
+
+``` yaml
+- uses: tadascience/shinywood@actions/v1
+  with:
+    script: website/demo.R
+```
+
+shinywood started as a script that filmed another Shiny app, for its website. That script was 196 lines, with its own code to start the app, drive Chrome and make the video. Now it is 67, mostly the scenario.
+
+## The credits
+
+[chromote](https://rstudio.github.io/chromote/) does the hard part, which is talking to Chrome from R. [shinytest2](https://rstudio.github.io/shinytest2/) builds on it too, to test your app: use it for that. shinywood only makes movies.
+
+It is experimental and not on CRAN, and the names of functions may change. A few things to know before you film:
+
+- The app plays in real time, but the video counts in images, so animations can look too fast.
+- Menus drawn by the operating system are not filmed, and fonts are those of the machine.
+- Text stays sharp when you zoom in. Plots get a little softer.
+
+## Your turn
+
+``` r
+pak::pak("tadascience/shinywood")
+```
+
+You also need Chrome, and the av package or `ffmpeg`. [Make a movie](https://tada.science/shinywood/articles/reactivity.html) goes through the script step by step.
+
+::: {.callout-important title="Romain"}
+What do you want to film next, or hope that others will?
+:::
