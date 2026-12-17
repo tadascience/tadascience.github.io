@@ -28,18 +28,11 @@ So I tried. The result is a feature called `"conflicted"`, for R notebooks that 
 
 ## What it might look like
 
-```r
-jupyter::setup("conflicted")
+First, we setup jupyter lab with some R capabilities, including the `"conflicted"` capability shipped by `jupyter.conflicted`: the R-side of the experiment. `jupyter` is not released yet either: it has to wait for `xeus-r 1.0.0`, which should come around Christmas 🎄.
 
-library(dplyr)
-library(conflicted)
-```
+![](setup.png){fig-alt="The output of the cell jupyter::setup(conflicted): the peacock feather of r-jupyter, the core features Errors, Notifications and Status bar, and Conflicts as an additional one, from jupyter.conflicted, each with a check mark."}
 
-The first line uses [jupyter](https://r-jupyter.github.io/jupyter/), which attaches the core [r-jupyter](https://github.com/r-jupyter) packages, and here an additional one, [jupyter.conflicted](https://r-jupyter.github.io/jupyter.conflicted/). jupyter is not released yet either: it has to wait for xeus-r 1.0.0, which should come around Christmas.
-
-![What `jupyter::setup("conflicted")` shows: the features that work in this notebook.](setup.png){fig-alt="The output of the cell jupyter::setup(conflicted): the peacock feather of r-jupyter, the core features Errors, Notifications and Status bar, and Conflicts as an additional one, from jupyter.conflicted, each with a check mark."}
-
-From there, the conflicts show in a sidebar, before any of them is an error:
+From there, after loading `dplyr` and `conflicted` the conflicts show in a sidebar, before any of them is an error:
 
 ![Two conflicts, `filter()` and `lag()`, in the sidebar and counted in the status bar.](explorer.png){fig-alt="JupyterLab with a Conflicts sidebar. It lists filter and lag, each with dplyr and stats, and the buttons Declare and Session for each package. The status bar says 2 conflicts."}
 
@@ -55,49 +48,41 @@ conflicted still decides what a conflict is, and how it is resolved. We only sho
 
 ## Conflicted about it
 
-::: {.callout-important title="To be written by Romain"}
-This section needs your opinions. Below are the facts they can start from. Remove this box before publishing.
-:::
-
 - **Deciding as you go.** The main difference with a strict policy in base R, as Hadley explains, is when you choose: with conflicted, if you never call `lag()`, you never have to decide which one you want. Our sidebar lists `lag()` straight away, and the status bar counts it.
-- **A button that writes code.** The choice ends up in the notebook, where it belongs, but you did not type it.
-- **A card in place of an error.** conflicted's error is a good one, and it is now one click away.
-- **No `dplyr::filter()`.** It is the first thing conflicted suggests, and our card does not offer it yet.
+- **A button that writes code.** The choice ends up in the notebook, where it belongs, but you did not type it. If `jupyter.conflicted` ever gets released, perhaps that should be informed by an option or something.
+- **A card in place of an error.** conflicted's error is a good one, and it is now one click away. We could also choose to leave as-is and show a notification with the choice instead. Maybe that's less intrusive ?
+- **No `dplyr::filter()`.** It is the first thing conflicted suggests, and our card does not offer it yet. Maybe it should ? I rarely prefix packages that I load with `library()`.
 
 ## Not conflicted about these
 
 The other goal was to build a feature that is not part of the core packages, on top of them, and see what was missing. Two things were, and they are useful whatever happens to this one.
 
-**Reacting to uncaught errors.** To show the card, a package has to know that a cell is about to fail. R has `globalCallingHandlers()` for this, but a package can't call it while a cell runs, because the kernel's own handlers are already on the stack. Our first version used the `error` option instead, which belongs to the user. Now the kernel lets [any package register a handler](https://github.com/jupyter-xeus/xeus-r/pull/359), through [hera](https://r-jupyter.github.io/hera/reference/on_uncaught_error.html):
+**Reacting to uncaught errors.** To show the card, a package has to know that a cell is about to fail. R has `globalCallingHandlers()` for this, but a package can't call it while a cell runs, because the kernel's own handlers are already on the stack. Our first version used the `error` option instead, which belongs to the user. Now the kernel lets [any package register a handler](https://github.com/jupyter-xeus/xeus-r/pull/359), through [hera](https://r-jupyter.github.io/hera/reference/on_uncaught_error.html) 🦚.
 
-```r
+``` r
 hera::on_uncaught_error(function(condition) {
   if (inherits(condition, "my_package_error")) {
-    hera::display("How to fix it")
+    # do something
   }
 })
 ```
 
 What the handler displays shows before the error. Neither the kernel nor hera knows anything about conflicted.
 
+**An issue in conflicted.** There is also [something to ask of conflicted](https://github.com/r-lib/conflicted/issues/135). Its error has no class, and the function and its packages are only in the message. We don't want to parse a message, so we look for conflicted's own function in the calls that led to the error. It works, but a classed error that carries this information would be simpler, and useful outside of Jupyter too.
+
 **Notifications that ask.** [jupyter.notifications](https://r-jupyter.github.io/jupyter.notifications/articles/tour.html#asking-the-user-to-choose) could already say something while your code runs. Now it can also ask, with a function for each answer:
 
 ![The question, as a notification, and the code that asks it.](notification.png){fig-alt="A cell calls notify_warning() with the question Which data set should the analysis use? and two actions, Sample and Full, each with a function that sets an option. At the bottom right, the notification asks the question, with the buttons Sample and Full."}
 
-Funnily enough, the conflicted feature does not use these buttons: the sidebar and the card do the asking.
-
-There is also [something to ask of conflicted](https://github.com/r-lib/conflicted/issues/135). Its error has no class, and the function and its packages are only in the message. We don't want to parse a message, so we look for conflicted's own function in the calls that led to the error. It works, but a classed error that carries this information would be simpler, and useful outside of Jupyter too.
-
 ## Try it
 
-You don't have to wait for xeus-r 1.0.0 to try this. With [pixi](https://pixi.sh), on macOS or Linux, the preview builds everything in one folder, and opens the notebook of the screenshots:
+You don't have to wait 🎅 for `xeus-r 1.0.0` to try this. With [pixi](https://pixi.sh), on macOS or Linux, the preview builds everything in one folder, and opens the notebook of the screenshots:
 
-```bash
+``` bash
 git clone https://github.com/r-jupyter/jupyterlab-r-conflicted
 cd jupyterlab-r-conflicted
 pixi run preview
 ```
 
-I built all of this with [Claude Code](https://claude.com/claude-code), which makes it easier to try an idea without having to promise anything about it.
-
-The design, and what we don't know yet, are in [the roadmap](https://github.com/r-jupyter/roadmap/issues/19). Tell us there if you would do it differently, or if there is another package you would like to see in a notebook this way.
+The design, and what we don't know yet, are in [the roadmap](https://github.com/r-jupyter/roadmap/issues/19). Tell us there if you would do it differently, or if there is another package you would like to see in a notebook this way. Or if you're just ... conflicted.
