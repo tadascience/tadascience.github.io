@@ -1,0 +1,106 @@
+---
+title: "Give the photographer some credit"
+description: "iconographe is a new R package that finds a photograph for your blog post, and credits the person who took it."
+author:
+  - name: Romain François
+    affiliation: tada⬢science
+    affiliation-url: https://tada.science
+date: 2026-12-17
+categories: [R, package, iconographe, blogging]
+image: "https://images.unsplash.com/photo-1515923152115-758a6b16f35e?ixid=M3wxMTY1ODMyfDB8MXxzZWFyY2h8MXx8Y29uZmxpY3QlMjBiaXJkfGVufDB8MHx8fDE3OTc0OTQxNDh8MA&ixlib=rb-4.1.0&w=800"
+image-alt: "Three small birds perched together on a thin wire against a white background"
+draft: true
+---
+
+<a href="https://tada.science/iconographe/"><img src="logo.svg" alt="The iconographe logo: a camera lens whose six coloured blades open on a hexagon, in a light pink hexagon." align="right" height="160" style="margin: 10px"/></a>
+
+Every post on the [tidyverse blog](https://www.tidyverse.org/blog/) comes with a photograph, and a line that says who took it. Finding one means leaving the post you are writing: open [Unsplash](https://unsplash.com), search, download, come back, copy the address, copy the name.
+
+In French, the person who finds, clears and credits the pictures of a publication is an *iconographe*. Now there is an R package for that: [iconographe](https://tada.science/iconographe/).
+
+## Find it
+
+Say the post is about merge conflicts, and you would like a bird.
+
+```r
+library(iconographe)
+
+photos <- unsplash_search("conflict bird", orientation = "landscape")
+photos
+```
+
+```
+# A tibble: 10 × 9
+   photo       photographer     aspect_ratio description                         created_at         
+   <unsplash>  <chr>                   <dbl> <chr>                               <dttm>             
+ 1 _oNISBwMTwo Glen Carrie              1.5  Birds of a feather                  2018-01-14 09:48:29
+ 2 VYEBlG63bwc David Clode              1.50 Squabbling Welcome Swallows. Trini… 2023-06-26 03:32:24
+ 3 GprwK4uWFfs K V S T                  1.5  a flock of birds sitting on top of… 2021-01-15 06:10:18
+ 4 -kxZRvp9yeI Joshua J. Cotten         1.50 A fledgling couch's kingbird seeks… 2020-08-23 21:06:07
+ 5 RyJAmuH9GMk David Clode              1.5  A Scarlet Macaw and a Blue and Gol… 2025-06-07 01:50:27
+ 6 6zR3rFwom1s Sheila C                 1.5  Two seagulls standing on a pattern… 2025-09-21 07:59:25
+ 7 rf2Z1dsQCT4 Zoha Gohar               1.50 They cannot take it anymore.        2025-11-22 16:17:55
+ 8 8DiPXdXoN_8 shraga kopstein          1.50 Here are two pigeons that where bo… 2025-10-29 20:09:15
+ 9 YFsOvrFacxk Erwin Bosman             1.50 Two aggressive roosters engaged in… 2026-08-11 16:23:13
+10 x5I4ccYSYwM Sonar Shack              1.34 Red cardinal and dark bird with sp… 2026-07-08 13:39:54
+# Also: width, height, color, sponsor
+```
+
+It is a tibble, so dplyr works on it. But a tibble is an odd place to choose a picture, however good the descriptions are (number 7 😅).
+
+## Look at it
+
+In RStudio, the ids are links: click one, and the photograph shows up in the Viewer pane. Or look at all of them at once:
+
+```r
+unsplash_view(photos$photo)
+```
+
+Elsewhere the links depend on the console: some terminals open the photograph's page on Unsplash, and in a notebook the ids are just ids.
+
+## Use it
+
+```r
+unsplash_markdown(photos$photo[1], width = 800)
+```
+
+That gives two lines of Markdown, the image and its credit, and this is what they look like:
+
+![Three small birds perched together on a thin wire against a white background](https://images.unsplash.com/photo-1515923152115-758a6b16f35e?ixid=M3wxMTY1ODMyfDB8MXxzZWFyY2h8MXx8Y29uZmxpY3QlMjBiaXJkfGVufDB8MHx8fDE3OTc0OTQxNDh8MA&ixlib=rb-4.1.0&w=800)\
+Photo by [Glen Carrie](https://unsplash.com/@glencarrie?utm_source=iconographe&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=iconographe&utm_medium=referral), via [iconographe](https://tada.science/iconographe/)
+
+Not much of a conflict, but lovely birds.
+
+Paste the two lines in the post, or leave the call in a chunk of a Quarto document. If your blog keeps its photograph in the front matter, as the tidyverse blog does:
+
+```r
+unsplash_front_matter(photos$photo[1])
+```
+
+```yaml
+photo:
+  url: "https://unsplash.com/photos/three-birds-on-a-wire-_oNISBwMTwo?utm_source=iconographe&utm_medium=referral"
+  author: "Glen Carrie"
+```
+
+With `format = "quarto"`, you get the `image` and `image-alt` of a Quarto post too. This post uses them.
+
+## Credit where it is due
+
+Photographs on Unsplash are free to use, and their [guidelines for the API](https://help.unsplash.com/en/articles/2511245-unsplash-api-guidelines) ask for three things in return. The package does them for you:
+
+- **Say who took it**, with a link to their profile.
+- **Load the image from Unsplash**, so that its views are counted.
+- **Tell Unsplash when a photograph is used**, so that its photographer sees it in their statistics. Searching and previewing do not count, only using does.
+
+So iconographe does not save the image next to your post. If you would rather keep a local copy, as the tidyverse blog does, this is not the tool for that.
+
+## Yours
+
+```r
+pak::pak("iconographe")
+```
+
+You need a key from Unsplash, which is free and takes a few minutes: [here is how to get one](https://tada.science/iconographe/articles/api-key.html). A new key makes 50 requests an hour, and a search is one request. That is a lot of birds.
+
+iconographe is not affiliated with Unsplash. It is [on GitHub](https://github.com/tadascience/iconographe), where [issues](https://github.com/tadascience/iconographe/issues) are welcome.
