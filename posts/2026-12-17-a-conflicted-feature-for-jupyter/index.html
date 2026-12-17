@@ -1,0 +1,863 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Romain François">
+<meta name="dcterms.date" content="2026-12-17">
+<meta name="description" content="conflicted 1.3.0 is out, and it made me wonder what JupyterLab could add to it. An experiment, and what it left behind.">
+
+<title>A conflicted feature for Jupyter – tada⬢science</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+</style>
+
+
+<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../">
+<link href="../../favicon.ico" rel="icon">
+<script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../site_libs/bootstrap/bootstrap-6981f9b02de5cea1c6af801a2fa4d162.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+<link rel="stylesheet" href="../../styles.css">
+<meta property="og:title" content="A conflicted feature for Jupyter – tada⬢science">
+<meta property="og:description" content="conflicted 1.3.0 is out, and it made me wonder what JupyterLab could add to it. An experiment, and what it left behind.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1786465345938-5d834eae0606?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMTY1ODMyfDB8MXxzZWFyY2h8OXx8Y29uZmxpY3QlMjBiaXJkfGVufDB8MHx8fDE3OTc0OTQxNDh8MA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080">
+<meta property="og:site_name" content="tada⬢science">
+<meta property="og:image:alt" content="Two roosters with dark plumage sparring on a green grass lawn">
+<meta name="twitter:title" content="A conflicted feature for Jupyter – tada⬢science">
+<meta name="twitter:description" content="conflicted 1.3.0 is out, and it made me wonder what JupyterLab could add to it. An experiment, and what it left behind.">
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1786465345938-5d834eae0606?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMTY1ODMyfDB8MXxzZWFyY2h8OXx8Y29uZmxpY3QlMjBiaXJkfGVufDB8MHx8fDE3OTc0OTQxNDh8MA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080">
+<meta name="twitter:image:alt" content="Two roosters with dark plumage sparring on a green grass lawn">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top quarto-banner">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../../index.html">
+    <span class="navbar-title">tada<span class="tada-nav-hex">⬢</span>science</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../index.html#services"> 
+<span class="menu-text">Services</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../index.html#projects"> 
+<span class="menu-text">Projects</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../posts.html"> 
+<span class="menu-text">Blog</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-span-aria-hiddentrue📓span-journal" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text"><span aria-hidden="true">📓</span> Journal</span>
+    </a>
+    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-span-aria-hiddentrue📓span-journal">    
+        <li>
+    <a class="dropdown-item" href="https://tada.science/journal/">
+ <span class="dropdown-text">All entries</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-span-roleimg-aria-labelpackages-titlepackages📦span" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text"><span role="img" aria-label="Packages" title="Packages">📦</span></span>
+    </a>
+    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-span-roleimg-aria-labelpackages-titlepackages📦span">    
+        <li>
+    <a class="dropdown-item" href="https://r-jupyter.github.io/hera/">
+ <span class="dropdown-text">hera</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="https://tada.science/rhythm/">
+ <span class="dropdown-text">rhythm</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="../../about.html"> 
+<span class="menu-text">About</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../index.html#contact"> 
+<span class="menu-text">Let’s talk</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+            <div id="quarto-search" class="" title="Search"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<header id="title-block-header" class="quarto-title-block default page-columns page-full">
+  <div class="quarto-title-banner page-columns page-full">
+    <div class="quarto-title column-body">
+      <h1 class="title">A conflicted feature for Jupyter</h1>
+                  <div>
+        <div class="description">
+          conflicted 1.3.0 is out, and it made me wonder what JupyterLab could add to it. An experiment, and what it left behind.
+        </div>
+      </div>
+                          <div class="quarto-categories">
+                <div class="quarto-category">R</div>
+                <div class="quarto-category">jupyter</div>
+                <div class="quarto-category">conflicted</div>
+                <div class="quarto-category">open source</div>
+              </div>
+                  </div>
+  </div>
+    
+  <div class="quarto-title-meta-author">
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-heading">Affiliation</div>
+    
+      <div class="quarto-title-meta-contents">
+      <p class="author">Romain François </p>
+    </div>
+    <div class="quarto-title-meta-contents">
+          <p class="affiliation">
+              <a href="https://tada.science">
+              tada⬢science
+              </a>
+            </p>
+        </div>
+    </div>
+
+  <div class="quarto-title-meta">
+
+        
+      <div>
+      <div class="quarto-title-meta-heading">Published</div>
+      <div class="quarto-title-meta-contents">
+        <p class="date">December 17, 2026</p>
+      </div>
+    </div>
+    
+      
+    </div>
+    
+  
+  </header><div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#what-it-might-look-like" id="toc-what-it-might-look-like" class="nav-link active" data-scroll-target="#what-it-might-look-like">What it might look like</a></li>
+  <li><a href="#conflicted-about-it" id="toc-conflicted-about-it" class="nav-link" data-scroll-target="#conflicted-about-it">Conflicted about it</a></li>
+  <li><a href="#not-conflicted-about-these" id="toc-not-conflicted-about-these" class="nav-link" data-scroll-target="#not-conflicted-about-these">Not conflicted about these</a></li>
+  <li><a href="#try-it" id="toc-try-it" class="nav-link" data-scroll-target="#try-it">Try it</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content quarto-banner-title-block" id="quarto-document-content" tabindex="-1">
+
+
+
+
+
+<p><img src="https://images.unsplash.com/photo-1786465345938-5d834eae0606?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMTY1ODMyfDB8MXxzZWFyY2h8OXx8Y29uZmxpY3QlMjBiaXJkfGVufDB8MHx8fDE3OTc0OTQxNDh8MA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" class="img-fluid" alt="Two roosters with dark plumage sparring on a green grass lawn"></p>
+<div class="photo-credit">
+<p>Photo by <a href="https://unsplash.com/@erwinbosman?utm_source=iconographe&amp;utm_medium=referral">Erwin Bosman</a> on <a href="https://unsplash.com/?utm_source=iconographe&amp;utm_medium=referral">Unsplash</a> <span class="photo-found">Found with <a href="https://github.com/tadascience/iconographe"><code>iconographe::unsplash_search("conflict bird")</code></a></span></p>
+</div>
+<p>Hadley recently <a href="https://opensource.posit.co/blog/2026-12-16_conflicted-1-3-0/">announced conflicted 1.3.0</a>. If you have ever wondered which <code>filter()</code> you were calling, read his post first. I agree with him: eight years later, <a href="https://conflicted.r-lib.org/">conflicted</a> is still a great way to deal with conflicts.</p>
+<p>This is not an article about conflicted. It is about the question I had after reading: what could we offer on top of it, in JupyterLab?</p>
+<p>So I tried. The result is a feature called <code>"conflicted"</code>, for R notebooks that use the <a href="https://github.com/jupyter-xeus/xeus-r">xeus-r</a> kernel. It is an experiment. I don’t claim that this is the right experience, and it might never be released.</p>
+<section id="what-it-might-look-like" class="level2">
+<h2 class="anchored" data-anchor-id="what-it-might-look-like">What it might look like</h2>
+<p>First, we set up JupyterLab with some R capabilities, including the <code>"conflicted"</code> capability shipped by <a href="https://r-jupyter.github.io/jupyter.conflicted/"><code>jupyter.conflicted</code></a>: the R side of the experiment. <a href="https://r-jupyter.github.io/jupyter/"><code>jupyter</code></a> is not released yet either: it has to wait for <code>xeus-r 1.0.0</code>, which should come around Christmas 🎄.</p>
+<p><img src="setup.png" class="img-fluid" alt="The output of the cell jupyter::setup(conflicted): the peacock feather of r-jupyter, the core features Errors, Notifications and Status bar, and Conflicts as an additional one, from jupyter.conflicted, each with a check mark."></p>
+<p>From there, after loading <code>dplyr</code> and <code>conflicted</code>, the conflicts show in a sidebar, before any of them is an error:</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="explorer.png" class="img-fluid figure-img" alt="JupyterLab with a Conflicts sidebar. It lists filter and lag, each with dplyr and stats, and the buttons Declare and Session for each package. The status bar says 2 conflicts."></p>
+<figcaption>Two conflicts, <code>filter()</code> and <code>lag()</code>, in the sidebar and counted in the status bar.</figcaption>
+</figure>
+</div>
+<p>If you call <code>filter()</code> anyway, conflicted stops you, as it should. In a console, that is a message. In a notebook, it can be a question:</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="choice.png" class="img-fluid figure-img" alt="Under the cell nrow(filter(mtcars, cyl == 4)), a card says: Ambiguous function: filter(). 2 attached packages export it. Which one do you mean? dplyr::filter() keeps or drops rows that match a condition, stats::filter() is linear filtering on a time series. Each has the buttons Use and Session only. A link shows the error."></p>
+<figcaption>The cell failed, and asks which <code>filter()</code> you mean.</figcaption>
+</figure>
+</div>
+<p><strong>Use dplyr</strong> answers with code. It writes <code>conflicted::conflicts_prefer(dplyr::filter)</code> in a new cell, and runs that cell, so the notebook remembers the choice. <strong>Session only</strong> tells the kernel, and leaves the notebook alone. Then a button offers to run the failed cell again, but it never does so on its own.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="resolved.png" class="img-fluid figure-img" alt="The sidebar lists select as the only conflict left, and filter and lag as resolved, from dplyr. The notebook has two new cells that call conflicts_prefer(), and the card now has a button: Run the cell again."></p>
+<figcaption><code>filter()</code> was chosen from the card, and <code>lag()</code> from the sidebar. Only <code>select()</code> is left, from MASS.</figcaption>
+</figure>
+</div>
+<p>conflicted still decides what a conflict is, and how it is resolved. We only show it somewhere else. <a href="https://r-jupyter.github.io/jupyter.conflicted/articles/conflicts.html">The package’s website</a> has the full tour.</p>
+</section>
+<section id="conflicted-about-it" class="level2">
+<h2 class="anchored" data-anchor-id="conflicted-about-it">Conflicted about it</h2>
+<ul>
+<li><strong>Deciding as you go.</strong> The main difference with a strict policy in base R, as Hadley explains, is when you choose: with conflicted, if you never call <code>lag()</code>, you never have to decide which one you want. Our sidebar lists <code>lag()</code> straight away, and the status bar counts it.</li>
+<li><strong>A button that writes code.</strong> The choice ends up in the notebook, where it belongs, but you did not type it. If <code>jupyter.conflicted</code> ever gets released, perhaps that should be informed by an option or something.</li>
+<li><strong>A card in place of an error.</strong> conflicted’s error is a good one, and it is now one click away. We could also choose to leave it as is and show a notification with the choice instead. Maybe that’s less intrusive?</li>
+<li><strong>No <code>dplyr::filter()</code>.</strong> It is the first thing conflicted suggests, and our card does not offer it yet. Maybe it should? I rarely prefix packages that I load with <code>library()</code>.</li>
+</ul>
+</section>
+<section id="not-conflicted-about-these" class="level2">
+<h2 class="anchored" data-anchor-id="not-conflicted-about-these">Not conflicted about these</h2>
+<p>The other goal was to build a feature that is not part of the core packages, on top of them, and see what was missing. Two things were, and they are useful whatever happens to this one.</p>
+<p><strong>Reacting to uncaught errors.</strong> To show the card, a package has to know that a cell is about to fail. R has <code>globalCallingHandlers()</code> for this, but a package can’t call it while a cell runs, because the kernel’s own handlers are already on the stack. Our first version used the <code>error</code> option instead, which belongs to the user. Now the kernel lets <a href="https://github.com/jupyter-xeus/xeus-r/pull/359">any package register a handler</a>, through <a href="https://r-jupyter.github.io/hera/reference/on_uncaught_error.html">hera</a> 🦚.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>hera<span class="sc">::</span><span class="fu">on_uncaught_error</span>(<span class="cf">function</span>(condition) {</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>  <span class="cf">if</span> (<span class="fu">inherits</span>(condition, <span class="st">"my_package_error"</span>)) {</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>    <span class="co"># do something</span></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>  }</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>})</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>What the handler displays shows before the error. Neither the kernel nor hera knows anything about conflicted.</p>
+<p><strong>Notifications that ask.</strong> <a href="https://r-jupyter.github.io/jupyter.notifications/articles/tour.html#asking-the-user-to-choose">jupyter.notifications</a> could already say something while your code runs. Now it can also ask, with a function for each answer:</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="notification.png" class="img-fluid figure-img" alt="A cell calls notify_warning() with the question Which data set should the analysis use? and two actions, Sample and Full, each with a function that sets an option. At the bottom right, the notification asks the question, with the buttons Sample and Full."></p>
+<figcaption>The question, as a notification, and the code that asks it.</figcaption>
+</figure>
+</div>
+<p><strong>An issue in conflicted.</strong> There is also <a href="https://github.com/r-lib/conflicted/issues/135">something to ask of conflicted</a>. Its error has no class, and the function and its packages are only in the message. We don’t want to parse a message, so we look for conflicted’s own function in the calls that led to the error. It works, but a classed error that carries this information would be simpler, and useful outside of Jupyter too.</p>
+</section>
+<section id="try-it" class="level2">
+<h2 class="anchored" data-anchor-id="try-it">Try it</h2>
+<p>You don’t have to wait 🎅 for <code>xeus-r 1.0.0</code> to try this. With <a href="https://pixi.sh">pixi</a>, on macOS or Linux, the preview builds everything in one folder, and opens the notebook of the screenshots:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> clone https://github.com/r-jupyter/jupyterlab-r-conflicted</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="bu">cd</span> jupyterlab-r-conflicted</span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="ex">pixi</span> run preview</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>The design, and what we don’t know yet, are in <a href="https://github.com/r-jupyter/roadmap/issues/19">the roadmap</a>. Tell us there if you would do it differently, or if there is another package you would like to see in a notebook this way. Or if you’re just … conflicted.</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script>
+// The journal is published on its own schedule, so its latest day and month
+// are read from its sitemap. Without them, the menu still has "All entries".
+(async () => {
+  const journal = "https://tada.science/journal/";
+  const all = document.querySelector(`.navbar .dropdown-item[href="${journal}"]`);
+  if (!all) return;
+
+  let sitemap;
+  try {
+    const response = await fetch(journal + "sitemap.xml");
+    if (!response.ok) return;
+    sitemap = await response.text();
+  } catch {
+    return;
+  }
+
+  const days = sitemap.match(/\d{4}-\d{2}-\d{2}(?=\.html)/g);
+  if (!days) return;
+  const day = days.sort().at(-1);
+  const month = day.slice(0, 7).replace("-", "/");
+
+  const label = (options) =>
+    new Date(day).toLocaleDateString("en-GB", { timeZone: "UTC", ...options });
+
+  const add = (text, path) => {
+    const item = all.closest("li").cloneNode(true);
+    const link = item.querySelector("a");
+    link.href = journal + path;
+    link.querySelector(".dropdown-text").textContent = text;
+    all.closest("li").before(item);
+  };
+  add(label({ weekday: "long", day: "numeric", month: "long" }), `${month}/${day}.html`);
+  add(label({ month: "long", year: "numeric" }), `${month}/`);
+})();
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/tada\.science");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
