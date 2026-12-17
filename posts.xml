@@ -126,6 +126,236 @@ font-style: inherit;">pixi</span> run preview</span></code></pre></div></div>
   <media:content url="https://images.unsplash.com/photo-1786465345938-5d834eae0606?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMTY1ODMyfDB8MXxzZWFyY2h8OXx8Y29uZmxpY3QlMjBiaXJkfGVufDB8MHx8fDE3OTc0OTQxNDh8MA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image"/>
 </item>
 <item>
+  <title>The Shinying</title>
+  <dc:creator>Romain François</dc:creator>
+  <link>https://tada.science/posts/2026-12-17-filming-shiny-apps-with-shinywood/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p><img src="https://images.unsplash.com/photo-1594663805807-29a7cc1847c0?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMTY1ODMyfDB8MXxhbGx8fHx8fHx8fHwxNzk3NTMzMDMwfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" class="img-fluid" alt="The Hollywood sign on its hill, under a pink and orange sunset"></p>
+<div class="photo-credit">
+<p>Photo by <a href="https://unsplash.com/@ventiviews?utm_source=iconographe&amp;utm_medium=referral">Venti Views</a> on <a href="https://unsplash.com/?utm_source=iconographe&amp;utm_medium=referral">Unsplash</a> <span class="photo-found">Found with <a href="https://github.com/tadascience/iconographe"><code>iconographe::unsplash_search("hollywood")</code></a></span></p>
+</div>
+<p><a href="https://tada.science/shinywood/"><img src="https://tada.science/posts/2026-12-17-filming-shiny-apps-with-shinywood/logo.svg" alt="The shinywood logo: a clapperboard with a bar chart and a mouse pointer, in a pink hexagon." align="right" height="140" style="margin: 10px"></a></p>
+<p>A client asked me to record a video of the Shiny app I’m developing for them. But a demo video is out of date as soon as the app changes, and then nobody remakes it, I certainly don’t want to.</p>
+<p>With <a href="https://tada.science/shinywood/">shinywood</a>, the video is an R script. When the app changes, run it again. Why “shinywood”? It just makes sense.</p>
+<section id="the-movie" class="level2">
+<h2 class="anchored" data-anchor-id="the-movie">The movie</h2>
+<p>A movie is worth a thousand clicks 🍿:</p>
+<video src="reactivity.mp4" poster="reactivity.jpg" width="1280" height="720" preload="none" controls="" muted="" playsinline="" style="width: 100%; height: auto; border: 1px solid var(--tada-border)" aria-label="The Reactivity example app of shiny. The pointer opens the menu of datasets and chooses cars: the summary and the table change. Then it clicks on the caption, the view zooms in on it, and Speed and stopping distance is typed, which becomes the title of the page. The view zooms out."></video>
+</section>
+<section id="the-script" class="level2">
+<h2 class="anchored" data-anchor-id="the-script">The script</h2>
+<p>Nobody held the mouse. This is the example “reactivity” app that comes with 😱 <em>The Shiny</em> 😱, and this is the script:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">library</span>(shinywood)</span>
+<span id="cb1-2"></span>
+<span id="cb1-3">app <span class="ot" style="color: #003B4F;
+background-color: null;
+font-style: inherit;">&lt;-</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">system.file</span>(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"examples-shiny"</span>, <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"03_reactivity"</span>, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">package =</span> <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"shiny"</span>)</span>
+<span id="cb1-4"></span>
+<span id="cb1-5"><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">movie</span>(app, <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"reactivity.mp4"</span>) <span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">|&gt;</span></span>
+<span id="cb1-6">  <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">say</span>(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"The page follows what you choose"</span>, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">seconds =</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2</span>) <span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">|&gt;</span></span>
+<span id="cb1-7">  <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">click</span>(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"dataset"</span>) <span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">|&gt;</span></span>
+<span id="cb1-8">  <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">click</span>(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"[data-value=cars]"</span>) <span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">|&gt;</span></span>
+<span id="cb1-9">  <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">pause</span>(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span>) <span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">|&gt;</span></span>
+<span id="cb1-10">  <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">say</span>(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"And what you type"</span>) <span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">|&gt;</span></span>
+<span id="cb1-11">  <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">click</span>(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"caption"</span>) <span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">|&gt;</span></span>
+<span id="cb1-12">  <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">zoom_in</span>(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"caption"</span>, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">zoom =</span> <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1.8</span>) <span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">|&gt;</span></span>
+<span id="cb1-13">  <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">type</span>(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Speed and stopping distance"</span>, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">replace =</span> <span class="cn" style="color: #8f5902;
+background-color: null;
+font-style: inherit;">TRUE</span>) <span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">|&gt;</span></span>
+<span id="cb1-14">  <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">pause</span>(<span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1.5</span>) <span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">|&gt;</span></span>
+<span id="cb1-15">  <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">zoom_out</span>() <span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">|&gt;</span></span>
+<span id="cb1-16">  <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">pause</span>(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span>) <span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">|&gt;</span></span>
+<span id="cb1-17">  <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">expect_text</span>(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"h3"</span>, <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Speed and stopping distance"</span>) <span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">|&gt;</span></span>
+<span id="cb1-18">  <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">expect_text</span>(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"summary"</span>, <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"dist"</span>) <span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">|&gt;</span></span>
+<span id="cb1-19">  <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">film</span>()</span></code></pre></div></div>
+<p><code>movie()</code> and the steps only describe: nothing happens before <code>film()</code>, which plays them in the real app. The pointer, the captions and the zoom come from shinywood. So does what you don’t see: it waits for Shiny between steps, and does not film the wait.</p>
+</section>
+<section id="now-showing" class="level2">
+<h2 class="anchored" data-anchor-id="now-showing">Now showing</h2>
+<p>Commit the script, not the video, and film when your website is built. The repository is also a <a href="https://tada.science/shinywood/articles/github-actions.html">GitHub action</a>:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2" style="background: #f1f3f5;"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"><span id="cb2-1"><span class="kw" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">-</span><span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;"> </span><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">uses</span><span class="kw" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">:</span><span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;"> tadascience/shinywood@actions/v1</span></span>
+<span id="cb2-2"><span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">  </span><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">with</span><span class="kw" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">:</span></span>
+<span id="cb2-3"><span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">    </span><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">script</span><span class="kw" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">:</span><span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;"> website/demo.R</span></span></code></pre></div></div>
+<p>This article is an exception: it keeps the movie that goes with its script.</p>
+<p>shinywood started as a script that filmed another Shiny app, for its website. That script was 196 lines, with its own code to start the app, drive Chrome and make the video. Now it is 67, mostly the scenario.</p>
+</section>
+<section id="the-credits" class="level2">
+<h2 class="anchored" data-anchor-id="the-credits">The credits</h2>
+<p><a href="https://rstudio.github.io/chromote/">chromote</a> does the hard part, which is talking to Chrome from R. <a href="https://rstudio.github.io/shinytest2/">shinytest2</a> builds on it too, to test your app: use it for that. shinywood only makes movies.</p>
+<p>It is experimental and not on CRAN, and the names of functions may change. A few things to know before you film:</p>
+<ul>
+<li>The app plays in real time, but the video counts in images, so animations can look too fast.</li>
+<li>Menus drawn by the operating system are not filmed, and fonts are those of the machine.</li>
+<li>Text stays sharp when you zoom in. Plots get a little softer.</li>
+</ul>
+</section>
+<section id="your-turn" class="level2">
+<h2 class="anchored" data-anchor-id="your-turn">Your turn</h2>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1">pak<span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">::</span><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">pak</span>(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"tadascience/shinywood"</span>)</span></code></pre></div></div>
+<p>You also need Chrome, and the av package or <code>ffmpeg</code>. <a href="https://tada.science/shinywood/articles/reactivity.html">Make a movie</a> goes through the script step by step.</p>
+
+
+</section>
+
+ ]]></description>
+  <category>R</category>
+  <category>shiny</category>
+  <category>package</category>
+  <category>shinywood</category>
+  <guid>https://tada.science/posts/2026-12-17-filming-shiny-apps-with-shinywood/</guid>
+  <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+  <media:content url="https://images.unsplash.com/photo-1594663805807-29a7cc1847c0?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMTY1ODMyfDB8MXxhbGx8fHx8fHx8fHwxNzk3NTMzMDMwfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image"/>
+</item>
+<item>
   <title>Finding your rhythm with R</title>
   <dc:creator>Romain François</dc:creator>
   <link>https://tada.science/posts/2026-12-14-finding-your-rhythm-with-r/</link>
