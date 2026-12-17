@@ -503,6 +503,7 @@ code span.at {
     margin-top: -0.5rem;
     margin-bottom: 1.5rem;
     font-size: 0.8rem;
+    text-align: right;
     color: #6c757d;
 }
 
@@ -510,6 +511,7 @@ code span.at {
     margin: 0;
 }
 
-.photo-credit a {
+.photo-credit a,
+.photo-credit code {
     color: inherit;
 }

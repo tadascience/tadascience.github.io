@@ -17,7 +17,7 @@ photo:
 ![](https://images.unsplash.com/photo-1786465345938-5d834eae0606?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY1ODMyfDB8MXxzZWFyY2h8OXx8Y29uZmxpY3QlMjBiaXJkfGVufDB8MHx8fDE3OTc0OTQxNDh8MA&ixlib=rb-4.1.0&q=80&w=1080){fig-alt="Two roosters with dark plumage sparring on a green grass lawn"}
 
 ::: photo-credit
-Photo by [Erwin Bosman](https://unsplash.com/@erwinbosman?utm_source=iconographe&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=iconographe&utm_medium=referral), found with [iconographe](https://tada.science/iconographe/)
+Photo by [Erwin Bosman](https://unsplash.com/@erwinbosman?utm_source=iconographe&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=iconographe&utm_medium=referral), found with [`iconographe::unsplash_search("conflict bird")`](https://github.com/tadascience/iconographe)
 :::
 
 Hadley recently [announced conflicted 1.3.0](https://opensource.posit.co/blog/2026-12-16_conflicted-1-3-0/). If you have ever wondered which `filter()` you were calling, read his post first. I agree with him: eight years later, [conflicted](https://conflicted.r-lib.org/) is still a great way to deal with conflicts.
