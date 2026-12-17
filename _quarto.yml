@@ -6,6 +6,9 @@ website:
   title: "tada⬢science"
   site-url: https://tada.science
   favicon: favicon.ico
+  # The title, description and image of a page, where its link is shared.
+  open-graph: true
+  twitter-card: true
   navbar:
     title: "tada<span class='tada-nav-hex'>⬢</span>science"
     background: "#ffffff"
