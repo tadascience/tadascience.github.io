@@ -498,13 +498,18 @@ code span.at {
     }
 }
 
-/* The credit under the photograph of an article, as iconographe writes it. */
+/* Under the photograph of an article: its credit, and on the right, how it
+   was found. */
 .photo-credit {
+    display: flow-root;
     margin-top: -0.5rem;
     margin-bottom: 1.5rem;
     font-size: 0.8rem;
-    text-align: right;
     color: #6c757d;
+}
+
+.photo-found {
+    float: right;
 }
 
 .photo-credit p {
