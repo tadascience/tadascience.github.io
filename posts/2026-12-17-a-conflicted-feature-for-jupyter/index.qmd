@@ -81,9 +81,7 @@ jupyter.notifications::notify_warning(
 
 Funnily enough, the conflicted feature does not use these buttons: the sidebar and the card do the asking.
 
-There is also something to ask of conflicted. Its error has no class, and the function and its packages are only in the message. We don't want to parse a message, so we look for conflicted's own function in the calls that led to the error. It works, but a classed error that carries this information would be simpler, and useful outside of Jupyter too.
-
-<!-- Link to the r-lib/conflicted issue here, once it is open. -->
+There is also [something to ask of conflicted](https://github.com/r-lib/conflicted/issues/135). Its error has no class, and the function and its packages are only in the message. We don't want to parse a message, so we look for conflicted's own function in the calls that led to the error. It works, but a classed error that carries this information would be simpler, and useful outside of Jupyter too.
 
 ## Try it
 
