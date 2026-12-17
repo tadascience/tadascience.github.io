@@ -37,6 +37,8 @@ library(conflicted)
 
 The first line uses [jupyter](https://r-jupyter.github.io/jupyter/), which attaches the core [r-jupyter](https://github.com/r-jupyter) packages, and here an additional one, [jupyter.conflicted](https://r-jupyter.github.io/jupyter.conflicted/). jupyter is not released yet either: it has to wait for xeus-r 1.0.0, which should come around Christmas.
 
+![What `jupyter::setup("conflicted")` shows: the features that work in this notebook.](setup.png){fig-alt="The output of the cell jupyter::setup(conflicted): the peacock feather of r-jupyter, the core features Errors, Notifications and Status bar, and Conflicts as an additional one, from jupyter.conflicted, each with a check mark."}
+
 From there, the conflicts show in a sidebar, before any of them is an error:
 
 ![Two conflicts, `filter()` and `lag()`, in the sidebar and counted in the status bar.](explorer.png){fig-alt="JupyterLab with a Conflicts sidebar. It lists filter and lag, each with dplyr and stats, and the buttons Declare and Session for each package. The status bar says 2 conflicts."}
