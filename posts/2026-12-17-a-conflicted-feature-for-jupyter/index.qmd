@@ -82,15 +82,7 @@ What the handler displays shows before the error. Neither the kernel nor hera kn
 
 **Notifications that ask.** [jupyter.notifications](https://r-jupyter.github.io/jupyter.notifications/articles/tour.html#asking-the-user-to-choose) could already say something while your code runs. Now it can also ask, with a function for each answer:
 
-```r
-jupyter.notifications::notify_warning(
-  "Which data set should the analysis use?",
-  actions = list(
-    "Sample" = function() options(analysis.data = "sample"),
-    "Full"   = function() options(analysis.data = "full")
-  )
-)
-```
+![The question, as a notification, and the code that asks it.](notification.png){fig-alt="A cell calls notify_warning() with the question Which data set should the analysis use? and two actions, Sample and Full, each with a function that sets an option. At the bottom right, the notification asks the question, with the buttons Sample and Full."}
 
 Funnily enough, the conflicted feature does not use these buttons: the sidebar and the card do the asking.
 
