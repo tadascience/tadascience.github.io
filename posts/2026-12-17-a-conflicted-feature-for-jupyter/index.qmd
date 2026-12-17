@@ -7,8 +7,8 @@ author:
     affiliation-url: https://tada.science
 date: 2026-12-17
 categories: [R, jupyter, conflicted, open source]
-image: choice.png
-image-alt: "JupyterLab, with a card under a cell that asks which filter() you mean, from dplyr or stats."
+image: "https://images.unsplash.com/photo-1786465345938-5d834eae0606?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY1ODMyfDB8MXxzZWFyY2h8OXx8Y29uZmxpY3QlMjBiaXJkfGVufDB8MHx8fDE3OTc0OTQxNDh8MA&ixlib=rb-4.1.0&q=80&w=1080"
+image-alt: "Two roosters with dark plumage sparring on a green grass lawn"
 photo:
   url: "https://unsplash.com/photos/roosters-sparring-on-green-grass-YFsOvrFacxk?utm_source=iconographe&utm_medium=referral"
   author: "Erwin Bosman"
