@@ -85,6 +85,4 @@ cd jupyterlab-r-conflicted
 pixi run preview
 ```
 
-I built all of this with [Claude Code](https://claude.com/claude-code), which makes it easier to try an idea without having to promise anything about it.
-
 The design, and what we don't know yet, are in [the roadmap](https://github.com/r-jupyter/roadmap/issues/19). Tell us there if you would do it differently, or if there is another package you would like to see in a notebook this way. Or if you're just ... conflicted.
