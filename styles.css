@@ -497,3 +497,19 @@ code span.at {
         transform: translate(var(--x), var(--y));
     }
 }
+
+/* The credit under the photograph of an article, as iconographe writes it. */
+.photo-credit {
+    margin-top: -0.5rem;
+    margin-bottom: 1.5rem;
+    font-size: 0.8rem;
+    color: #6c757d;
+}
+
+.photo-credit p {
+    margin: 0;
+}
+
+.photo-credit a {
+    color: inherit;
+}
