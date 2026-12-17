@@ -1,0 +1,88 @@
+---
+title: "A conflicted feature for Jupyter"
+description: "conflicted 1.3.0 is out, and it made me wonder what JupyterLab could add to it. An experiment, and what it left behind."
+author:
+  - name: Romain François
+    affiliation: tada⬢science
+    affiliation-url: https://tada.science
+date: 2026-12-17
+categories: [R, jupyter, conflicted, open source]
+image: "https://images.unsplash.com/photo-1786465345938-5d834eae0606?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY1ODMyfDB8MXxzZWFyY2h8OXx8Y29uZmxpY3QlMjBiaXJkfGVufDB8MHx8fDE3OTc0OTQxNDh8MA&ixlib=rb-4.1.0&q=80&w=1080"
+image-alt: "Two roosters with dark plumage sparring on a green grass lawn"
+photo:
+  url: "https://unsplash.com/photos/roosters-sparring-on-green-grass-YFsOvrFacxk?utm_source=iconographe&utm_medium=referral"
+  author: "Erwin Bosman"
+---
+
+![](https://images.unsplash.com/photo-1786465345938-5d834eae0606?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY1ODMyfDB8MXxzZWFyY2h8OXx8Y29uZmxpY3QlMjBiaXJkfGVufDB8MHx8fDE3OTc0OTQxNDh8MA&ixlib=rb-4.1.0&q=80&w=1080){fig-alt="Two roosters with dark plumage sparring on a green grass lawn"}
+
+::: photo-credit
+Photo by [Erwin Bosman](https://unsplash.com/@erwinbosman?utm_source=iconographe&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=iconographe&utm_medium=referral) [Found with [`iconographe::unsplash_search("conflict bird")`](https://github.com/tadascience/iconographe)]{.photo-found}
+:::
+
+Hadley recently [announced conflicted 1.3.0](https://opensource.posit.co/blog/2026-12-16_conflicted-1-3-0/). If you have ever wondered which `filter()` you were calling, read his post first. I agree with him: eight years later, [conflicted](https://conflicted.r-lib.org/) is still a great way to deal with conflicts.
+
+This is not an article about conflicted. It is about the question I had after reading: what could we offer on top of it, in JupyterLab?
+
+So I tried. The result is a feature called `"conflicted"`, for R notebooks that use the [xeus-r](https://github.com/jupyter-xeus/xeus-r) kernel. It is an experiment. I don't claim that this is the right experience, and it might never be released.
+
+## What it might look like
+
+First, we set up JupyterLab with some R capabilities, including the `"conflicted"` capability shipped by [`jupyter.conflicted`](https://r-jupyter.github.io/jupyter.conflicted/): the R side of the experiment. [`jupyter`](https://r-jupyter.github.io/jupyter/) is not released yet either: it has to wait for `xeus-r 1.0.0`, which should come around Christmas 🎄.
+
+![](setup.png){fig-alt="The output of the cell jupyter::setup(conflicted): the peacock feather of r-jupyter, the core features Errors, Notifications and Status bar, and Conflicts as an additional one, from jupyter.conflicted, each with a check mark."}
+
+From there, after loading `dplyr` and `conflicted`, the conflicts show in a sidebar, before any of them is an error:
+
+![Two conflicts, `filter()` and `lag()`, in the sidebar and counted in the status bar.](explorer.png){fig-alt="JupyterLab with a Conflicts sidebar. It lists filter and lag, each with dplyr and stats, and the buttons Declare and Session for each package. The status bar says 2 conflicts."}
+
+If you call `filter()` anyway, conflicted stops you, as it should. In a console, that is a message. In a notebook, it can be a question:
+
+![The cell failed, and asks which `filter()` you mean.](choice.png){fig-alt="Under the cell nrow(filter(mtcars, cyl == 4)), a card says: Ambiguous function: filter(). 2 attached packages export it. Which one do you mean? dplyr::filter() keeps or drops rows that match a condition, stats::filter() is linear filtering on a time series. Each has the buttons Use and Session only. A link shows the error."}
+
+**Use dplyr** answers with code. It writes `conflicted::conflicts_prefer(dplyr::filter)` in a new cell, and runs that cell, so the notebook remembers the choice. **Session only** tells the kernel, and leaves the notebook alone. Then a button offers to run the failed cell again, but it never does so on its own.
+
+![`filter()` was chosen from the card, and `lag()` from the sidebar. Only `select()` is left, from MASS.](resolved.png){fig-alt="The sidebar lists select as the only conflict left, and filter and lag as resolved, from dplyr. The notebook has two new cells that call conflicts_prefer(), and the card now has a button: Run the cell again."}
+
+conflicted still decides what a conflict is, and how it is resolved. We only show it somewhere else. [The package's website](https://r-jupyter.github.io/jupyter.conflicted/articles/conflicts.html) has the full tour.
+
+## Conflicted about it
+
+- **Deciding as you go.** The main difference with a strict policy in base R, as Hadley explains, is when you choose: with conflicted, if you never call `lag()`, you never have to decide which one you want. Our sidebar lists `lag()` straight away, and the status bar counts it.
+- **A button that writes code.** The choice ends up in the notebook, where it belongs, but you did not type it. If `jupyter.conflicted` ever gets released, perhaps that should be informed by an option or something.
+- **A card in place of an error.** conflicted's error is a good one, and it is now one click away. We could also choose to leave it as is and show a notification with the choice instead. Maybe that's less intrusive?
+- **No `dplyr::filter()`.** It is the first thing conflicted suggests, and our card does not offer it yet. Maybe it should? I rarely prefix packages that I load with `library()`.
+
+## Not conflicted about these
+
+The other goal was to build a feature that is not part of the core packages, on top of them, and see what was missing. Two things were, and they are useful whatever happens to this one.
+
+**Reacting to uncaught errors.** To show the card, a package has to know that a cell is about to fail. R has `globalCallingHandlers()` for this, but a package can't call it while a cell runs, because the kernel's own handlers are already on the stack. Our first version used the `error` option instead, which belongs to the user. Now the kernel lets [any package register a handler](https://github.com/jupyter-xeus/xeus-r/pull/359), through [hera](https://r-jupyter.github.io/hera/reference/on_uncaught_error.html) 🦚.
+
+``` r
+hera::on_uncaught_error(function(condition) {
+  if (inherits(condition, "my_package_error")) {
+    # do something
+  }
+})
+```
+
+What the handler displays shows before the error. Neither the kernel nor hera knows anything about conflicted.
+
+**Notifications that ask.** [jupyter.notifications](https://r-jupyter.github.io/jupyter.notifications/articles/tour.html#asking-the-user-to-choose) could already say something while your code runs. Now it can also ask, with a function for each answer:
+
+![The question, as a notification, and the code that asks it.](notification.png){fig-alt="A cell calls notify_warning() with the question Which data set should the analysis use? and two actions, Sample and Full, each with a function that sets an option. At the bottom right, the notification asks the question, with the buttons Sample and Full."}
+
+**An issue in conflicted.** There is also [something to ask of conflicted](https://github.com/r-lib/conflicted/issues/135). Its error has no class, and the function and its packages are only in the message. We don't want to parse a message, so we look for conflicted's own function in the calls that led to the error. It works, but a classed error that carries this information would be simpler, and useful outside of Jupyter too.
+
+## Try it
+
+You don't have to wait 🎅 for `xeus-r 1.0.0` to try this. With [pixi](https://pixi.sh), on macOS or Linux, the preview builds everything in one folder, and opens the notebook of the screenshots:
+
+``` bash
+git clone https://github.com/r-jupyter/jupyterlab-r-conflicted
+cd jupyterlab-r-conflicted
+pixi run preview
+```
+
+The design, and what we don't know yet, are in [the roadmap](https://github.com/r-jupyter/roadmap/issues/19). Tell us there if you would do it differently, or if there is another package you would like to see in a notebook this way. Or if you're just ... conflicted.
