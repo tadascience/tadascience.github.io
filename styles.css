@@ -259,6 +259,9 @@
     font-size: 2.5rem;
     font-weight: normal;
     margin-top: 1.5rem;
+    /* The descenders of the handwritten font hang below its line box.
+       Padding, because Quarto resets the margin. */
+    padding-bottom: 1rem;
 }
 
 .tada-beliefs {
