@@ -76,7 +76,8 @@
     margin-bottom: 1rem;
 }
 
-.tada-contact {
+/* The last section of the home page, before the end of the page. */
+#blog {
     padding-bottom: 5rem;
 }
 
@@ -246,13 +247,6 @@
     margin-bottom: 1.5rem;
 }
 
-.tada-about .quarto-title h1.title {
-    font-family: var(--tada-font-handwritten);
-    font-size: 2.75rem;
-    font-weight: normal;
-    margin-top: 2rem;
-    margin-bottom: 0.5rem;
-}
 
 
 #title-block-header .title {

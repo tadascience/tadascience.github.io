@@ -20,10 +20,8 @@ website:
         href: posts.qmd
       - text: Journal
         href: https://tada.science/journal/
-      - text: About
-        href: about.qmd
       - text: Let's talk
-        href: index.qmd#contact
+        href: about.qmd#contact
       - icon: rss
         href: posts.xml
         aria-label: Subscribe to the blog with RSS

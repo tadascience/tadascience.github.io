@@ -41,7 +41,7 @@ and expanding ecosystems.
 :::
 
 ::: {.tada-actions}
-[Work with tada](#contact){.tada-button}
+[Work with tada](about.qmd#contact){.tada-button}
 [Explore our work](#projects){.tada-link}
 :::
 
@@ -97,7 +97,7 @@ older copy of it from the browser's cache. -->
     </g></g>
     <g class="tada-comb-label" opacity="0"><text class="tada-comb-name" font-size="76" y="0">Simone</text><text class="tada-comb-role" y="62">AI planner</text></g>
   </a>
-  <a href="#contact" aria-label="You? Let's talk">
+  <a href="about.html#contact" aria-label="You? Let's talk">
     <g transform="translate(653.4 377.2)"><g class="tada-comb-piece" style="--x:228px;--y:132px">
       <polygon class="tada-comb-edge tada-comb-empty" fill="#ffffff" stroke="#b5b5b5" stroke-width="6" points="0,-234 202.605,-117 202.605,117 0,234 -202.605,117 -202.605,-117"/>
       <text class="tada-comb-name" font-size="76" y="32">You?</text>
@@ -195,17 +195,5 @@ We also keep a daily (mostly) journal, with the help of
 :::
 
 [All entries →](https://tada.science/journal/){.tada-link}
-
-:::
-
-::: {#contact .tada-section .tada-contact}
-
-## Let's build something.
-
-Have a challenging software engineering or data science
-problem? Interested in collaborating on open-source
-development?
-
-[Get in touch →](about.qmd)
 
 :::
