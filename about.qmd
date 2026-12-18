@@ -1,5 +1,6 @@
 ---
-title: "About."
+# No title on the page: the tagline opens it. The browser tab still says About.
+pagetitle: "About"
 page-layout: full
 toc: false
 body-classes: tada-about
@@ -86,7 +87,7 @@ ingredients of innovation.
 
 :::
 
-::: {.tada-section}
+::: {#contact .tada-section}
 
 ## Behind tada.science.
 
@@ -126,6 +127,6 @@ improve, and something to build together.
 
 [Explore our work](index.qmd#projects) ·
 [Read the blog](posts.qmd) ·
-[Let's talk](index.qmd#contact)
+[Let's talk](#contact)
 
 :::

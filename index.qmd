@@ -7,6 +7,15 @@ body-classes: tada-home
 resources:
   - assets/images/romain.jpeg
   - assets/images/team/*.svg
+listing:
+  id: recent-posts
+  contents: posts
+  type: grid
+  sort: "date desc"
+  max-items: 3
+  fields: [image, date, title, description]
+# The cards of the latest journal entries, from the journal's feed.
+include-after-body: assets/journal-cards.html
 ---
 
 ::: {.tada-hero}
@@ -32,7 +41,7 @@ and expanding ecosystems.
 :::
 
 ::: {.tada-actions}
-[Work with tada](#contact){.tada-button}
+[Work with tada](about.qmd#contact){.tada-button}
 [Explore our work](#projects){.tada-link}
 :::
 
@@ -88,7 +97,7 @@ older copy of it from the browser's cache. -->
     </g></g>
     <g class="tada-comb-label" opacity="0"><text class="tada-comb-name" font-size="76" y="0">Simone</text><text class="tada-comb-role" y="62">AI planner</text></g>
   </a>
-  <a href="#contact" aria-label="You? Let's talk">
+  <a href="about.html#contact" aria-label="You? Let's talk">
     <g transform="translate(653.4 377.2)"><g class="tada-comb-piece" style="--x:228px;--y:132px">
       <polygon class="tada-comb-edge tada-comb-empty" fill="#ffffff" stroke="#b5b5b5" stroke-width="6" points="0,-234 202.605,-117 202.605,117 0,234 -202.605,117 -202.605,-117"/>
       <text class="tada-comb-name" font-size="76" y="32">You?</text>
@@ -105,62 +114,42 @@ One human, some AI agents, and room for you.
 
 :::
 
-::: {#services .tada-section}
-
-## What we do.
-
-::: {.grid .tada-services}
-
-::: {.g-col-12 .g-col-md-4}
-
-### Engineer.
-
-Software engineering for data science.
-
-Packages, applications, computational foundations
-and developer tools.
-
-:::
-
-::: {.g-col-12 .g-col-md-4}
-
-### Empower.
-
-Consulting, training, coaching and hands-on dev days.
-
-Work together, learn together, build together.
-
-:::
-
-::: {.g-col-12 .g-col-md-4}
-
-### Explore.
-
-Open-source research and development.
-
-Connecting ecosystems and exploring new possibilities
-for data science.
-
-:::
-
-:::
-
-:::
-
 ::: {#projects .tada-section}
 
 ## What we're building.
 
 ::: {.grid}
 
-::: {.g-col-12 .g-col-md-6 .tada-project}
+::: {.g-col-12 .g-col-md-6 .tada-project .tada-peacock}
 
 [R in Jupyter]{.tada-project-title}
 
-Advancing the R experience in Jupyter through kernel
-architecture, interactive widgets and ecosystem integration.
+R as a first-class citizen in Jupyter. Around
+[xeus-r](https://github.com/jupyter-xeus/xeus-r), the Jupyter kernel
+for R, the [r-jupyter](https://github.com/r-jupyter) organisation
+builds R packages and the JupyterLab extensions that go with them:
 
-[Explore xeus-r →](https://github.com/jupyter-xeus/xeus-r)
+- [hera](https://github.com/r-jupyter/hera) extends the kernel: rich
+  representations, display data and comms.
+- [R errors as panels](https://github.com/r-jupyter/jupyterlab-r-errors),
+  with their message and backtrace side by side.
+- [Notifications](https://github.com/r-jupyter/jupyter.notifications)
+  and [status bar items](https://github.com/r-jupyter/jupyter.statusbar),
+  sent from R while a cell runs.
+- [Data frames as tables](https://r-jupyter.github.io/jupyter.display/),
+  and other everyday values shown richly.
+
+[`jupyter::setup()`](https://github.com/r-jupyter/jupyter) attaches
+them, and reports the features they bring to your notebook.
+
+Coming next, by design: live
+[htmlwidgets](https://github.com/r-jupyter/jupyter.htmlwidgets),
+[Jupyter widgets](https://github.com/r-jupyter/roadmap/issues/13) from
+R, and [clickable code](https://github.com/r-jupyter/jupyter.run) in
+outputs. Nothing is released yet; most of it needs
+xeus-r 0.12.0.
+
+[Explore r-jupyter →](https://github.com/r-jupyter)
 
 :::
 
@@ -172,6 +161,14 @@ A C++20 foundation for R interoperability, combining
 expressive APIs, explicit semantics and efficient
 abstractions.
 
+- Views of R vectors that standard algorithms and ranges work on.
+- R's NA semantics, kept explicit in C++.
+- Routines registered from their C++ signatures, with exceptions
+  turned into R errors.
+
+Early work, not released yet. Next: data frames, matrices,
+attributes and environments.
+
 [Explore shi →](https://github.com/tadascience/shi)
 
 :::
@@ -180,24 +177,23 @@ abstractions.
 
 :::
 
-::: {#projects .tada-section}
+::: {#blog .tada-section}
 
-## From the tadaverse.
+## Read the blog.
 
-Ideas, discoveries, experiments and technical explorations.
-
-[Read the blog →](posts.qmd)
-
+::: {#recent-posts}
 :::
 
-::: {#contact .tada-section .tada-contact}
+[All articles →](posts.qmd){.tada-link}
 
-## Let's build something.
+::: {.tada-journal-intro}
+We also keep a daily (mostly) journal, with the help of
+[Colette](https://github.com/tadascience/colette).
+:::
 
-Have a challenging software engineering or data science
-problem? Interested in collaborating on open-source
-development?
+::: {#journal-cards .grid}
+:::
 
-[Get in touch →](about.qmd)
+[All entries →](https://tada.science/journal/){.tada-link}
 
 :::

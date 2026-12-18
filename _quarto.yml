@@ -14,34 +14,23 @@ website:
     background: "#ffffff"
     foreground: "#444444"
     right:
-      - text: Services
-        href: index.qmd#services
       - text: Projects
         href: index.qmd#projects
       - text: Blog
         href: posts.qmd
-      # assets/journal-menu.html adds the latest day and its month.
-      - text: "<span aria-hidden='true'>📓</span> Journal"
-        menu:
-          - text: All entries
-            href: https://tada.science/journal/
-      - text: "<span role='img' aria-label='Packages' title='Packages'>📦</span>"
-        menu:
-          - text: hera
-            href: https://r-jupyter.github.io/hera/
-          - text: rhythm
-            href: https://tada.science/rhythm/
-      - text: About
-        href: about.qmd
+      - text: Journal
+        href: https://tada.science/journal/
       - text: Let's talk
-        href: index.qmd#contact
+        href: about.qmd#contact
+      - icon: rss
+        href: posts.xml
+        aria-label: Subscribe to the blog with RSS
 
 format:
   html:
     theme: cosmo
     css: styles.css
     toc: true
-    include-after-body: assets/journal-menu.html
 
 editor: visual
 

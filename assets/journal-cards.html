@@ -1,0 +1,68 @@
+<script>
+// The journal is published on its own schedule, so its latest days are read
+// from its feed when the page loads, not when this site is rendered. Each
+// day comes with the rhythm graph of its activity, beside its entry. Without
+// the feed, the section still links to the journal.
+(async () => {
+  const cards = document.getElementById("journal-cards");
+  if (!cards) return;
+
+  let feed;
+  try {
+    const response = await fetch("https://tada.science/journal/index.xml");
+    if (!response.ok) return;
+    feed = new DOMParser().parseFromString(await response.text(), "application/xml");
+  } catch {
+    return;
+  }
+
+  // The first sentence of the day's summary, cut at a word if it is long.
+  const teaser = (html) => {
+    const text = new DOMParser()
+      .parseFromString(html, "text/html")
+      .querySelector("#summary p")?.textContent.replace(/\s+/g, " ").trim();
+    if (!text) return "";
+    const sentence = text.match(/^.+?[.!?](?=\s|$)/)?.[0] ?? text;
+    if (sentence.length <= 160) return sentence;
+    return sentence.slice(0, 160).replace(/\s+\S*$/, "") + "…";
+  };
+
+  const days = [...feed.querySelectorAll("item")]
+    .map((item) => ({
+      title: item.querySelector("title")?.textContent ?? "",
+      link: item.querySelector("link")?.textContent ?? "",
+      text: teaser(item.querySelector("description")?.textContent ?? "")
+    }))
+    .filter((day) => /\/\d{4}-\d{2}-\d{2}\.html$/.test(day.link))
+    .slice(0, 3);
+
+  for (const day of days) {
+    const column = document.createElement("div");
+    column.className = "g-col-12 g-col-md-4";
+
+    const card = document.createElement("a");
+    card.className = "tada-card";
+    card.href = day.link;
+
+    const image = document.createElement("img");
+    image.src = day.link.replace(/\.html$/, ".png");
+    image.alt = `Public GitHub activity on ${day.title}`;
+    image.loading = "lazy";
+    // Days without a graph keep their card, without the picture.
+    image.addEventListener("error", () => image.remove());
+
+    const body = document.createElement("div");
+    body.className = "tada-card-body";
+    const title = document.createElement("div");
+    title.className = "tada-card-title";
+    title.textContent = day.title;
+    const text = document.createElement("p");
+    text.textContent = day.text;
+    body.append(title, text);
+
+    card.append(image, body);
+    column.append(card);
+    cards.append(column);
+  }
+})();
+</script>

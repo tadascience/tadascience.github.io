@@ -8,5 +8,3 @@ listing:
   feed:
     description: "The tada.science blog: R, software engineering and open source."
 ---
-
-[Subscribe with RSS](posts.xml)
