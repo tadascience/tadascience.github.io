@@ -20,21 +20,15 @@ website:
         href: index.qmd#projects
       - text: Blog
         href: posts.qmd
-      - icon: rss
-        href: posts.xml
-        aria-label: Subscribe to the blog with RSS
-      - text: "<span aria-hidden='true'>📓</span> Journal"
+      - text: Journal
         href: https://tada.science/journal/
-      - text: "<span role='img' aria-label='Packages' title='Packages'>📦</span>"
-        menu:
-          - text: hera
-            href: https://r-jupyter.github.io/hera/
-          - text: rhythm
-            href: https://tada.science/rhythm/
       - text: About
         href: about.qmd
       - text: Let's talk
         href: index.qmd#contact
+      - icon: rss
+        href: posts.xml
+        aria-label: Subscribe to the blog with RSS
 
 format:
   html:
