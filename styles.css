@@ -76,7 +76,8 @@
     margin-bottom: 1rem;
 }
 
-.tada-contact {
+/* The last section of the home page, before the end of the page. */
+#blog {
     padding-bottom: 5rem;
 }
 
@@ -179,8 +180,9 @@
 }
 
 .navbar .nav-link {
+    font-family: var(--tada-font-handwritten);
     font-size: 1rem;
-    font-weight: 500;
+    font-weight: normal;
     transition: color 150ms ease;
 }
 
@@ -245,13 +247,6 @@
     margin-bottom: 1.5rem;
 }
 
-.tada-about .quarto-title h1.title {
-    font-family: var(--tada-font-handwritten);
-    font-size: 2.75rem;
-    font-weight: normal;
-    margin-top: 2rem;
-    margin-bottom: 0.5rem;
-}
 
 
 #title-block-header .title {
@@ -522,4 +517,121 @@ code span.at {
 .photo-credit a,
 .photo-credit code {
     color: inherit;
+}
+
+/* R in Jupyter, in the colours of hera's peacock, as the r-jupyter sites
+   are (r-jupyter/jupyter.pkgdown): the orange of its hexagon on top,
+   feathers down the right, and an eye before the title. */
+
+.tada-peacock {
+    --rj-navy: #0b1630;
+    --rj-teal: #1b7a5e;
+    --rj-teal-deep: #0f5c4a;
+    --rj-gold: #d9b23a;
+    --rj-orange: #f37726;
+
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    border-top: 3px solid var(--rj-orange);
+}
+
+.tada-peacock::before {
+    background: url("assets/images/peacock/feathers-light.svg") repeat-y;
+    content: "";
+    inset: -60px -320px 0 auto;
+    pointer-events: none;
+    position: absolute;
+    width: 700px;
+    z-index: -1;
+}
+
+.tada-peacock .tada-project-title {
+    color: var(--rj-teal-deep);
+}
+
+.tada-peacock .tada-project-title::before {
+    background: url("assets/images/peacock/eye.svg") no-repeat center / contain;
+    content: "";
+    display: inline-block;
+    height: 0.8em;
+    margin-right: 0.4em;
+    vertical-align: -0.05em;
+    width: 0.62em;
+}
+
+.tada-peacock a {
+    color: var(--rj-teal);
+}
+
+.tada-peacock a:hover {
+    color: var(--rj-teal-deep);
+}
+
+.tada-peacock li::marker {
+    color: var(--rj-gold);
+}
+
+/* The latest articles on the home page, as cards like the project boxes.
+   Quarto gives the listing of id recent-posts the id listing-recent-posts. */
+
+#listing-recent-posts .quarto-grid-item {
+    border-color: var(--tada-border);
+    border-radius: 0.5rem;
+    overflow: hidden;
+}
+
+#listing-recent-posts + p {
+    margin-top: 1.5rem;
+}
+
+/* The latest journal entries, built from the journal's feed by
+   assets/journal-cards.html, with the rhythm graph of each day. */
+
+.tada-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    border: 1px solid var(--tada-border);
+    border-radius: 0.5rem;
+    overflow: hidden;
+    color: var(--tada-grey);
+    text-decoration: none;
+}
+
+.tada-card:hover {
+    border-color: var(--tada-pink);
+    color: var(--tada-grey);
+}
+
+.tada-card img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    /* Graphs differ in shape with the day: each shows whole. */
+    object-fit: contain;
+    padding: 0.5rem;
+    background: white;
+    border-bottom: 1px solid var(--tada-border);
+}
+
+.tada-card-body {
+    padding: 1rem;
+}
+
+.tada-card-title {
+    font-size: 1.1rem;
+    margin-bottom: 0.25rem;
+}
+
+.tada-card-body p {
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+#journal-cards:not(:empty) {
+    margin-bottom: 1.5rem;
+}
+
+.tada-journal-intro {
+    margin-top: 3rem;
 }
