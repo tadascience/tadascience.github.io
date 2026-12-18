@@ -20,6 +20,9 @@ website:
         href: index.qmd#projects
       - text: Blog
         href: posts.qmd
+      - icon: rss
+        href: posts.xml
+        aria-label: Subscribe to the blog with RSS
       # assets/journal-menu.html adds the latest day and its month.
       - text: "<span aria-hidden='true'>📓</span> Journal"
         menu:

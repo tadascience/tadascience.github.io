@@ -179,8 +179,9 @@
 }
 
 .navbar .nav-link {
+    font-family: var(--tada-font-handwritten);
     font-size: 1rem;
-    font-weight: 500;
+    font-weight: normal;
     transition: color 150ms ease;
 }
 
