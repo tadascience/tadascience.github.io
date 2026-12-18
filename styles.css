@@ -772,3 +772,26 @@ code span.at {
     font-size: 0.8rem;
     margin-bottom: 0.25rem;
 }
+
+/* Footer: the company, where the work lives, and the feeds. */
+
+.nav-footer {
+    border-top: 1px solid var(--tada-border);
+    padding-block: 1.5rem;
+    font-size: 0.9rem;
+}
+
+/* The same width and margins as the navbar, over Quarto's padding. */
+footer.footer .nav-footer {
+    max-width: 1440px;
+    margin-inline: auto;
+    padding-inline: clamp(1.25rem, 4vw, 4rem);
+}
+
+.nav-footer a {
+    color: var(--tada-grey);
+}
+
+.nav-footer a:hover {
+    color: var(--tada-pink-deep);
+}

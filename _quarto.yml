@@ -26,6 +26,22 @@ website:
         href: posts.xml
         aria-label: Subscribe to the blog with RSS
 
+  page-footer:
+    left: "© 2024–2026 tada<span class='tada-nav-hex'>⬢</span>science"
+    right:
+      - text: tadascience
+        href: https://github.com/tadascience
+      - text: r-jupyter
+        href: https://github.com/r-jupyter
+      - text: The team
+        href: https://github.com/tadascience/team
+      # Quarto drops the icon of a footer item that has text.
+      - text: "<i class='bi bi-rss' aria-hidden='true'></i> Blog"
+        href: posts.xml
+      # Quarto drops the icon of a footer item that has text.
+      - text: "<i class='bi bi-rss' aria-hidden='true'></i> Journal"
+        href: https://tada.science/journal/index.xml
+
 format:
   html:
     theme: cosmo
