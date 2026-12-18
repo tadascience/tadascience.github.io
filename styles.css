@@ -635,3 +635,163 @@ code span.at {
 .tada-journal-intro {
     margin-top: 3rem;
 }
+
+/* An article's lead image, above its title (assets/lead-image.lua). */
+
+.tada-lead-image {
+    padding-top: 2rem;
+}
+
+.tada-lead-image img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin-inline: auto;
+    border-radius: 0.75rem;
+}
+
+.tada-lead-image .photo-credit {
+    margin-top: 0.5rem;
+    margin-bottom: 0;
+}
+
+/* The header of articles (assets/title-block.html): the title, then the
+   date, the categories and the authors on one line, and the description. */
+
+#title-block-header .quarto-title-banner {
+    padding-block: 2.5rem 0;
+    margin-bottom: 0;
+}
+
+/* Articles only: other pages keep their title. */
+#title-block-header .tada-article-title {
+    font-size: 2rem;
+    margin-top: 0;
+    margin-bottom: 0.75rem;
+}
+
+.tada-article-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 1rem;
+    margin-bottom: 1.25rem;
+}
+
+.tada-article-date {
+    font-family: var(--bs-font-monospace);
+    font-size: 0.9rem;
+    color: var(--tada-grey);
+}
+
+/* Quarto pads the categories below, which drops the date under them. */
+#title-block-header .tada-article-meta .quarto-categories {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin: 0;
+    padding: 0;
+}
+
+#title-block-header .tada-article-meta .quarto-category {
+    margin: 0;
+    padding: 0.2rem 0.6rem;
+    border: 0;
+    border-radius: 0.375rem;
+    background: #fbeef3;
+    color: var(--tada-grey);
+    font-size: 0.75rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    opacity: 1;
+}
+
+#title-block-header .tada-article-meta .quarto-category a {
+    color: inherit;
+    text-decoration: none;
+}
+
+#title-block-header .tada-article-meta .quarto-category:hover {
+    background: var(--tada-pink);
+}
+
+#title-block-header .description {
+    font-size: 1.25rem;
+    line-height: 1.6;
+    max-width: 50rem;
+}
+
+/* The authors, on the right of the line of the date and categories. */
+.tada-article-authors {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.4rem;
+    margin-left: auto;
+    font-size: 0.95rem;
+}
+
+.tada-article-author {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+.tada-article-author img {
+    width: 1.75rem;
+    height: 1.75rem;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* Previously: the three articles published before this one, at the end of
+   an article (assets/article.lua). The cards are those of the journal on the
+   home page, with pictures that fill them as the blog's cards do. */
+
+.tada-previously {
+    margin-top: 4rem;
+    padding-top: 2rem;
+    border-top: 1px solid var(--tada-border);
+}
+
+.tada-previously h2 {
+    font-family: var(--tada-font-handwritten);
+    font-weight: normal;
+    border-bottom: none;
+    margin-top: 0;
+    margin-bottom: 1.5rem;
+}
+
+.tada-previously .tada-card img {
+    object-fit: cover;
+    padding: 0;
+}
+
+.tada-card-date {
+    font-family: var(--bs-font-monospace);
+    font-size: 0.8rem;
+    margin-bottom: 0.25rem;
+}
+
+/* Footer: the company, where the work lives, and the feeds. */
+
+.nav-footer {
+    border-top: 1px solid var(--tada-border);
+    padding-block: 1.5rem;
+    font-size: 0.9rem;
+}
+
+/* The same width and margins as the navbar, over Quarto's padding. */
+footer.footer .nav-footer {
+    max-width: 1440px;
+    margin-inline: auto;
+    padding-inline: clamp(1.25rem, 4vw, 4rem);
+}
+
+.nav-footer a {
+    color: var(--tada-grey);
+}
+
+.nav-footer a:hover {
+    color: var(--tada-pink-deep);
+}

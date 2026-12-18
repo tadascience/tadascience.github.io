@@ -1,3 +1,14 @@
 freeze: auto
 title-block-banner: true
 appendix-cite-as: false
+date-format: "MMM D, YYYY"
+# The avatars of authors, in the header of their articles.
+avatars:
+  "Romain François": /assets/images/romain.jpeg
+# The header of articles: assets/title-block.html and assets/article.lua.
+filters:
+  - ../assets/article.lua
+format:
+  html:
+    template-partials:
+      - ../assets/title-block.html
