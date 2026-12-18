@@ -23,11 +23,8 @@ website:
       - icon: rss
         href: posts.xml
         aria-label: Subscribe to the blog with RSS
-      # assets/journal-menu.html adds the latest day and its month.
       - text: "<span aria-hidden='true'>📓</span> Journal"
-        menu:
-          - text: All entries
-            href: https://tada.science/journal/
+        href: https://tada.science/journal/
       - text: "<span role='img' aria-label='Packages' title='Packages'>📦</span>"
         menu:
           - text: hera
@@ -44,7 +41,6 @@ format:
     theme: cosmo
     css: styles.css
     toc: true
-    include-after-body: assets/journal-menu.html
 
 editor: visual
 
