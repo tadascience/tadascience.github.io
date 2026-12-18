@@ -577,3 +577,67 @@ code span.at {
 .tada-peacock li::marker {
     color: var(--rj-gold);
 }
+
+/* The latest articles on the home page, as cards like the project boxes.
+   Quarto gives the listing of id recent-posts the id listing-recent-posts. */
+
+#listing-recent-posts .quarto-grid-item {
+    border-color: var(--tada-border);
+    border-radius: 0.5rem;
+    overflow: hidden;
+}
+
+#listing-recent-posts + p {
+    margin-top: 1.5rem;
+}
+
+/* The latest journal entries, built from the journal's feed by
+   assets/journal-cards.html, with the rhythm graph of each day. */
+
+.tada-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    border: 1px solid var(--tada-border);
+    border-radius: 0.5rem;
+    overflow: hidden;
+    color: var(--tada-grey);
+    text-decoration: none;
+}
+
+.tada-card:hover {
+    border-color: var(--tada-pink);
+    color: var(--tada-grey);
+}
+
+.tada-card img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    /* Graphs differ in shape with the day: each shows whole. */
+    object-fit: contain;
+    padding: 0.5rem;
+    background: white;
+    border-bottom: 1px solid var(--tada-border);
+}
+
+.tada-card-body {
+    padding: 1rem;
+}
+
+.tada-card-title {
+    font-size: 1.1rem;
+    margin-bottom: 0.25rem;
+}
+
+.tada-card-body p {
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+#journal-cards:not(:empty) {
+    margin-bottom: 1.5rem;
+}
+
+.tada-journal-intro {
+    margin-top: 3rem;
+}

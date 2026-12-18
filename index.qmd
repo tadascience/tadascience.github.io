@@ -7,6 +7,15 @@ body-classes: tada-home
 resources:
   - assets/images/romain.jpeg
   - assets/images/team/*.svg
+listing:
+  id: recent-posts
+  contents: posts
+  type: grid
+  sort: "date desc"
+  max-items: 3
+  fields: [image, date, title, description]
+# The cards of the latest journal entries, from the journal's feed.
+include-after-body: assets/journal-cards.html
 ---
 
 ::: {.tada-hero}
@@ -168,13 +177,24 @@ attributes and environments.
 
 :::
 
-::: {#projects .tada-section}
+::: {#blog .tada-section}
 
-## From the tadaverse.
+## Read the blog.
 
-Ideas, discoveries, experiments and technical explorations.
+::: {#recent-posts}
+:::
 
-[Read the blog →](posts.qmd)
+[All articles →](posts.qmd){.tada-link}
+
+::: {.tada-journal-intro}
+We also keep a daily (mostly) journal, with the help of
+[Colette](https://github.com/tadascience/colette).
+:::
+
+::: {#journal-cards .grid}
+:::
+
+[All entries →](https://tada.science/journal/){.tada-link}
 
 :::
 
