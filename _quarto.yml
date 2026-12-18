@@ -14,8 +14,6 @@ website:
     background: "#ffffff"
     foreground: "#444444"
     right:
-      - text: Services
-        href: index.qmd#services
       - text: Projects
         href: index.qmd#projects
       - text: Blog

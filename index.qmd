@@ -105,48 +105,6 @@ One human, some AI agents, and room for you.
 
 :::
 
-::: {#services .tada-section}
-
-## What we do.
-
-::: {.grid .tada-services}
-
-::: {.g-col-12 .g-col-md-4}
-
-### Engineer.
-
-Software engineering for data science.
-
-Packages, applications, computational foundations
-and developer tools.
-
-:::
-
-::: {.g-col-12 .g-col-md-4}
-
-### Empower.
-
-Consulting, training, coaching and hands-on dev days.
-
-Work together, learn together, build together.
-
-:::
-
-::: {.g-col-12 .g-col-md-4}
-
-### Explore.
-
-Open-source research and development.
-
-Connecting ecosystems and exploring new possibilities
-for data science.
-
-:::
-
-:::
-
-:::
-
 ::: {#projects .tada-section}
 
 ## What we're building.
