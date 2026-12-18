@@ -524,3 +524,56 @@ code span.at {
 .photo-credit code {
     color: inherit;
 }
+
+/* R in Jupyter, in the colours of hera's peacock, as the r-jupyter sites
+   are (r-jupyter/jupyter.pkgdown): the orange of its hexagon on top,
+   feathers down the right, and an eye before the title. */
+
+.tada-peacock {
+    --rj-navy: #0b1630;
+    --rj-teal: #1b7a5e;
+    --rj-teal-deep: #0f5c4a;
+    --rj-gold: #d9b23a;
+    --rj-orange: #f37726;
+
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    border-top: 3px solid var(--rj-orange);
+}
+
+.tada-peacock::before {
+    background: url("assets/images/peacock/feathers-light.svg") repeat-y;
+    content: "";
+    inset: -60px -320px 0 auto;
+    pointer-events: none;
+    position: absolute;
+    width: 700px;
+    z-index: -1;
+}
+
+.tada-peacock .tada-project-title {
+    color: var(--rj-teal-deep);
+}
+
+.tada-peacock .tada-project-title::before {
+    background: url("assets/images/peacock/eye.svg") no-repeat center / contain;
+    content: "";
+    display: inline-block;
+    height: 0.8em;
+    margin-right: 0.4em;
+    vertical-align: -0.05em;
+    width: 0.62em;
+}
+
+.tada-peacock a {
+    color: var(--rj-teal);
+}
+
+.tada-peacock a:hover {
+    color: var(--rj-teal-deep);
+}
+
+.tada-peacock li::marker {
+    color: var(--rj-gold);
+}

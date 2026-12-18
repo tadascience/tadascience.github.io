@@ -153,14 +153,36 @@ for data science.
 
 ::: {.grid}
 
-::: {.g-col-12 .g-col-md-6 .tada-project}
+::: {.g-col-12 .g-col-md-6 .tada-project .tada-peacock}
 
 [R in Jupyter]{.tada-project-title}
 
-Advancing the R experience in Jupyter through kernel
-architecture, interactive widgets and ecosystem integration.
+R as a first-class citizen in Jupyter. Around
+[xeus-r](https://github.com/jupyter-xeus/xeus-r), the Jupyter kernel
+for R, the [r-jupyter](https://github.com/r-jupyter) organisation
+builds R packages and the JupyterLab extensions that go with them:
 
-[Explore xeus-r →](https://github.com/jupyter-xeus/xeus-r)
+- [hera](https://github.com/r-jupyter/hera) extends the kernel: rich
+  representations, display data and comms.
+- [R errors as panels](https://github.com/r-jupyter/jupyterlab-r-errors),
+  with their message and backtrace side by side.
+- [Notifications](https://github.com/r-jupyter/jupyter.notifications)
+  and [status bar items](https://github.com/r-jupyter/jupyter.statusbar),
+  sent from R while a cell runs.
+- [Data frames as tables](https://r-jupyter.github.io/jupyter.display/),
+  and other everyday values shown richly.
+
+[`jupyter::setup()`](https://github.com/r-jupyter/jupyter) attaches
+them, and reports the features they bring to your notebook.
+
+Coming next, by design: live
+[htmlwidgets](https://github.com/r-jupyter/jupyter.htmlwidgets),
+[Jupyter widgets](https://github.com/r-jupyter/roadmap/issues/13) from
+R, and [clickable code](https://github.com/r-jupyter/jupyter.run) in
+outputs. Nothing is released yet; most of it needs
+xeus-r 0.12.0.
+
+[Explore r-jupyter →](https://github.com/r-jupyter)
 
 :::
 
@@ -171,6 +193,14 @@ architecture, interactive widgets and ecosystem integration.
 A C++20 foundation for R interoperability, combining
 expressive APIs, explicit semantics and efficient
 abstractions.
+
+- Views of R vectors that standard algorithms and ranges work on.
+- R's NA semantics, kept explicit in C++.
+- Routines registered from their C++ signatures, with exceptions
+  turned into R errors.
+
+Early work, not released yet. Next: data frames, matrices,
+attributes and environments.
 
 [Explore shi →](https://github.com/tadascience/shi)
 
