@@ -7,7 +7,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 <meta name="author" content="Romain François">
-<meta name="dcterms.date" content="2026-12-17">
 <meta name="description" content="conflicted 1.3.0 is out, and it made me wonder what JupyterLab could add to it. An experiment, and what it left behind.">
 
 <title>A conflicted feature for Jupyter – tada⬢science</title>
@@ -175,54 +174,42 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </header>
 <!-- content -->
 <header id="title-block-header" class="quarto-title-block default page-columns page-full">
-  <div class="quarto-title-banner page-columns page-full">
-    <div class="quarto-title column-body">
-      <h1 class="title">A conflicted feature for Jupyter</h1>
-                  <div>
-        <div class="description">
-          conflicted 1.3.0 is out, and it made me wonder what JupyterLab could add to it. An experiment, and what it left behind.
-        </div>
-      </div>
-                          <div class="quarto-categories">
-                <div class="quarto-category">R</div>
-                <div class="quarto-category">jupyter</div>
-                <div class="quarto-category">conflicted</div>
-                <div class="quarto-category">open source</div>
-              </div>
-                  </div>
-  </div>
-    
-  <div class="quarto-title-meta-author">
-    <div class="quarto-title-meta-heading">Author</div>
-    <div class="quarto-title-meta-heading">Affiliation</div>
-    
-      <div class="quarto-title-meta-contents">
-      <p class="author">Romain François </p>
-    </div>
-    <div class="quarto-title-meta-contents">
-          <p class="affiliation">
-              <a href="https://tada.science">
-              tada⬢science
-              </a>
-            </p>
-        </div>
-    </div>
-
-  <div class="quarto-title-meta">
-
-        
-      <div>
-      <div class="quarto-title-meta-heading">Published</div>
-      <div class="quarto-title-meta-contents">
-        <p class="date">December 17, 2026</p>
-      </div>
-    </div>
-    
-      
-    </div>
-    
   
-  </header><div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+  
+  
+    <div class="tada-lead-image column-body">
+    <img src="https://images.unsplash.com/photo-1786465345938-5d834eae0606?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMTY1ODMyfDB8MXxzZWFyY2h8OXx8Y29uZmxpY3QlMjBiaXJkfGVufDB8MHx8fDE3OTc0OTQxNDh8MA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" alt="Two roosters with dark plumage sparring on a green grass lawn">
+    <div class="photo-credit">
+    <p>Photo by <a href="https://unsplash.com/@erwinbosman?utm_source=iconographe&amp;utm_medium=referral">Erwin
+    Bosman</a> on <a href="https://unsplash.com/?utm_source=iconographe&amp;utm_medium=referral">Unsplash</a>
+    <span class="photo-found">Found with <a href="https://github.com/tadascience/iconographe"><code>iconographe::unsplash_search("conflict bird")</code></a></span></p>
+    </div>
+  </div>
+    <div class="quarto-title-banner page-columns page-full">
+    <div class="quarto-title column-body">
+      <h1 class="title tada-article-title">A conflicted feature for Jupyter</h1>
+      <div class="tada-article-meta">
+        <span class="tada-article-date">Dec 17, 2026</span>
+                <div class="quarto-categories">
+                    <div class="quarto-category">R</div>
+                    <div class="quarto-category">jupyter</div>
+                    <div class="quarto-category">conflicted</div>
+                    <div class="quarto-category">open source</div>
+                  </div>
+                        <div class="tada-article-authors">
+          by
+                    <span class="tada-article-author">
+            <img src="../../assets/images/romain.jpeg" alt="">
+            Romain François
+          </span>
+                  </div>
+              </div>
+                  <div class="description">
+        conflicted 1.3.0 is out, and it made me wonder what JupyterLab could add to it. An experiment, and what it left behind.
+      </div>
+          </div>
+  </div>
+</header><div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
@@ -243,11 +230,6 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
 
 
-
-<p><img src="https://images.unsplash.com/photo-1786465345938-5d834eae0606?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMTY1ODMyfDB8MXxzZWFyY2h8OXx8Y29uZmxpY3QlMjBiaXJkfGVufDB8MHx8fDE3OTc0OTQxNDh8MA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" class="img-fluid" alt="Two roosters with dark plumage sparring on a green grass lawn"></p>
-<div class="photo-credit">
-<p>Photo by <a href="https://unsplash.com/@erwinbosman?utm_source=iconographe&amp;utm_medium=referral">Erwin Bosman</a> on <a href="https://unsplash.com/?utm_source=iconographe&amp;utm_medium=referral">Unsplash</a> <span class="photo-found">Found with <a href="https://github.com/tadascience/iconographe"><code>iconographe::unsplash_search("conflict bird")</code></a></span></p>
-</div>
 <p>Hadley recently <a href="https://opensource.posit.co/blog/2026-12-16_conflicted-1-3-0/">announced conflicted 1.3.0</a>. If you have ever wondered which <code>filter()</code> you were calling, read his post first. I agree with him: eight years later, <a href="https://conflicted.r-lib.org/">conflicted</a> is still a great way to deal with conflicts.</p>
 <p>This is not an article about conflicted. It is about the question I had after reading: what could we offer on top of it, in JupyterLab?</p>
 <p>So I tried. The result is a feature called <code>"conflicted"</code>, for R notebooks that use the <a href="https://github.com/jupyter-xeus/xeus-r">xeus-r</a> kernel. It is an experiment. I don’t claim that this is the right experience, and it might never be released.</p>
@@ -315,6 +297,35 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <p>The design, and what we don’t know yet, are in <a href="https://github.com/r-jupyter/roadmap/issues/19">the roadmap</a>. Tell us there if you would do it differently, or if there is another package you would like to see in a notebook this way. Or if you’re just … conflicted.</p>
 
 
+<section class="tada-previously">
+<h2 class="anchored">Previously</h2>
+<div class="grid">
+<div class="g-col-12 g-col-md-4">
+<a class="tada-card" href="../2026-12-14-finding-your-rhythm-with-r/">
+<img src="../2026-12-14-finding-your-rhythm-with-r/month.png" alt="" loading="lazy">
+<div class="tada-card-body">
+<div class="tada-card-date">Dec 14, 2026</div>
+<div class="tada-card-title">Finding your rhythm with R</div>
+<p>rhythm is a new R package that draws when things happened. A day, a week and a month of my own activity.</p>
+</div></a></div>
+<div class="g-col-12 g-col-md-4">
+<a class="tada-card" href="../2026-12-11-welcome-rene/">
+<img src="../2026-12-11-welcome-rene/rene.png" alt="" loading="lazy">
+<div class="tada-card-body">
+<div class="tada-card-date">Dec 11, 2026</div>
+<div class="tada-card-title">Welcome to the team, René</div>
+<p>Meet tada.science’s independent AI reviewer, and what they got up to on their very first day.</p>
+</div></a></div>
+<div class="g-col-12 g-col-md-4">
+<a class="tada-card" href="../2024-03-02-february-2024/">
+<img src="../2024-03-02-february-2024/snow.png" alt="" loading="lazy">
+<div class="tada-card-body">
+<div class="tada-card-date">Mar 2, 2024</div>
+<div class="tada-card-title">February 2024</div>
+<p>📆 february 2024 tada⬢ science wrap up 🎉</p>
+</div></a></div>
+</div>
+</section>
 </section>
 
 </main> <!-- /main -->
@@ -795,6 +806,45 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>© 2024–2026 tada<span class="tada-nav-hex">⬢</span>science</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item">
+    <a class="nav-link" href="https://github.com/tadascience">
+<p>tadascience</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="https://github.com/r-jupyter">
+<p>r-jupyter</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="https://github.com/tadascience/team">
+<p>The team</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="../../posts.xml">
+<p><i class="bi bi-rss" aria-hidden="true"></i> Blog</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="https://tada.science/journal/index.xml">
+<p><i class="bi bi-rss" aria-hidden="true"></i> Journal</p>
+</a>
+  </li>  
+</ul>
+    </div>
+  </div>
+</footer>
 
 
 
