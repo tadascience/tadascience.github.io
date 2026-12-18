@@ -1,0 +1,45 @@
+<header id="title-block-header" class="quarto-title-block default$if(quarto-template-params.banner-header-class)$ $quarto-template-params.banner-header-class$$endif$">
+  $-- The header of articles: the lead image, the title, then the date, the
+  $-- categories and the authors on one line, and the description (see
+  $-- assets/article.lua).
+  $if(lead-image)$
+  <div class="tada-lead-image column-body">
+    $lead-image$
+  </div>
+  $endif$
+  <div class="quarto-title-banner">
+    <div class="quarto-title column-body">
+      $if(title)$<h1 class="title tada-article-title">$title$</h1>$endif$
+      <div class="tada-article-meta">
+        $if(date)$<span class="tada-article-date">$date$</span>$endif$
+        $if(categories)$
+        <div class="quarto-categories">
+          $for(categories)$
+          <div class="quarto-category">$categories$</div>
+          $endfor$
+        </div>
+        $endif$
+        $if(article-authors)$
+        <div class="tada-article-authors">
+          by
+          $for(article-authors)$
+          <span class="tada-article-author">
+            $if(it.avatar)$<img src="$it.avatar$" alt="">$endif$
+            $it.name$
+          </span>
+          $sep$ and
+          $endfor$
+        </div>
+        $endif$
+      </div>
+      $if(subtitle)$
+      <p class="subtitle lead">$subtitle$</p>
+      $endif$
+      $if(description)$
+      <div class="description">
+        $description$
+      </div>
+      $endif$
+    </div>
+  </div>
+</header>
