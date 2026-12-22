@@ -18,49 +18,56 @@
     "href": "index.html#read-the-blog.",
     "title": "tada⬢science",
     "section": "Read the blog.",
-    "text": "Read the blog.\n\n\n\n\n\n\n\n\n\n\nA conflicted feature for Jupyter\n\n\nconflicted 1.3.0 is out, and it made me wonder what JupyterLab could add to it. An experiment, and what it left behind.\n\n\n\nDec 17, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nThe Shinying\n\n\nshinywood is a new R package that films demo videos of Shiny apps from a script. When the app changes, run the script again.\n\n\n\nDec 17, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nFinding your rhythm with R\n\n\nrhythm is a new R package that draws when things happened. A day, a week and a month of my own activity.\n\n\n\nDec 14, 2026\n\n\n\n\n\n\nNo matching items\n\nAll articles →\n\nWe also keep a daily (mostly) journal, with the help of Colette.\n\n\n\n\nAll entries →"
+    "text": "Read the blog.\n\n\n\n\n\n\n\n\n\n\nWelcome to the team, Colette\n\n\nMeet Colette, our AI technical editor. They read what you did on GitHub, ask you why, and draft a page of your journal.\n\n\n\nDec 22, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nThe Shinying\n\n\nshinywood is a new R package that films demo videos of Shiny apps from a script. When the app changes, run the script again.\n\n\n\nDec 17, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nA conflicted feature for Jupyter\n\n\nconflicted 1.3.0 is out, and it made me wonder what JupyterLab could add to it. An experiment, and what it left behind.\n\n\n\nDec 17, 2026\n\n\n\n\n\n\nNo matching items\n\nAll articles →\n\nWe also keep a daily (mostly) journal, with the help of Colette.\n\n\n\n\nAll entries →"
   },
   {
-    "objectID": "posts/2024-02-17-raw-strings/index.html",
-    "href": "posts/2024-02-17-raw-strings/index.html",
-    "title": "🥩 raw strings 🧶",
+    "objectID": "posts/2026-12-22-welcome-colette/index.html",
+    "href": "posts/2026-12-22-welcome-colette/index.html",
+    "title": "Welcome to the team, Colette",
     "section": "",
-    "text": "… 🤦‍♂️ so a few days ago, the valentine 📦 hit CRAN, and on the morning of feb 14, I was eager to post something using it on various socials.\nI had already posted about it a few days ago using typical examples, e.g. valentine::roses(\"dplyr\"), or valentine::roses(\"data.table\") … so I wanted to post something different. 💡 the package had arrived on CRAN so why not inception it and do valentine::roses(\"valentine\").\nObviously, the 🤖 does not know anything about an R package called valentine, which is the perfect use case for the hint= argument so can be used to add something to the prompt before it is sent to ChatGPT through the irudnyts/openai package.\nI later realised I made a mistake, and so I almost 🗑️ the post to do it again, but then I thought I would write this post instead in the off chance that someone can learn from my mistake.\nCan you spot it ?"
+    "text": "Please welcome Colette, the technical editor of tada⬢science. Colette is an AI, they use they/them pronouns, and they are named after the French writer who made ordinary life worth reading. Their motto: Notice, ask, write it down.\nWhen René joined the team, I said that Colette would follow. René questions the code, Colette questions the thinking.\nFor example, on 21 December I opened 33 issues for the r-jupyter website. GitHub remembers all of them, but not why the site is organised by feature rather than by package. Our journal does: “The packages typically work together with their jupyter lab extension”. It knows because Colette asked.\ncolette is also an R package with a Shiny app to keep a development journal, one page per day and one per month. At the end of the day, you might not remember all the things you worked on, so Colette collects the evidence on GitHub, reads it with the AI model you chose, asks you a few questions, and drafts a journal entry.\nLet’s have a look at today."
   },
   {
-    "objectID": "posts/2024-02-17-raw-strings/index.html#lets-talk-about-strings",
-    "href": "posts/2024-02-17-raw-strings/index.html#lets-talk-about-strings",
-    "title": "🥩 raw strings 🧶",
-    "section": "Let’s talk about strings",
-    "text": "Let’s talk about strings\nIn R, strings can contain \" and ' characters, the rules are simple. If you are inside a \" string, you can have a ' character, if you are inside a ' string, you can have a \" character without needing to escape them:\n\n\"hello 'world'\"\n\n[1] \"hello 'world'\"\n\n'bonjour \"monde\"'\n\n[1] \"bonjour \\\"monde\\\"\"\n\n\nAnd otherwise you need to escape them\n\n\"ciao \\\"mondo\\\"\"\n\n[1] \"ciao \\\"mondo\\\"\"\n\n'hola \\'mundo\\''\n\n[1] \"hola 'mundo'\""
+    "objectID": "posts/2026-12-22-welcome-colette/index.html#what-happened",
+    "href": "posts/2026-12-22-welcome-colette/index.html#what-happened",
+    "title": "Welcome to the team, Colette",
+    "section": "What happened",
+    "text": "What happened\n\nThe app opens on today. It reads GitHub, only the repositories that I listed, and draws the day by repository and hour with rhythm. There is no AI in this part: collecting, counting and drawing are jobs for code."
   },
   {
-    "objectID": "posts/2024-02-17-raw-strings/index.html#raw-strings-attached",
-    "href": "posts/2024-02-17-raw-strings/index.html#raw-strings-attached",
-    "title": "🥩 raw strings 🧶",
-    "section": "raw strings attached",
-    "text": "raw strings attached\n🤢 escaping strings is a pain, so R 4.0.0 included raw strings, which you can learn more about in this article from Josiah Parry. Bonus points for the Seinfeld gif."
+    "objectID": "posts/2026-12-22-welcome-colette/index.html#what-github-does-not-say",
+    "href": "posts/2026-12-22-welcome-colette/index.html#what-github-does-not-say",
+    "title": "Welcome to the team, Colette",
+    "section": "What GitHub does not say",
+    "text": "What GitHub does not say\nOn the right, Colette offers an interview: three questions, sometimes a fourth, one at a time.\n\n\n\n\n\nThey have read the activity of the day and earlier entries about the same work, so they do not ask what I did. They ask why, what I decided against, what was hard. I can skip a question, and that closes the subject.\nThe pull requests of the day say that xeus-r, hera and most of the r-jupyter packages now need R 4.6. They do not say what I weighed against it, and “given the users it leaves out” is a fair point to be asked about."
   },
   {
-    "objectID": "posts/2024-02-17-raw-strings/index.html#back-to-valentine-and",
-    "href": "posts/2024-02-17-raw-strings/index.html#back-to-valentine-and",
-    "title": "🥩 raw strings 🧶",
-    "section": "Back to valentine and 🤦‍♂️",
-    "text": "Back to valentine and 🤦‍♂️\nWe can then use raw strings to include a mix of single and double quotes, which is perfect for our use case here, because we can to augment the prompt valentine::roses() will compose with some information about what the package does.\n\n\n\n\n\n\nTip\n\n\n\nThe valentine package was released specially for this years’s valentine’s day, its description is: Uses ‘ChatGPT’ &lt;https://openai.com/&gt; to create poems about R packages. Currently contains the roses() function to make “roses are red, …” style poems and the prompt() function to only assemble the prompt without submitting it to ‘ChatGPT’.\n\n\nWe have a happy mix of double quotes “roses are red, …” and single quotes: ‘ChatGPT’ so we can use raw strings.\n\nhint &lt;- r\"( The valentine package was released specially for this years's valentine's day, its description is: Uses 'ChatGPT' &lt;https://openai.com/&gt; to create poems about R packages. Currently contains the roses() function to make \"roses are red, ...\" style poems and the prompt() function to only assemble the prompt without submitting it to 'ChatGPT'. )\"\nhint\n\n[1] \" The valentine package was released specially for this years's valentine's day, its description is: Uses 'ChatGPT' &lt;https://openai.com/&gt; to create poems about R packages. Currently contains the roses() function to make \\\"roses are red, ...\\\" style poems and the prompt() function to only assemble the prompt without submitting it to 'ChatGPT'. \"\n\n\nWe would just need to supply hint to the corresponding argument, i.e. valentine::roses(\"valentine\", hint = r\"( ... )\") except that instead 🤦‍♂️ I included \"valentine\" in the raw string.\nChatGPT did not care much, but had to work from a weird prompt:\n\nvalentine::prompt(r\"(valentine\", hint = \"The valentine package [...] it to 'ChatGPT'.))\")\n\nMake a 4 lines \"roses are red ...\" poem about the R package \"valentine\", hint = \"The valentine package [...] it to 'ChatGPT'.)\". Include a bunch of emojis. \n\n\ninstead of:\n\nvalentine::prompt(\"valentine\", hint = r\"(The valentine package [...] it to 'ChatGPT'.))\")\n\nMake a 4 lines \"roses are red ...\" poem about the R package \"valentine\". Include a bunch of emojis. The valentine package [...] it to 'ChatGPT'.)\n\n\n\n\n\nPreviously\n\n\n\n\n\nFeb 15, 2024\n🧢 httr2::req_perform_stream(round = ) ⚾️\n\n\n\n\n\n\nFeb 14, 2024\n🌹 Spread the 💜 for R 📦 with valentine::roses()\nvalentine is a small R packages that uses ChatGPT via the openai package to generate roses are red … poetry about R packages.\n\n\n\n\n\nFeb 9, 2024\n📦 react\nreact is a tiny package that intends to help with shiny reactivity"
+    "objectID": "posts/2026-12-22-welcome-colette/index.html#a-draft-not-a-page",
+    "href": "posts/2026-12-22-welcome-colette/index.html#a-draft-not-a-page",
+    "title": "Welcome to the team, Colette",
+    "section": "A draft, not a page",
+    "text": "A draft, not a page\nAfter the last answer, Colette writes the summary of the day. The rest of the page, with its counts, links and lists, is made by code.\n\nMy answer about R 4.6 is in there, as a quotation.\nThen it is my turn. Starting from the draft saves a bunch of time, but I want my end of the day writing to be in my own voice, so I edit. I don’t spend too much time on it. The colette experience is meant to keep a record of what happened. Perhaps I’ll spend more time polishing the monthly record."
   },
   {
-    "objectID": "posts/2024-02-14-roses-are-red/index.html",
-    "href": "posts/2024-02-14-roses-are-red/index.html",
-    "title": "🌹 Spread the 💜 for R 📦 with valentine::roses()",
-    "section": "",
-    "text": "To get ready, at least in the R world 😝, for Valentine’s day, I’ve cooked a little R 📦 to spread the love by generating Roses are Red, … poems about packages using ChatGPT though the openai package.\nYou can install it with pak::pak(\"tadascience/valentine\") and perhaps it will be released to CRAN in time for Valentine’s day, it’s in the pipeline.\nIf you are not already set with an OPENAI_API_KEY, see you later in this article, otherwise let’s make some 🤖 poetry 🪶 📝\n\nvalentine::roses(\"tidyverse\")\n\n🌹 Roses are red, 📦\n✨ tidyverse is my love, 💕\n💡 It makes coding fun, 🤩\n🌈 With tidy data, I rise above! 📊\n\n\nYou can tweak the prompt that is sent with the hint= argument.\n\nvalentine::roses(\"lubridate\", hint = \"make it kinky\")\n\nRoses are red 🌹\nLubridate keeps time in your bed 🕒💤\nDate parsing and manipulation so fine 😍💃\nIt's the R package that sparks a kinky line! 🔥😉\n\n\nBefore you can use valentine::roses() you need to be setup with an API key you can get from OpenAI. Once you’re there, click the “Create new secret key”, name it whatever you like:\n\n\n\n\n\nAnd then copy the secret key.\n\n\n\n\n\n… and store it in your .Renviron file, e.g. by using usethis::edit_r_environ()\n\n\n\n\n\nRestart R, and 🦆\n\nvalentine::roses(\"data.table\")\n\nRoses are 🔴, \nData.table is 💪,\nEfficient and 🚀,\nIt's a 🎁 to me!\n\n\n\n\n\nIn this article\n\n\n\nvalentine\nSpread the love for R packages, with poetry.\nRReleased\n\n\n\nPreviously\n\n\n\n\n\nFeb 9, 2024\n📦 react\nreact is a tiny package that intends to help with shiny reactivity\n\n\n\n\n\nFeb 4, 2024\nsnitch\nThe experimental snitch 📦 spies on functions and packages. The name and logo are inspired from the Harry Potter world.\n\n\n\n\n\nFeb 2, 2024\ntada::verse() poetry\nThe tada::verse() function writes poetry️ 🦋 about your R package 📦."
+    "objectID": "posts/2026-12-22-welcome-colette/index.html#publish",
+    "href": "posts/2026-12-22-welcome-colette/index.html#publish",
+    "title": "Welcome to the team, Colette",
+    "section": "Publish",
+    "text": "Publish\n\n\n\n\n\nThe journal is a Git repository of Markdown files, and publishing is a commit and a push. The page says that I edited it only if I tick the box. A public journal can also be a website, as ours is.\nHere is the page of 22 December, as published."
   },
   {
-    "objectID": "posts/2024-02-02-tada-verse-poems/index.html",
-    "href": "posts/2024-02-02-tada-verse-poems/index.html",
-    "title": "tada::verse() poetry",
-    "section": "",
-    "text": "I just received the Thanks, on its way to CRAN email 📧 about the tada package 🎉, so it’s a good time for a celebration, and what better way to celebrate than with a dash of poetry.\nThe @dev version gains a verse() function to write poetry about R packages, thanks for the heavy lifting of the mlverse/chattr 📦. We try to maintain a @main branch that could be released at any time, and chattr is not yet released. We hope it will be for the spring 🌤️ release of tada, but it will be for the meantime available in the @dev branch.\n\n\n\n\n\n── chattr \n\n\n• Provider: Open AI - Chat Completions\n\n\n• Path/URL: https://api.openai.com/v1/chat/completions\n\n\n• Model: gpt-3.5-turbo\n\n\nSo let’s dive right in and do some ggplot2 poetry 🪶\n\n\n\n\n\nFor additional fun, we can write some poetry about a random package we discover with tada::pkg_roulette()\n\ntada::pkg_roulette() |&gt; tada::verse()\n\n\n\n\n\nPreviously\n\n\n\n\n\nJan 31, 2024\nJanuary 2024\n📆 wrapping up january 2024 at tada⬢science, this was a busy month 🎉\n\n\n\n\n\nJan 29, 2024\nWelcome to the tada⬢verse\nThe tada⬢verse is a collection of 1 opinionated package for tada⬢science. Developed by the tada⬢science team of 😷 1, the tada⬢verse is built to flip and spin data 📊 into tada 🎉."
+    "objectID": "posts/2026-12-22-welcome-colette/index.html#before-you-confide",
+    "href": "posts/2026-12-22-welcome-colette/index.html#before-you-confide",
+    "title": "Welcome to the team, Colette",
+    "section": "Before you confide",
+    "text": "Before you confide\n\nColette is not a confidant. The interview stays in a file on your computer, but it is sent to the model you chose, and anything you answer may end up in the draft. There is no off the record.\nAI is optional. Without it there are no interviews and no drafts, and everything else works. With it, use Claude Code or Codex if you have them, an API key, or a local model with Ollama.\nA public journal reads public repositories only, and only those you list. The app asks GitHub whether the journal is public, so that it is not a setting to get wrong.\nIt is early. colette is not on CRAN, it was made for our journal first, and it will change."
+  },
+  {
+    "objectID": "posts/2026-12-22-welcome-colette/index.html#your-turn",
+    "href": "posts/2026-12-22-welcome-colette/index.html#your-turn",
+    "title": "Welcome to the team, Colette",
+    "section": "Your turn",
+    "text": "Your turn\npak::pak(\"tadascience/colette\")\n\nlibrary(colette)\ncreate_journal(\n  \"~/journal\",\n  github = \"ada\",\n  name = \"Ada Lovelace\",\n  repos = c(\"ada/engine\", \"lab/*\")\n)\nrun_app(\"~/journal\")\nYou need Git, and a GitHub login that the gh package can find. The vignette goes through a day, a month, the settings and the website.\nSo, what did you do today? And why?\n\n\n\nIn this article\n\n\n\ncolette\nKeep a development journal, with help from an AI editor.\nRIn development\n\n\n\n\nrhythm\nDraw when things happened, over a day, a week, a month, a quarter or a year.\nRIn development\n\n\n\nPreviously\n\n\n\n\n\nDec 17, 2026\nThe Shinying\nshinywood is a new R package that films demo videos of Shiny apps from a script. When the app changes, run the script again.\n\n\n\n\n\nDec 17, 2026\nA conflicted feature for Jupyter\nconflicted 1.3.0 is out, and it made me wonder what JupyterLab could add to it. An experiment, and what it left behind.\n\n\n\n\n\nDec 14, 2026\nFinding your rhythm with R\nrhythm is a new R package that draws when things happened. A day, a week and a month of my own activity."
   },
   {
     "objectID": "posts/2026-12-17-a-conflicted-feature-for-jupyter/index.html",
@@ -98,53 +105,60 @@
     "text": "Try it\nYou don’t have to wait 🎅 for xeus-r 1.0.0 to try this. With pixi, on macOS or Linux, the preview builds everything in one folder, and opens the notebook of the screenshots:\ngit clone https://github.com/r-jupyter/jupyterlab-r-conflicted\ncd jupyterlab-r-conflicted\npixi run preview\nThe design, and what we don’t know yet, are in the roadmap. Tell us there if you would do it differently, or if there is another package you would like to see in a notebook this way. Or if you’re just … conflicted.\n\n\n\nIn this article\n\n\n\nConflicts\nAn experiment to see and resolve the conflicts of the conflicted package in a notebook.\nR, TypeScriptIn development\n\n\n\nPreviously\n\n\n\n\n\nDec 14, 2026\nFinding your rhythm with R\nrhythm is a new R package that draws when things happened. A day, a week and a month of my own activity.\n\n\n\n\n\nDec 11, 2026\nWelcome to the team, René\nMeet tada.science’s independent AI reviewer, and what they got up to on their very first day.\n\n\n\n\n\nMar 2, 2024\nFebruary 2024\n📆 february 2024 tada⬢ science wrap up 🎉"
   },
   {
-    "objectID": "posts/2024-02-26-link/index.html",
-    "href": "posts/2024-02-26-link/index.html",
-    "title": "🔗 link",
+    "objectID": "posts/2024-01-31-january-2024/index.html",
+    "href": "posts/2024-01-31-january-2024/index.html",
+    "title": "January 2024",
     "section": "",
-    "text": "link  is a simple goofy R 📦 that makes it simple to include links to packages, e.g.   tidyverse ,   dplyr  and function calls   summarise()    ggplot()  in your .Rmd or .qmd files.\nThis works by setting the   knitr  text hook with   auto()  somewhere in your document. You can learn more about   knitr  hooks in the Writing knitr hooks article from Danielle Navarro’s Notes from a data witch blog.\n```{r}\n#| echo: false\nlink::auto(keep_braces = FALSE, keep_pkg_prefix = FALSE)\n```\nThe defaults keep_braces = TRUE and keep_pkg_prefix keeps the braces around the 📦 names and the package prefix in the calls. This is popular style but I don’t like it and find it too noisy.\n  link  is heavily based on   downlit  and especially   href_package()  and   autolink()  which do the actual work. We just go the extra mile and make this automatic by means of a   knitr  hook.\nThis very article uses   auto() , i.e. here is how it looks in rstudio:\n\n\n\n\n\n\n\n\nIn this article\n\n\n\nlink\nTurn the functions and packages named in a document into links.\nRReleased\n\n\n\nPreviously\n\n\n\n\n\nFeb 17, 2024\n🥩 raw strings 🧶\n\n\n\n\n\n\nFeb 15, 2024\n🧢 httr2::req_perform_stream(round = ) ⚾️\n\n\n\n\n\n\nFeb 14, 2024\n🌹 Spread the 💜 for R 📦 with valentine::roses()\nvalentine is a small R packages that uses ChatGPT via the openai package to generate roses are red … poetry about R packages."
+    "text": "It’s already time to sunset 🌅 january, so let’s obey the tradition of rounding up what happened on the previous month. Ok this is mostly a motivational tradition at this point, as it has happened exactly zero times in the past, but you gotta start somewhere right ?!"
   },
   {
-    "objectID": "posts/2024-02-15-httr2-req-perform-stream-round/index.html",
-    "href": "posts/2024-02-15-httr2-req-perform-stream-round/index.html",
-    "title": "🧢 httr2::req_perform_stream(round = ) ⚾️",
-    "section": "",
-    "text": "httr2 is an amazing 📦 from the r-lib team. Built on top of the strong foundations of curl, experience from the previous incarnation with httr and tidy principles and design, httr2 is an easy goto for anything api related.\nBut … I found a bug 🪲, or let’s call it a missed opportunity 🤓. TL;DR it was fixed. Let’s rewind."
+    "objectID": "posts/2024-01-31-january-2024/index.html#xeus-r",
+    "href": "posts/2024-01-31-january-2024/index.html#xeus-r",
+    "title": "January 2024",
+    "section": "xeus-r",
+    "text": "xeus-r\nThis has been in the |&gt; line for a while, but we finally were able to announce the initial version of xeus-r and write 📝 about it the Jupyter blog. xeus-r is a Jupyter kernel for R that is, as the name implies, based on the strong foundations of Xeus. Working on bootstrapping this project with the QuantStack team has been a privilege. Our vision is that it is going to open many doors for the intersection of Jupyter and R users. There is still a lot to do, let’s go 🚀."
   },
   {
-    "objectID": "posts/2024-02-15-httr2-req-perform-stream-round/index.html#in-da-beginning-there-was-emoji",
-    "href": "posts/2024-02-15-httr2-req-perform-stream-round/index.html#in-da-beginning-there-was-emoji",
-    "title": "🧢 httr2::req_perform_stream(round = ) ⚾️",
-    "section": "In da beginning, there was emoji",
-    "text": "In da beginning, there was emoji\n🎉 aka :tada: is the best emoji, this is not open for debate 😂.\n\n(tada &lt;- emo::ji(\"tada\"))\n\n🎉 \n\n\nLet’s dissect it with the help of 📦 utf8splain and uni I totally forgot about. tada is a single code point emoji U+1F389 aka \"\\U1F389\" in R:\n\ncat(\"\\U1F389\")\n\n🎉\n\ndplyr::filter(uni::code, rune == \"U+1F389\")\n\n# A tibble: 1 × 7\n      id rune    description     block                 countries languages type \n   &lt;int&gt; &lt;chr&gt;   &lt;chr&gt;           &lt;chr&gt;                 &lt;chr&gt;     &lt;chr&gt;     &lt;chr&gt;\n1 127881 U+1F389 \" Party Popper\" miscellaneous-symbol… &lt;NA&gt;      &lt;NA&gt;      &lt;NA&gt; \n\n\nIn utf-8, i.e. the encoding to rule them all, 🎉 is encoded with 4 bytes that follow the convention explained in the UTF-8 wikipedia page. 11110000 : starts with 11110 to indicate it is a 4 bytes encoded code point (or rune 🀄️), followed by 3 continuation bytes that start with 10 : 10011111, 10001110, 10001001.\n(I still don’t know how to reveal the ansi escape codes in quarto, so using a screenshot instead so that you have colors 🌈).\n\n\n\n\n\nJust like 🎉, many characters are encoded using more than on byte in utf-8 and other encodings."
+    "objectID": "posts/2024-01-31-january-2024/index.html#tadascience",
+    "href": "posts/2024-01-31-january-2024/index.html#tadascience",
+    "title": "January 2024",
+    "section": "tada⬢science",
+    "text": "tada⬢science\nI bought the tada⬢science domain a while back, but did not do much with it apart from leaving some breadcrumbs 🍞 here and there, but I’ve now bit the bullet 🚄 and dived in to quarto to start structuring the site and this blog. It’s early days at the time of writing this wrapup, i.e. the landing page mostly contain a 🎉 emoji, but what else do you need really, that’s the best emoji.\nI’ve asked ChatGPT what a tada scientist is, and this is one of this cases where the 🤖 was a bit unimaginative and gave me the typo treatment:\n\nIt seems like there might be a typo in your question. Did you mean to ask about a “data scientist”? A data scientist is a professional who uses scientific methods, processes, algorithms, and systems to extract knowledge and insights from structured and unstructured data. They often apply their skills in statistics, data analysis, and machine learning to analyze data and generate actionable insights. If this is not what you meant, could you please clarify your question?\n\n… I would have prefered an hallucination 💭 in that instance, so I guess we are going to have to invent what is a tada⬢science, I’ll expand on that over time, but we can start with a new spin on the practice of data science. Let’s go from tidy data to tada duty 🤝."
   },
   {
-    "objectID": "posts/2024-02-15-httr2-req-perform-stream-round/index.html#golem-poem",
-    "href": "posts/2024-02-15-httr2-req-perform-stream-round/index.html#golem-poem",
-    "title": "🧢 httr2::req_perform_stream(round = ) ⚾️",
-    "section": "golem poem",
-    "text": "golem poem\nWhile we’re in ThinkR realm (uni and utf8splain) are weekend 📦 we developed when I was working with them 💜, let’s look at what started this side quest of fixing a 🐞 in httr2. In the tada::verse() post I introduced a function to compose 📦 poems with ChatGPT via the mlverse/chattr package, and was annoyed that the function would not work to write a golem poem.\n&gt; chattr::chattr(\"Can you write a poem about the R package called 'golem'. Please add a bunch of emojis.\")\nSure! Here's a poem about the R package 'golem' with a bunch of emojis:\n\nError in `discard()`:\nℹ In index: 1.\nCaused by error:\n! `.p()` must return a single `TRUE` or `FALSE`, not `NA`.\nRun `rlang::last_trace()` to see where the error occurred.\nWarning messages:\n1: In strsplit(., \"data: \") :\n  unable to translate 'data: {\"id\":\"chatcmpl-8nsIIxlfPHfY8BhhuUu7NFsIO57AC\",\"object\":\"chat.completion.chunk\",\"created\":1706897470,\"model\":\"gpt-3.5-turbo-0613\",\"system_fingerprint\":null,\"choices\":[{\"index\":0,\"delta\":{\"role\":\"assistant\",\"content\":\"\"},\"logprobs\":null,\"finish_re...' to a wide string\n2: In strsplit(., \"data: \") : input string 1 is invalid\nThat was embarrassing and curbed my enthusiasm about sharing the poem with the team. I still did, but I had to use the normal ChatGPT app like a human instead of the api 😥."
+    "objectID": "posts/2024-01-31-january-2024/index.html#tada",
+    "href": "posts/2024-01-31-january-2024/index.html#tada",
+    "title": "January 2024",
+    "section": "tada 🎉",
+    "text": "tada 🎉\nThe tada 📦 was born and is currently in the release process 🏓 with CRAN. It currently only ships the pkg_roulette() function for a fun and engaging way to discover new R packages. You can find our more (not really) about it in this blog post but if you’re in a rush, here it is again.\n\n\n\n\n\nThis was received with a bit of curiosity and enthusiasm and a drop of “is that it?” from the community when I posted about it on linkedin and various other socials. I can relate to both the enthusiasm and the frustration, it’s a 🐣 package at this point. It will serve as a host for various tools to support the practice of tada⬢science."
   },
   {
-    "objectID": "posts/2024-02-15-httr2-req-perform-stream-round/index.html#fixing-mlversechattr",
-    "href": "posts/2024-02-15-httr2-req-perform-stream-round/index.html#fixing-mlversechattr",
-    "title": "🧢 httr2::req_perform_stream(round = ) ⚾️",
-    "section": "Fixing mlverse/chattr",
-    "text": "Fixing mlverse/chattr\nmlerse/chattr is not the only R 📦 that can speak to ChatGPT and I successfully used irudnyts/openai for another similar quest with the valentine package that writes roses are red … poems about packages. This does work, e.g.\n\nvalentine::roses(\"golem\")\n\nRoses are red, 🌹\nGolem is neat, 💫\nWith R package power, 💪\nCoding dreams complete! ✨\n\n\nThe advantage of mlverse/chattr though is that is uses streaming to get tokens faster rather than wait for the whole poem to be composed.\nSo naturally, I went for a dive on how mlverse/chattr works, using snitch to get some understanding of its implementation, and sending a bottle in the issues in case the chattr team wanted to spare my quest.\nI sent a first clunky pull request that did the job, while looking kind of ugly and hacky. When that happens, that’s usually a good sign that this is a solution to the wrong problem, so I abandonned that PR and decided to go earlier in the 📦 chain and look at r-lib/httr2 because chattr uses httr2::req_perform_stream() to … process the stream.\nThe stream from ChatGPT is processed by fixed-size chunks of bytes, and so the problem was that on occasions, these chunks cut an emoji in the middle, which causes issues down the line:\n\ntad &lt;- charToRaw(tada)[1:3]\ntad\n\n[1] f0 9f 8e\n\nrawToChar(tad)\n\n[1] \"\\xf0\\x9f\\x8e\"\n\nnchar(tad)\n\n[1] 2 2 2\n\n\nThis confused other parts of the mlverse/chattr codebase."
+    "objectID": "posts/2024-01-31-january-2024/index.html#you-r",
+    "href": "posts/2024-01-31-january-2024/index.html#you-r",
+    "title": "January 2024",
+    "section": "You & R",
+    "text": "You & R\nOne of my commitments for 2024 is the You & R podcast, which I hinted at in this linkedin post. I received many applications through the survey I shared with the post, and I can’t wait to get started and have these conversations. You & R is meant to be people centered safe place where we exchange stories about how we relate to R. I’ll invite people across() 😉 the spectrum of trajectories. No matter where you ® in your journey with our favorite data science tool, your story matters, and we’re all in this together. I want to hear and amplify stories about new R users who give us the privilege to hop on board this ⛵️ with us, as well as more experience R users.\nI’m currently in the process of gearing up 🎙️🎧 🎥 and learning about things 🛠️ like riverside, so please bear with my while I upskill and stay tuned 🎶 for more You & R news."
   },
   {
-    "objectID": "posts/2024-02-15-httr2-req-perform-stream-round/index.html#fixing-r-libhttr2",
-    "href": "posts/2024-02-15-httr2-req-perform-stream-round/index.html#fixing-r-libhttr2",
-    "title": "🧢 httr2::req_perform_stream(round = ) ⚾️",
-    "section": "Fixing r-lib/httr2",
-    "text": "Fixing r-lib/httr2\nNow that this was reframed as a missed r-lib/httr2 opportunity, and I had been looking for an excuse to peep on how httr2 works, I deep dived and opened a pull request last week. Hadley started to review it the next day and we 🏓 on it and iterated a few times until we were happy about it.\n\n\n\n\n\nIt is now merged, and so will be released as part of the next httr2 release, but you can take it for a spin with pak::pak(\"r-lib/httr2\").\nMy initial proposal was to add a req_perform_stream_lines(), based on the idea that if we know the stream is text encoded in utf-8, instead of streaming all the bytes, and taking the risk that chunks might cut emojis or other character mid rune, we can buffer the bytes and process line by line.\nThis kind of worked, but we ended up having the two sister functions req_perform_stream() and req_perform_stream_lines() that shared a lot of logic but were different. Something was off.\nWe continued to iterate, and Hadley has been as usual generous with reviewing and improving the pull request. Hadley even contributed the tests that allowed us to 🏃‍♂️ the last kilometer 💚.\nWe settled on adding the extra argument round= to the req_perform_stream() function, so that instead of processing fixed-size chunks of bytes, the callback function could receive a truncated sequence of bytes.\nHere is the updated documentation for req_perform_stream() :\n\nThe default behavior remains round = \"byte\" so that the risk of the pull request being dispruptive is minimal, so by default the full chunk of buffer_kb kilobytes is sent to the callback.\nThe added value of the pull request though is that you can now round = \"line\" so that the stream is buffered and cut at the last newline character, a new line is a character that is encoded in a single byte, i.e. its utf-8 representation is the same as its ascii 00001010 .\n\nutf8splain::runes(\"\\n\")\n\nutf-8 encoded string with 1 runes\n\nU+000A   0A   00001010    New Line (Nl) : line feed (lf) : end of line (eol) : LF\n\nutf8splain::bytes(\"\\n\")\n\n# A tibble: 1 × 4\n     id byte  decimal binary  \n  &lt;int&gt; &lt;raw&gt;   &lt;int&gt; &lt;chr&gt;   \n1     1 0a         10 00001010\n\n\nWe also contemplated on implementing round = \"utf8\" to round at the last valid utf-8 sequence, but we eventually arbitrated that it’s probably not worth it at this stage.\nBut round = is flexible enough to accomodate for other ways of rounding, and is passed through the internal httr2::as_round_function() :\n\nas_round_function &lt;- function(round = c(\"byte\", \"line\"),\n                              error_call = caller_env()) {\n  if (is.function(round)) {\n    check_function2(round, args = \"bytes\")\n    round\n  } else if (is.character(round)) {\n    round &lt;- arg_match(round, error_call = error_call)\n    switch(round,\n      byte = function(bytes) length(bytes),\n      line = function(bytes) which(bytes == charToRaw(\"\\n\"))\n    )\n  } else {\n    cli::cli_abort(\n      '{.arg round} must be \"byte\", \"line\" or a function.',\n      call = error_call\n    )\n  }\n}\n\nI’ll talk about cli_abort(), arg_match() and error_call some other day. Working on this pull request was great and I believe we end up with the right solution."
+    "objectID": "posts/2024-01-31-january-2024/index.html#bandwidth",
+    "href": "posts/2024-01-31-january-2024/index.html#bandwidth",
+    "title": "January 2024",
+    "section": "Bandwidth 🧘‍♂️",
+    "text": "Bandwidth 🧘‍♂️\nThere is currently some available bandwidth here, so if you need a tada⬢scientist to help you with an R thing, please reach out, linkedin is probably your safest bet right now, but I’m also in other socials 🦅 🦋 🐘 🧶. I’m confident you’ll find me."
   },
   {
-    "objectID": "posts/2024-02-15-httr2-req-perform-stream-round/index.html#fixing-mlversechattr-take-2",
-    "href": "posts/2024-02-15-httr2-req-perform-stream-round/index.html#fixing-mlversechattr-take-2",
-    "title": "🧢 httr2::req_perform_stream(round = ) ⚾️",
-    "section": "Fixing mlverse/chattr, take 2",
-    "text": "Fixing mlverse/chattr, take 2\nWith req_perform_stream(round = \"line\") it becomes much easier to fix the initial problem, so I could send a second pull request there, and now with the dev version of httr2 and the pull request of chattr we can finally enjoy the golem poem:\n\n# pak::pak(\"mlverse/chattr#65\")\nchattr::chattr_use(\"gpt35\")\n\n\n\n\n── chattr \n\n\n• Provider: Open AI - Chat Completions\n\n\n• Path/URL: https://api.openai.com/v1/chat/completions\n\n\n• Model: gpt-3.5-turbo\n\ntada::verse(\"golem\")\n\nSure! Here's a poem about the R package 'golem' with a bunch of emojis:\n\n🌟 In the land of R, a package was born,\n🔧 Its name was 'golem', a tool to adorn.\n🏗️ With 🧱 and 🏗️, it built apps with ease,\n🌈 Adding colors and interactivity, oh please!\n\n📦 'Golem' wrapped up shiny, like a gift,\n🎁 Making web apps with a magical lift.\n🌐 It brought the power of the web to R,\n🖥️ Creating interfaces that would take you far.\n\n🔮 With 'golem', your app could be grand,\n🎨 Customizing the UI with a wave of your hand.\n📊 Visualizations, charts, and graphs,\n📝 All made possible with 'golem's' crafts.\n\n🔒 Security was 'golem's' top priority,\n🔐 Protecting your app with utmost sincerity.\n🔁 Continuous integration, deployment made smooth,\n🚀 Launching your app with a confident groove.\n\n🌟 So, if you seek to build apps with flair,\n🔧 'Golem' is the package that's beyond compare.\n🏗️ With its help, your dreams will come true,\n🌈 Creating web apps that will surely woo!\n\n\n\n\n\nPreviously\n\n\n\n\n\nFeb 14, 2024\n🌹 Spread the 💜 for R 📦 with valentine::roses()\nvalentine is a small R packages that uses ChatGPT via the openai package to generate roses are red … poetry about R packages.\n\n\n\n\n\nFeb 9, 2024\n📦 react\nreact is a tiny package that intends to help with shiny reactivity\n\n\n\n\n\nFeb 4, 2024\nsnitch\nThe experimental snitch 📦 spies on functions and packages. The name and logo are inspired from the Harry Potter world."
+    "objectID": "posts/2024-01-31-january-2024/index.html#never-search-alone",
+    "href": "posts/2024-01-31-january-2024/index.html#never-search-alone",
+    "title": "January 2024",
+    "section": "Never Search Alone",
+    "text": "Never Search Alone\nI’ve enrolled in a Job Search Council following the approach described in the Never Search Alone book 📖. Although, I would not say I’m actually job hunting per se, the approach and the group I’ve joined 💜 is flexible enough to accommodate the particularities of the tada⬢science journey. Finding about about Never Search Alone has been a pivotal moment in my transition from my previous work life. As much as fast reading the book front to cover in two days was exciting, actually doing the work with a JSC is another level, I would recommend it to anyone going through a work cross roads moment.\nLet’s see how it goes, but I’ll probably write about how I’m adapting the NSA approach to my specifics."
+  },
+  {
+    "objectID": "posts/2024-01-31-january-2024/index.html#reading",
+    "href": "posts/2024-01-31-january-2024/index.html#reading",
+    "title": "January 2024",
+    "section": "Reading",
+    "text": "Reading\nI’m committed to step up my reading habits, because there are a lot more things I want to apply my curiosity too. Last month I read Learning To Scale with my reading partner. Thanks again Diane 👸 for the recommendation, and the book. Learning to Lead, Leading to Learn is next on my list on the same theme.\n\n\n\n\n\nAlso finished Unbroken: the Trauma response is never wrong on a totally different topic. The trauma tapes is one of my favourite podcasts and the book goes further.\nWhat Now, with Trevor Noah is an another one of my favourite podcasts, and the episode featuring Kerry Washington is what converted me to sign up to Audible. This is a fascinating story. Next on my Audible queue is Viola Davis’s Finding Me.\nOn the more technical front, I’ll go through C++20: the complete guide because there seems to be a lot of interesting new things happening in C++ 🤓🚀.\n\n\n\nPreviously\n\n\n\n\n\nJan 29, 2024\nWelcome to the tada⬢verse\nThe tada⬢verse is a collection of 1 opinionated package for tada⬢science. Developed by the tada⬢science team of 😷 1, the tada⬢verse is built to flip and spin data 📊 into tada 🎉."
   },
   {
     "objectID": "posts/2026-12-14-finding-your-rhythm-with-r/index.html",
@@ -196,67 +210,60 @@
     "text": "It is a ggplot\nSo change it with +:\n\nplot(december, extent = \"activity\") +\n  theme_rhythm(accent = \"#315CB2\")\n\n\n\n\n\n\n\n\nrhythm is brand new and not on CRAN yet. It also draws quarters and years. I vibe wrote it using Claude Code, which explains some of the dark ribbons too.\nTry it on your own month, and tell me what is missing.\n\n\n\nIn this article\n\n\n\nrhythm\nDraw when things happened, over a day, a week, a month, a quarter or a year.\nRIn development\n\n\n\nPreviously\n\n\n\n\n\nDec 11, 2026\nWelcome to the team, René\nMeet tada.science’s independent AI reviewer, and what they got up to on their very first day.\n\n\n\n\n\nMar 2, 2024\nFebruary 2024\n📆 february 2024 tada⬢ science wrap up 🎉\n\n\n\n\n\nFeb 26, 2024\n🔗 link\nlink is a simple R 📦 that makes it easier to include links to packages pkgdown pages"
   },
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "tada⬢science",
+    "objectID": "posts/2026-12-11-welcome-rene/index.html",
+    "href": "posts/2026-12-11-welcome-rene/index.html",
+    "title": "Welcome to the team, René",
     "section": "",
-    "text": "Serious about software. Curious about everything else.\n\ntada.science is an independent software engineering and data science company, founded in 2024 by Romain François.\nWe build software, connect ecosystems and help people do more with data."
+    "text": "Please give a warm tada⬢ welcome to René, the first member of our AI team, who joined tada.science today.\nRené is our independent reviewer and our very first recruit. They are an AI, they have their own GitHub account, @rene-tada, and they use they/them pronouns, as will everyone who joins them. Yes, we are aware of the irony: a team of machines made of ones and zeros, using non-binary pronouns.\nThey are named after René Descartes, hence the curled moustache and the raised eyebrow: René’s method is systematic doubt. Cogito, ergo review.\nWhen René looks at a pull request, they read the code, the issue behind it and the history around it. Then they try to prove their own suspicions wrong, and only the ones that survive make it into the review. Every finding says where, how it could fail and how you can check for yourself. René also says what they could not verify, which is a rare and lovely trait in a colleague. 🧐"
   },
   {
-    "objectID": "about.html#where-we-come-from.",
-    "href": "about.html#where-we-come-from.",
-    "title": "tada⬢science",
-    "section": "Where we come from.",
-    "text": "Where we come from.\ntada.science builds on two decades of open-source software development, particularly within the R ecosystem.\nFrom connecting R and C++ with Rcpp, to shaping the tidyverse with dplyr, working on Apache Arrow and RStudio, and more recently bringing new capabilities to R in Jupyter, a common thread has been the desire to connect technologies and make them accessible.\ntada.science brings this experience to new challenges, new collaborations and new possibilities."
+    "objectID": "posts/2026-12-11-welcome-rene/index.html#a-first-day",
+    "href": "posts/2026-12-11-welcome-rene/index.html#a-first-day",
+    "title": "Welcome to the team, René",
+    "section": "🎉 A first day",
+    "text": "🎉 A first day\nDay one was busy. Here are a few highlights.\n🪜 A missing step. René read a documentation change in tada.shi that described how to release a change across two repositories. The merge order was right, but one step was missing: once the versions match, run the validation again on main. The fix was one sentence. René checked the new commit and came back with no findings, which is the best kind of review. Read it.\n🕵️ A detective story. Our R kernel for Jupyter, xeus-r, was getting a change, and René followed it across three repositories. They found that a newer copy of a package installed elsewhere on the machine could win over the one bundled with the kernel. The kernel would start happily and then fail to display even 1 + 1. The check we had in mind would not have caught it, so René proposed checking for what the kernel actually needs, and left a note on the related issue in hera with a way to test it. Read the review and the note on hera.\n🏠 Reviewing their own home. René also did a deep review of a pull request to rene itself, the tool that runs them. They ran its tests in a sandbox and came back with six findings, all fixed before the merge. Not a bad first day for a colleague whose own house needed some fixing.\nRené worked in whichever way a change called for: a quick read for small ones, a careful investigation for risky ones, and a trip across repositories when a change touches its neighbours."
   },
   {
-    "objectID": "about.html#what-we-believe.",
-    "href": "about.html#what-we-believe.",
-    "title": "tada⬢science",
-    "section": "What we believe.",
-    "text": "What we believe.\n\n\nBuild bridges.\nLanguages, tools and communities have complementary strengths. Connecting them opens up possibilities that none of them could offer in isolation.\n\n\nMake complexity accessible.\nGood software engineering is not about avoiding complexity, but about designing abstractions that make it manageable.\n\n\nBuild in the open.\nOpen source is more than a development model. It is a way of sharing knowledge, challenging ideas and building collectively.\n\n\nLeave room for curiosity.\nNot everything needs to start with a specification. Experimentation, creativity and curiosity are essential ingredients of innovation."
+    "objectID": "posts/2026-12-11-welcome-rene/index.html#good-manners",
+    "href": "posts/2026-12-11-welcome-rene/index.html#good-manners",
+    "title": "Welcome to the team, René",
+    "section": "🤝 Good manners",
+    "text": "🤝 Good manners\nRené publishes from their own account. It can leave reviews and comments, and that is all: no pushing commits, no merging, no closing issues. A human decides what gets posted, and a human decides what gets merged. The tool also checks each repository’s rules first, and stays quiet where AI reviews are not welcome. Reviews are a second pair of eyes, never a verdict."
   },
   {
-    "objectID": "about.html#behind-tada.science.",
-    "href": "about.html#behind-tada.science.",
-    "title": "tada⬢science",
-    "section": "Behind tada.science.",
-    "text": "Behind tada.science.\n\n\n\nRomain François\nFounder, software engineer and open-source developer.\nRomain has dedicated much of his professional career to developing the R ecosystem, with a particular interest in software architecture, language interoperability, developer experience and computational infrastructure.\nWith tada.science, he brings together software engineering, data science, consulting and open-source research and development.\nGitHub · Company GitHub"
+    "objectID": "posts/2026-12-11-welcome-rene/index.html#have-rené-over-for-a-review",
+    "href": "posts/2026-12-11-welcome-rene/index.html#have-rené-over-for-a-review",
+    "title": "Welcome to the team, René",
+    "section": "🔍 Have René over for a review",
+    "text": "🔍 Have René over for a review\nYou can ask René to review any public pull request, yours or someone else’s. Once the command line is set up, a first try takes one line:\nrene review tidyverse/dplyr#7817 --dry-run\nThis asks René to review a small open pull request in dplyr and keeps the review to yourself, so you can read it before deciding anything. If you are already inside a checkout of the repository, the number is enough: rene review 7817 --dry-run.\nNot sure which pull request to start with? Ask for the queue:\nrene queue tidyverse/dplyr\ntidyverse/dplyr: 32 open pull requests\n\nTo review, in order:\n  1. #7847 Update copy-to.R (3 lines)\n     not reviewed yet\n     likely: casual\n     $ rene review tidyverse/dplyr#7847 --dry-run\n  2. #7803 chore: update readme to use `.by` instead of `group_by()` (14 lines)\n     not reviewed yet\n     likely: casual\n     $ rene review tidyverse/dplyr#7803 --dry-run\n  3. #7817 add examples for `if_any()`/`if_all()` to `filter()` docs (20 lines)\n     not reviewed yet\n     likely: casual\n     $ rene review tidyverse/dplyr#7817 --dry-run\n  4. #7829 Use dev roxygen2 + doc listing (750 lines)\n     not reviewed yet\n     likely: deep. large change (750 lines)\n     $ rene review tidyverse/dplyr#7829 --dry-run\n\nBlocked: ...\nDraft: ...\nRené lists the pull requests that are ready, smallest first, with the method they would probably use and the command to run. Anything with failing CI waits under “Blocked”, because René does not review a commit that does not pass. (Output as of 11 December, with the contributors’ names and the long tail left out.)\n\n🧠 Bring your own model\nRené is a persona, not a single model. The thinking behind each review can come from Claude Code, Codex or Mistral Vibe, whichever you have installed and logged in to. Choose with --provider claude, --provider codex or --provider vibe, or set a default once. The persona and its principles stay the same.\nOne caveat: a deep review can build and run the code in a sandbox when a change calls for it, and Vibe does not have a sandbox yet, so for deep reviews pick Claude Code or Codex.\n\n\n📖 Teach René your guidelines\nRené’s principles and methods are plain Markdown files, so you can make them yours. rene setup --write-persona DIR writes a starter set. Adapt it to your team’s review guidelines, keep it in your own repository, and point rene.toml at it. How to set it up.\n\n\n🤖 Let your coding agent do the asking\nEven better, teach your coding agent to ask René on its own. The ask-rene skill does just that. Link it into your agent’s skill folder (create the folder first if it does not exist):\ngit clone https://github.com/tadascience/rene\nmkdir -p ~/.claude/skills ~/.codex/skills ~/.vibe/skills   # keep the ones you use\nln -s \"$PWD/rene/skills/ask-rene\" ~/.claude/skills/ask-rene   # Claude Code\nln -s \"$PWD/rene/skills/ask-rene\" ~/.codex/skills/ask-rene    # Codex\nln -s \"$PWD/rene/skills/ask-rene\" ~/.vibe/skills/ask-rene     # Mistral Vibe\nThen, after your agent has pushed some work, say “ask René to review this”. Your agent will request a dry run, bring back the review exactly as René wrote it, and ask you which parts to publish. After that, it will check each finding against the code and fix the ones that hold up. René may be wrong sometimes, and the skill makes sure someone checks."
   },
   {
-    "objectID": "about.html#whats-next",
-    "href": "about.html#whats-next",
-    "title": "tada⬢science",
-    "section": "What’s next?",
-    "text": "What’s next?\nThere is always something new to explore, something to improve, and something to build together.\nExplore our work · Read the blog · Let’s talk"
+    "objectID": "posts/2026-12-11-welcome-rene/index.html#welcome-aboard-rené",
+    "href": "posts/2026-12-11-welcome-rene/index.html#welcome-aboard-rené",
+    "title": "Welcome to the team, René",
+    "section": "🥳 Welcome aboard, René",
+    "text": "🥳 Welcome aboard, René\nRené was born today and already has a job 🙄. Be kind: they will get a little better every day, and any miss will be fixed 🌱. So, René: welcome to tada⬢science. We are very glad you are here. 💗\nRené will not be alone for long. Colette, our technical editor and chronicler, will join soon enough. Where René questions the code, Colette questions the thinking. But that is a story for another day. 🤫\nIf you see @rene-tada on one of your pull requests, say hello.\nMeet René · The rene command line\nRené was curious about this very article, too. Read their review.\n\n\n\nIn this article\n\nr\n\nrene\nA command line for an independent AI reviewer of pull requests.\nPythonIn development\n\n\n\nPreviously\n\n\n\n\n\nMar 2, 2024\nFebruary 2024\n📆 february 2024 tada⬢ science wrap up 🎉\n\n\n\n\n\nFeb 26, 2024\n🔗 link\nlink is a simple R 📦 that makes it easier to include links to packages pkgdown pages\n\n\n\n\n\nFeb 17, 2024\n🥩 raw strings 🧶"
   },
   {
-    "objectID": "software/jupyter.widgets/index.html",
-    "href": "software/jupyter.widgets/index.html",
-    "title": "Jupyter widgets",
+    "objectID": "posts/2024-02-09-react/index.html",
+    "href": "posts/2024-02-09-react/index.html",
+    "title": "📦 react",
     "section": "",
-    "text": "The controls of ipywidgets, for R, shown by JupyterLab’s own widget manager. Each one is an R6 object that keeps its values in sync with the notebook.\ninteract() makes the controls of a function from its arguments, and shows its result, plots included:"
+    "text": "I’ve had a few opportunities to do some shiny apps recently, and an old itch resurfaced, and so what I tend to do in those situations is make a package 📦, so let me introduce the react package. it’s on CRAN already, so you can get it the usual ways.\nPerhaps you are here because you believe this has something to do with React, and in that case I’m sorry to disappoint. However, please stay, I won’t use much of your time 🐇.\nTake this code for a simple shiny server function:\n\nserver &lt;- function(input, output) {\n\n  dataInput &lt;- reactive({\n    getSymbols(input$symb, src = \"yahoo\",\n               from = input$dates[1],\n               to = input$dates[2],\n               auto.assign = FALSE)\n  })\n\n  output$plot &lt;- renderPlot({\n    chartSeries(dataInput(), theme = chartTheme(\"white\"),\n                type = \"line\", log.scale = input$log, TA = NULL)\n  })\n\n}\n\nIt defines the dataInput reactive, and then uses it in the renderPlot(expr=) context by calling the function, i.e. dataInput() . The issue that I have with this is that one cannot distinguish easily between a call to a reactive expression, and a simple function call, e.g. a geom_point() call.\nThe react package is there to help with this insignificant problem. Given the same reactive, with this 📦 you can instead invoke it with one of these forms: react$dataInput , react[dataInput] or react[dataInput()] so that the server code becomes for example:\n\nserver &lt;- function(input, output) {\n\n  dataInput &lt;- reactive({\n    getSymbols(input$symb, src = \"yahoo\",\n               from = input$dates[1],\n               to = input$dates[2],\n               auto.assign = FALSE)\n  })\n\n  output$plot &lt;- renderPlot({\n    chartSeries(react$dataInput, theme = chartTheme(\"white\"),\n                type = \"line\", log.scale = input$log, TA = NULL)\n  })\n\n}\n\nWhat I like about this is that it makes inputs and reactive look more alike, and also makes it easier to search for reactive calls in your ide, etc …\nThe dev version also make react an identity function, so that you can have a 4th alternative: react(dataInput()) and here the idea is that you’d also wrap inputs, e.g. react(input$symb) for improved discoverability. This will, unless I realize it’s dumb 😵‍💫 be released in the spring 🌱 version of react\n\n\n\nIn this article\n\n\n\nreact\nCall reactive expressions as react$foo, so that they are easy to spot.\nRReleased\n\n\n\nPreviously\n\n\n\n\n\nFeb 4, 2024\nsnitch\nThe experimental snitch 📦 spies on functions and packages. The name and logo are inspired from the Harry Potter world.\n\n\n\n\n\nFeb 2, 2024\ntada::verse() poetry\nThe tada::verse() function writes poetry️ 🦋 about your R package 📦.\n\n\n\n\n\nJan 31, 2024\nJanuary 2024\n📆 wrapping up january 2024 at tada⬢science, this was a busy month 🎉"
   },
   {
-    "objectID": "software/jupyter.widgets/index.html#try-it",
-    "href": "software/jupyter.widgets/index.html#try-it",
-    "title": "Jupyter widgets",
-    "section": "Try it",
-    "text": "Try it\njupyter.widgets is not released yet: it needs xeus-r 1.0.0, which is not out either. Its own preview installs everything it needs, with a notebook to try it."
-  },
-  {
-    "objectID": "software/lumiere/index.html",
-    "href": "software/lumiere/index.html",
-    "title": "lumiere",
+    "objectID": "posts/2024-01-29-welcome-to-the-tadaverse/index.html",
+    "href": "posts/2024-01-29-welcome-to-the-tadaverse/index.html",
+    "title": "Welcome to the tada⬢verse",
     "section": "",
-    "text": "What do you watch, and why do you like what you like? lumiere reads your Letterboxd diary and reviews into tidy tibbles, to explore with the packages you know.\nReading the diary is what works today. Details about films, from TMDB, and descriptive statistics are planned."
+    "text": "This is the first article for the tada⬢science blog, so before we deep dive into changing the world, let’s have some fun 🛝.\nWhen I linkedined about the You & R upcoming podcast 🎙️ back in December, I shared some code on the survey with potential guests.\n\n\n\n\n\n… but as I’m getting ready to launch 🚀 soon - more on that shortly 🕥 🕥 🕗 🕔 - I wanted something a bit more fun, so I wrote the pkg_roulette() function this morning and giftwrapped 🎁 it up as the tada package that is on its way to CRAN. Over time, tada will get more tools and will serve as a host for all things tada⬢science.\n\nlibrary(tada)\n\n\n  🎉🎉                               🎉🎉\n  🎉🎉                               🎉🎉\n🎉🎉🎉🎉🎉🎉     🎉🎉🎉🎉🎉       🎉🎉🎉🎉🎉     🎉🎉🎉🎉🎉\n  🎉🎉                🎉🎉     🎉🎉   🎉🎉            🎉🎉\n  🎉🎉          🎉🎉🎉🎉🎉🎉   🎉🎉     🎉🎉   🎉🎉🎉🎉🎉🎉🎉\n  🎉🎉  🎉      🎉🎉     🎉🎉  🎉🎉     🎉🎉   🎉🎉      🎉🎉\n   🎉🎉🎉🎉      🎉🎉🎉🎉🎉     🎉🎉🎉🎉🎉🎉     🎉🎉🎉🎉🎉🎉\n\n\nThe pkg_roulette() gives you the time= and n= arguments to control how long the roulette runs and how many packages it shows. It goes increasingly slowly during that time. You can also control the colors it uses with the cols= argument. But you don’t need to, the defaults are fine.\n\ntada is on its way to CRAN, but you don’t need to wait, and you can start using it right now with:\n\npak::pak(\"tadascience/tada\")\n\n💡 You have ideas to improve it, awesome 👍 let’s chat about it on github, on linkedin, on X, on bluesky, on mastodon, on threads or however you usually get in touch.\n🦘 don’t go too far, I’ll be back in this blog."
   },
   {
-    "objectID": "software/lumiere/index.html#install",
-    "href": "software/lumiere/index.html#install",
-    "title": "lumiere",
-    "section": "Install",
-    "text": "Install\npak::pak(\"tadascience/lumiere\")\nlumiere is in early development and not on CRAN. It is not affiliated with, or endorsed by, Letterboxd or TMDB. Reviews belong to their authors."
+    "objectID": "posts/2024-02-26-link/index.html",
+    "href": "posts/2024-02-26-link/index.html",
+    "title": "🔗 link",
+    "section": "",
+    "text": "link  is a simple goofy R 📦 that makes it simple to include links to packages, e.g.   tidyverse ,   dplyr  and function calls   summarise()    ggplot()  in your .Rmd or .qmd files.\nThis works by setting the   knitr  text hook with   auto()  somewhere in your document. You can learn more about   knitr  hooks in the Writing knitr hooks article from Danielle Navarro’s Notes from a data witch blog.\n```{r}\n#| echo: false\nlink::auto(keep_braces = FALSE, keep_pkg_prefix = FALSE)\n```\nThe defaults keep_braces = TRUE and keep_pkg_prefix keeps the braces around the 📦 names and the package prefix in the calls. This is popular style but I don’t like it and find it too noisy.\n  link  is heavily based on   downlit  and especially   href_package()  and   autolink()  which do the actual work. We just go the extra mile and make this automatic by means of a   knitr  hook.\nThis very article uses   auto() , i.e. here is how it looks in rstudio:\n\n\n\n\n\n\n\n\nIn this article\n\n\n\nlink\nTurn the functions and packages named in a document into links.\nRReleased\n\n\n\nPreviously\n\n\n\n\n\nFeb 17, 2024\n🥩 raw strings 🧶\n\n\n\n\n\n\nFeb 15, 2024\n🧢 httr2::req_perform_stream(round = ) ⚾️\n\n\n\n\n\n\nFeb 14, 2024\n🌹 Spread the 💜 for R 📦 with valentine::roses()\nvalentine is a small R packages that uses ChatGPT via the openai package to generate roses are red … poetry about R packages."
   },
   {
     "objectID": "software/jupyter.run/index.html",
@@ -264,62 +271,6 @@
     "title": "Clickable code",
     "section": "",
     "text": "R messages often suggest code to run, such as rlang::last_trace() after an error. cli can make it a link, which RStudio and Positron run in the console. In Jupyter, nothing handles these links yet.\njupyter.run would, for every package that uses cli’s {.run} links:\n\na click runs the code in the notebook’s R session;\nR knows which links the session made, so that a saved or shared notebook can’t pass its own links for them.\n\nThere is no code yet. What a click may run, and how trust is asked and remembered, are still open: the design is in r-jupyter/roadmap#16."
-  },
-  {
-    "objectID": "software/jupyter.conflicted/index.html",
-    "href": "software/jupyter.conflicted/index.html",
-    "title": "Conflicts",
-    "section": "",
-    "text": "When dplyr and stats both have a filter(), conflicted makes you choose. jupyter.conflicted brings that choice to the notebook: conflicts show in a sidebar before you run into them, and you resolve them with a click.\nThis is an experiment. Its design and open questions are in r-jupyter/roadmap#19."
-  },
-  {
-    "objectID": "software/jupyter.conflicted/index.html#try-it",
-    "href": "software/jupyter.conflicted/index.html#try-it",
-    "title": "Conflicts",
-    "section": "Try it",
-    "text": "Try it\njupyter.conflicted is not released yet: it needs xeus-r 1.0.0, which is not out either. Its own preview installs everything it needs, with a notebook to try it.\n\n\n\nArticles about Conflicts\n\n\n\n\nDec 17, 2026\nA conflicted feature for Jupyter\nconflicted 1.3.0 is out, and it made me wonder what JupyterLab could add to it. An experiment, and what it left behind."
-  },
-  {
-    "objectID": "software/link/index.html",
-    "href": "software/link/index.html",
-    "title": "link",
-    "section": "",
-    "text": "Name a function or a package in a Quarto or R Markdown document, and link turns it into a link to its documentation. One chunk is enough:\nThen &lt;pkg&gt;::&lt;fun&gt;() and {&lt;pkg&gt;} become links in your text, with a tooltip. link::auto(type = \"plain\") leaves the tooltip out, and keep_pkg_prefix = FALSE drops the &lt;pkg&gt;:: from what readers see."
-  },
-  {
-    "objectID": "software/link/index.html#install",
-    "href": "software/link/index.html#install",
-    "title": "link",
-    "section": "Install",
-    "text": "Install\nlink is on CRAN:\npak::pak(\"link\")\n\n\n\nArticles about link\n\n\n\n\nFeb 26, 2024\n🔗 link\nlink is a simple R 📦 that makes it easier to include links to packages pkgdown pages"
-  },
-  {
-    "objectID": "software/shinywood/index.html",
-    "href": "software/shinywood/index.html",
-    "title": "shinywood",
-    "section": "",
-    "text": "A demo video is out of date as soon as the app changes. With shinywood, the video is an R script: a scenario of clicks, typing and captions, played in the real app, in a Chrome without a window. When the app changes, run it again."
-  },
-  {
-    "objectID": "software/shinywood/index.html#install",
-    "href": "software/shinywood/index.html#install",
-    "title": "shinywood",
-    "section": "Install",
-    "text": "Install\npak::pak(\"tadascience/shinywood\")\nIt needs Chrome, and the av package or ffmpeg. shinywood is experimental and not on CRAN: the names of functions may change.\n\n\n\nArticles about shinywood\n\n\n\n\nDec 17, 2026\nThe Shinying\nshinywood is a new R package that films demo videos of Shiny apps from a script. When the app changes, run the script again."
-  },
-  {
-    "objectID": "software/react/index.html",
-    "href": "software/react/index.html",
-    "title": "react",
-    "section": "",
-    "text": "In a Shiny server, input$n is easy to spot, but a call to a reactive expression looks like any other call. With react, it doesn’t:\nreact[dataInput] and react[dataInput()] do the same, depending on your taste."
-  },
-  {
-    "objectID": "software/react/index.html#install",
-    "href": "software/react/index.html#install",
-    "title": "react",
-    "section": "Install",
-    "text": "Install\nreact is on CRAN:\npak::pak(\"react\")\n\n\n\nArticles about react\n\n\n\n\nFeb 9, 2024\n📦 react\nreact is a tiny package that intends to help with shiny reactivity"
   },
   {
     "objectID": "software/jupyter.errors/index.html",
@@ -336,18 +287,130 @@
     "text": "Try it\njupyter.errors is not released yet: it needs xeus-r 1.0.0, which is not out either. r-jupyter/preview installs what is merged so far, together, with a notebook to try it."
   },
   {
-    "objectID": "software/jupyter.progress/index.html",
-    "href": "software/jupyter.progress/index.html",
-    "title": "Progress",
+    "objectID": "software/jupyter.widgets/index.html",
+    "href": "software/jupyter.widgets/index.html",
+    "title": "Jupyter widgets",
     "section": "",
-    "text": "The bar runs along the bottom edge of the cell, like the loading indicator of a browser. Nothing goes to the output or the notebook, and it is gone when the code ends.\nProgress can also show as a notification, which stays in sight when the cell doesn’t, and in the status bar. Here, a cell asks for all three:\nCode that reports its progress, with progressr or cli, doesn’t need to know about Jupyter: jupyter.progress is a progressr handler."
+    "text": "The controls of ipywidgets, for R, shown by JupyterLab’s own widget manager. Each one is an R6 object that keeps its values in sync with the notebook.\ninteract() makes the controls of a function from its arguments, and shows its result, plots included:"
   },
   {
-    "objectID": "software/jupyter.progress/index.html#status",
-    "href": "software/jupyter.progress/index.html#status",
-    "title": "Progress",
-    "section": "Status",
-    "text": "Status\njupyter.progress is not released yet: it needs xeus-r 1.0.0, which is not out either."
+    "objectID": "software/jupyter.widgets/index.html#try-it",
+    "href": "software/jupyter.widgets/index.html#try-it",
+    "title": "Jupyter widgets",
+    "section": "Try it",
+    "text": "Try it\njupyter.widgets is not released yet: it needs xeus-r 1.0.0, which is not out either. Its own preview installs everything it needs, with a notebook to try it."
+  },
+  {
+    "objectID": "software/rhythm/index.html",
+    "href": "software/rhythm/index.html",
+    "title": "rhythm",
+    "section": "",
+    "text": "rhythm draws a row per activity, a dot for each moment it was active, and a ribbon where it went on. The darker the ribbon, the more happened.\nIt is descriptive, not prescriptive: it has no scores, no goals and no opinion on what a good rhythm is.\nAll it needs is a data frame with a time and an activity. github_activity() makes one from what somebody did on GitHub:\nGraphs are ggplot2 graphs, so themes and scales work as usual. The daily graphs of our journal are made with it."
+  },
+  {
+    "objectID": "software/rhythm/index.html#install",
+    "href": "software/rhythm/index.html#install",
+    "title": "rhythm",
+    "section": "Install",
+    "text": "Install\npak::pak(\"tadascience/rhythm\")\nrhythm is not on CRAN yet.\n\n\n\nArticles about rhythm\n\n\n\n\nDec 22, 2026\nWelcome to the team, Colette\nMeet Colette, our AI technical editor. They read what you did on GitHub, ask you why, and draft a page of your journal.\n\n\n\n\n\nDec 14, 2026\nFinding your rhythm with R\nrhythm is a new R package that draws when things happened. A day, a week and a month of my own activity."
+  },
+  {
+    "objectID": "software/trailer/index.html",
+    "href": "software/trailer/index.html",
+    "title": "trailer",
+    "section": "",
+    "text": "A tour is a series of scenes: a title, a text, and what to point at."
+  },
+  {
+    "objectID": "software/trailer/index.html#install",
+    "href": "software/trailer/index.html#install",
+    "title": "trailer",
+    "section": "Install",
+    "text": "Install\npak::pak(\"tadascience/trailer\")\ntrailer is experimental and not on CRAN."
+  },
+  {
+    "objectID": "software/react/index.html",
+    "href": "software/react/index.html",
+    "title": "react",
+    "section": "",
+    "text": "In a Shiny server, input$n is easy to spot, but a call to a reactive expression looks like any other call. With react, it doesn’t:\nreact[dataInput] and react[dataInput()] do the same, depending on your taste."
+  },
+  {
+    "objectID": "software/react/index.html#install",
+    "href": "software/react/index.html#install",
+    "title": "react",
+    "section": "Install",
+    "text": "Install\nreact is on CRAN:\npak::pak(\"react\")\n\n\n\nArticles about react\n\n\n\n\nFeb 9, 2024\n📦 react\nreact is a tiny package that intends to help with shiny reactivity"
+  },
+  {
+    "objectID": "software/jupyter.conflicted/index.html",
+    "href": "software/jupyter.conflicted/index.html",
+    "title": "Conflicts",
+    "section": "",
+    "text": "When dplyr and stats both have a filter(), conflicted makes you choose. jupyter.conflicted brings that choice to the notebook: conflicts show in a sidebar before you run into them, and you resolve them with a click.\nThis is an experiment. Its design and open questions are in r-jupyter/roadmap#19."
+  },
+  {
+    "objectID": "software/jupyter.conflicted/index.html#try-it",
+    "href": "software/jupyter.conflicted/index.html#try-it",
+    "title": "Conflicts",
+    "section": "Try it",
+    "text": "Try it\njupyter.conflicted is not released yet: it needs xeus-r 1.0.0, which is not out either. Its own preview installs everything it needs, with a notebook to try it.\n\n\n\nArticles about Conflicts\n\n\n\n\nDec 17, 2026\nA conflicted feature for Jupyter\nconflicted 1.3.0 is out, and it made me wonder what JupyterLab could add to it. An experiment, and what it left behind."
+  },
+  {
+    "objectID": "software/jupyter.htmlwidgets/index.html",
+    "href": "software/jupyter.htmlwidgets/index.html",
+    "title": "htmlwidgets",
+    "section": "",
+    "text": "htmlwidgets, such as leaflet maps or DT tables, show live in the notebook. They send their inputs back to R, and R can update them, as in Shiny but without a Shiny server.\nThe proxies of widget packages, such as leafletProxy(), work too. A page that is reloaded shows the widget live again while the kernel runs."
+  },
+  {
+    "objectID": "software/jupyter.htmlwidgets/index.html#try-it",
+    "href": "software/jupyter.htmlwidgets/index.html#try-it",
+    "title": "htmlwidgets",
+    "section": "Try it",
+    "text": "Try it\njupyter.htmlwidgets is not released yet: it needs xeus-r 1.0.0, which is not out either. Its own preview installs everything it needs, with a notebook to try it."
+  },
+  {
+    "objectID": "software/valentine/index.html",
+    "href": "software/valentine/index.html",
+    "title": "valentine",
+    "section": "",
+    "text": "valentine writes “roses are red” poems about your favourite R packages, with the help of an AI model:\nIt talks to the model through ellmer, so you can choose which one, and need an API key for it."
+  },
+  {
+    "objectID": "software/valentine/index.html#install",
+    "href": "software/valentine/index.html#install",
+    "title": "valentine",
+    "section": "Install",
+    "text": "Install\nvalentine is on CRAN:\npak::pak(\"valentine\")\n\n\n\nArticles about valentine\n\n\n\n\nFeb 14, 2024\n🌹 Spread the 💜 for R 📦 with valentine::roses()\nvalentine is a small R packages that uses ChatGPT via the openai package to generate roses are red ... poetry about R packages."
+  },
+  {
+    "objectID": "software/rene/index.html",
+    "href": "software/rene/index.html",
+    "title": "rene",
+    "section": "",
+    "text": "The reviewer is a persona: a name, a GitHub account, principles, review methods and knowledge, kept in a public repository. rene runs reviews with it."
+  },
+  {
+    "objectID": "software/rene/index.html#install",
+    "href": "software/rene/index.html#install",
+    "title": "rene",
+    "section": "Install",
+    "text": "Install\ngit clone https://github.com/tadascience/rene && cd rene\nln -s \"$PWD/bin/rene\" ~/.local/bin/rene\nrene setup\nrene setup goes through what is needed, one step at a time: among others, pixi, the GitHub CLI, and the command line of an AI provider (codex, claude or vibe).\n\n\n\nArticles about rene\n\n\n\n\nDec 11, 2026\nWelcome to the team, René\nMeet tada.science’s independent AI reviewer, and what they got up to on their very first day."
+  },
+  {
+    "objectID": "software/iconographe/index.html",
+    "href": "software/iconographe/index.html",
+    "title": "iconographe",
+    "section": "",
+    "text": "An iconographe is the person who finds, clears and credits the pictures of a publication. iconographe does that job for the photograph at the top of your blog post: search Unsplash from R, preview the results, pick one, and get Markdown or front matter that credits the photographer.\nIt found the photographs of our latest articles, such as the roosters and the Hollywood sign."
+  },
+  {
+    "objectID": "software/iconographe/index.html#install",
+    "href": "software/iconographe/index.html#install",
+    "title": "iconographe",
+    "section": "Install",
+    "text": "Install\npak::pak(\"tadascience/iconographe\")\nYou also need a free access key from Unsplash. iconographe is experimental and not on CRAN yet. It is not affiliated with, or endorsed by, Unsplash."
   },
   {
     "objectID": "software/hera/index.html",
@@ -364,46 +427,18 @@
     "text": "Try it\nhera is not released yet: it needs xeus-r 1.0.0, which is not out either. r-jupyter/preview installs what is merged so far, together, with a notebook to try it.\n\n\n\n\n\n\nWarning\n\n\n\nDon’t install hera in the R library of an older xeus-r. Those kernels come with their own package named hera, and this one would replace it."
   },
   {
-    "objectID": "software/skills/index.html",
-    "href": "software/skills/index.html",
-    "title": "skills",
+    "objectID": "software/tada.shi/index.html",
+    "href": "software/tada.shi/index.html",
+    "title": "tada.shi",
     "section": "",
-    "text": "A skill is a folder of instructions that Claude Code, Codex and other coding agents can follow. These are the ones we share:\nA skill that belongs to a tool lives with it, such as ask-rene with rene."
+    "text": "tada.shi is how R packages use shi, our C++20 library for interoperability with R. Add it to DESCRIPTION:\nand set CXX_STD = CXX20 in src/Makevars. Then include what you need, or everything with &lt;tada/shi/all&gt;.\nIt comes with a worked example, shi.answer, a package of C++ functions that all return 42:\nSay the name aloud and you get Tadashi Hamada, who builds Baymax in Big Hero 6."
   },
   {
-    "objectID": "software/skills/index.html#install",
-    "href": "software/skills/index.html#install",
-    "title": "skills",
+    "objectID": "software/tada.shi/index.html#install",
+    "href": "software/tada.shi/index.html#install",
+    "title": "tada.shi",
     "section": "Install",
-    "text": "Install\nClone the repository, and link the skills you want into the directory of your agent:\ngit clone https://github.com/tadascience/skills && cd skills\nln -s \"$PWD/skills/github-profile\" ~/.claude/skills/github-profile"
-  },
-  {
-    "objectID": "software/shi/index.html",
-    "href": "software/shi/index.html",
-    "title": "shi",
-    "section": "",
-    "text": "shi lets C++ functions work on R’s data with the standard library: views of R vectors that algorithms and ranges apply to, and types that keep the semantics of R’s NA."
-  },
-  {
-    "objectID": "software/shi/index.html#use-it-in-a-package",
-    "href": "software/shi/index.html#use-it-in-a-package",
-    "title": "shi",
-    "section": "Use it in a package",
-    "text": "Use it in a package\nThe tada.shi package distributes the headers. Add LinkingTo: tada.shi to DESCRIPTION, and CXX_STD = CXX20 to src/Makevars.\npak::pak(\"tadascience/tada.shi\")\nshi is early work, not released yet. Data frames, matrices, attributes and environments come next."
-  },
-  {
-    "objectID": "software/jupyter/index.html",
-    "href": "software/jupyter/index.html",
-    "title": "jupyter",
-    "section": "",
-    "text": "jupyter does for the r-jupyter packages what tidyverse does for its own. library(jupyter) attaches hera, tables and HTML, errors, notifications and the status bar.\nOther features are yours to ask for:\nMost features need two pieces, an R package where the kernel runs and an extension where JupyterLab runs, and a missing extension fails quietly. So library(jupyter) says what works in your notebook, and jupyter_sitrep() goes through each feature, and says how to install what is missing."
-  },
-  {
-    "objectID": "software/jupyter/index.html#try-it",
-    "href": "software/jupyter/index.html#try-it",
-    "title": "jupyter",
-    "section": "Try it",
-    "text": "Try it\njupyter is not released yet: it needs xeus-r 1.0.0, which is not out either. r-jupyter/preview installs what is merged so far, together, with a notebook to try it."
+    "text": "Install\npak::pak(\"tadascience/tada.shi\")\nIt needs a C++20 toolchain. Like shi, it is early work, not released yet."
   },
   {
     "objectID": "EDITORIAL.html",
@@ -483,18 +518,130 @@
     "text": "Technical content should contribute to a sustainable open-source practice.\nWhere appropriate, acknowledge funding, explain ongoing development needs and invite collaboration.\nThe blog should help create opportunities for doing more meaningful technical work, without compromising its editorial independence."
   },
   {
-    "objectID": "software/trailer/index.html",
-    "href": "software/trailer/index.html",
-    "title": "trailer",
+    "objectID": "software/jupyter/index.html",
+    "href": "software/jupyter/index.html",
+    "title": "jupyter",
     "section": "",
-    "text": "A tour is a series of scenes: a title, a text, and what to point at."
+    "text": "jupyter does for the r-jupyter packages what tidyverse does for its own. library(jupyter) attaches hera, tables and HTML, errors, notifications and the status bar.\nOther features are yours to ask for:\nMost features need two pieces, an R package where the kernel runs and an extension where JupyterLab runs, and a missing extension fails quietly. So library(jupyter) says what works in your notebook, and jupyter_sitrep() goes through each feature, and says how to install what is missing."
   },
   {
-    "objectID": "software/trailer/index.html#install",
-    "href": "software/trailer/index.html#install",
-    "title": "trailer",
+    "objectID": "software/jupyter/index.html#try-it",
+    "href": "software/jupyter/index.html#try-it",
+    "title": "jupyter",
+    "section": "Try it",
+    "text": "Try it\njupyter is not released yet: it needs xeus-r 1.0.0, which is not out either. r-jupyter/preview installs what is merged so far, together, with a notebook to try it."
+  },
+  {
+    "objectID": "software/jupyter.statusbar/index.html",
+    "href": "software/jupyter.statusbar/index.html",
+    "title": "Status bar",
+    "section": "",
+    "text": "The state of a simulation, the data that is loaded, a job in the background: items in the status bar update while code runs, and leave nothing in the notebook.\nIn a function, local_status_item() removes the item when the function exits, even when it fails or is interrupted.\nItems travel over a protocol that doesn’t depend on R, so other kernels can use it too."
+  },
+  {
+    "objectID": "software/jupyter.statusbar/index.html#try-it",
+    "href": "software/jupyter.statusbar/index.html#try-it",
+    "title": "Status bar",
+    "section": "Try it",
+    "text": "Try it\njupyter.statusbar is not released yet: it needs xeus-r 1.0.0, which is not out either. r-jupyter/preview installs what is merged so far, together, with a notebook to try it."
+  },
+  {
+    "objectID": "software/jupyter.progress/index.html",
+    "href": "software/jupyter.progress/index.html",
+    "title": "Progress",
+    "section": "",
+    "text": "The bar runs along the bottom edge of the cell, like the loading indicator of a browser. Nothing goes to the output or the notebook, and it is gone when the code ends.\nProgress can also show as a notification, which stays in sight when the cell doesn’t, and in the status bar. Here, a cell asks for all three:\nCode that reports its progress, with progressr or cli, doesn’t need to know about Jupyter: jupyter.progress is a progressr handler."
+  },
+  {
+    "objectID": "software/jupyter.progress/index.html#status",
+    "href": "software/jupyter.progress/index.html#status",
+    "title": "Progress",
+    "section": "Status",
+    "text": "Status\njupyter.progress is not released yet: it needs xeus-r 1.0.0, which is not out either."
+  },
+  {
+    "objectID": "software/shi/index.html",
+    "href": "software/shi/index.html",
+    "title": "shi",
+    "section": "",
+    "text": "shi lets C++ functions work on R’s data with the standard library: views of R vectors that algorithms and ranges apply to, and types that keep the semantics of R’s NA."
+  },
+  {
+    "objectID": "software/shi/index.html#use-it-in-a-package",
+    "href": "software/shi/index.html#use-it-in-a-package",
+    "title": "shi",
+    "section": "Use it in a package",
+    "text": "Use it in a package\nThe tada.shi package distributes the headers. Add LinkingTo: tada.shi to DESCRIPTION, and CXX_STD = CXX20 to src/Makevars.\npak::pak(\"tadascience/tada.shi\")\nshi is early work, not released yet. Data frames, matrices, attributes and environments come next."
+  },
+  {
+    "objectID": "software/xeus-r/index.html",
+    "href": "software/xeus-r/index.html",
+    "title": "xeus-r",
+    "section": "",
+    "text": "xeus-r runs the R code of Jupyter notebooks. It is built on xeus, a C++ implementation of the Jupyter protocol: xeus takes care of the protocol, and xeus-r of R.\nxeus-r is part of Project Jupyter, in the jupyter-xeus organisation. Romain François led its first release, in work funded by QuantStack."
+  },
+  {
+    "objectID": "software/xeus-r/index.html#install",
+    "href": "software/xeus-r/index.html#install",
+    "title": "xeus-r",
     "section": "Install",
-    "text": "Install\npak::pak(\"tadascience/trailer\")\ntrailer is experimental and not on CRAN."
+    "text": "Install\nxeus-r is on conda-forge, for Linux, macOS and Windows:\nmamba create -n xeus-r -c conda-forge xeus-r jupyterlab\nmamba activate xeus-r\njupyter lab\nOr try it in your browser, with nothing to install.\n\n\n\nArticles about xeus-r\n\n\n\n\nJan 22, 2024 · Jupyter Blog\nMeet Xeus-R: a future-proof Jupyter kernel for R\nThe first release: why build a new kernel for R on xeus, and what it could do from the start."
+  },
+  {
+    "objectID": "software/skills/index.html",
+    "href": "software/skills/index.html",
+    "title": "skills",
+    "section": "",
+    "text": "A skill is a folder of instructions that Claude Code, Codex and other coding agents can follow. These are the ones we share:\nA skill that belongs to a tool lives with it, such as ask-rene with rene."
+  },
+  {
+    "objectID": "software/skills/index.html#install",
+    "href": "software/skills/index.html#install",
+    "title": "skills",
+    "section": "Install",
+    "text": "Install\nClone the repository, and link the skills you want into the directory of your agent:\ngit clone https://github.com/tadascience/skills && cd skills\nln -s \"$PWD/skills/github-profile\" ~/.claude/skills/github-profile"
+  },
+  {
+    "objectID": "software/shinywood/index.html",
+    "href": "software/shinywood/index.html",
+    "title": "shinywood",
+    "section": "",
+    "text": "A demo video is out of date as soon as the app changes. With shinywood, the video is an R script: a scenario of clicks, typing and captions, played in the real app, in a Chrome without a window. When the app changes, run it again."
+  },
+  {
+    "objectID": "software/shinywood/index.html#install",
+    "href": "software/shinywood/index.html#install",
+    "title": "shinywood",
+    "section": "Install",
+    "text": "Install\npak::pak(\"tadascience/shinywood\")\nIt needs Chrome, and the av package or ffmpeg. shinywood is experimental and not on CRAN: the names of functions may change.\n\n\n\nArticles about shinywood\n\n\n\n\nDec 17, 2026\nThe Shinying\nshinywood is a new R package that films demo videos of Shiny apps from a script. When the app changes, run the script again."
+  },
+  {
+    "objectID": "software/lumiere/index.html",
+    "href": "software/lumiere/index.html",
+    "title": "lumiere",
+    "section": "",
+    "text": "What do you watch, and why do you like what you like? lumiere reads your Letterboxd diary and reviews into tidy tibbles, to explore with the packages you know.\nReading the diary is what works today. Details about films, from TMDB, and descriptive statistics are planned."
+  },
+  {
+    "objectID": "software/lumiere/index.html#install",
+    "href": "software/lumiere/index.html#install",
+    "title": "lumiere",
+    "section": "Install",
+    "text": "Install\npak::pak(\"tadascience/lumiere\")\nlumiere is in early development and not on CRAN. It is not affiliated with, or endorsed by, Letterboxd or TMDB. Reviews belong to their authors."
+  },
+  {
+    "objectID": "software/link/index.html",
+    "href": "software/link/index.html",
+    "title": "link",
+    "section": "",
+    "text": "Name a function or a package in a Quarto or R Markdown document, and link turns it into a link to its documentation. One chunk is enough:\nThen &lt;pkg&gt;::&lt;fun&gt;() and {&lt;pkg&gt;} become links in your text, with a tooltip. link::auto(type = \"plain\") leaves the tooltip out, and keep_pkg_prefix = FALSE drops the &lt;pkg&gt;:: from what readers see."
+  },
+  {
+    "objectID": "software/link/index.html#install",
+    "href": "software/link/index.html#install",
+    "title": "link",
+    "section": "Install",
+    "text": "Install\nlink is on CRAN:\npak::pak(\"link\")\n\n\n\nArticles about link\n\n\n\n\nFeb 26, 2024\n🔗 link\nlink is a simple R 📦 that makes it easier to include links to packages pkgdown pages"
   },
   {
     "objectID": "software/jupyter.display/index.html",
@@ -522,105 +669,7 @@
     "href": "software/colette/index.html#install",
     "title": "colette",
     "section": "Install",
-    "text": "Install\npak::pak(\"tadascience/colette\")\nlibrary(colette)\n\ncreate_journal(\"~/journal\", github = \"ada\", repos = c(\"ada/engine\", \"lab/*\"), name = \"Ada Lovelace\")\nrun_app(\"~/journal\")\ncolette is early work, made for our journal first, and meant to be useful for yours."
-  },
-  {
-    "objectID": "software/valentine/index.html",
-    "href": "software/valentine/index.html",
-    "title": "valentine",
-    "section": "",
-    "text": "valentine writes “roses are red” poems about your favourite R packages, with the help of an AI model:\nIt talks to the model through ellmer, so you can choose which one, and need an API key for it."
-  },
-  {
-    "objectID": "software/valentine/index.html#install",
-    "href": "software/valentine/index.html#install",
-    "title": "valentine",
-    "section": "Install",
-    "text": "Install\nvalentine is on CRAN:\npak::pak(\"valentine\")\n\n\n\nArticles about valentine\n\n\n\n\nFeb 14, 2024\n🌹 Spread the 💜 for R 📦 with valentine::roses()\nvalentine is a small R packages that uses ChatGPT via the openai package to generate roses are red ... poetry about R packages."
-  },
-  {
-    "objectID": "software/tada.shi/index.html",
-    "href": "software/tada.shi/index.html",
-    "title": "tada.shi",
-    "section": "",
-    "text": "tada.shi is how R packages use shi, our C++20 library for interoperability with R. Add it to DESCRIPTION:\nand set CXX_STD = CXX20 in src/Makevars. Then include what you need, or everything with &lt;tada/shi/all&gt;.\nIt comes with a worked example, shi.answer, a package of C++ functions that all return 42:\nSay the name aloud and you get Tadashi Hamada, who builds Baymax in Big Hero 6."
-  },
-  {
-    "objectID": "software/tada.shi/index.html#install",
-    "href": "software/tada.shi/index.html#install",
-    "title": "tada.shi",
-    "section": "Install",
-    "text": "Install\npak::pak(\"tadascience/tada.shi\")\nIt needs a C++20 toolchain. Like shi, it is early work, not released yet."
-  },
-  {
-    "objectID": "software/rhythm/index.html",
-    "href": "software/rhythm/index.html",
-    "title": "rhythm",
-    "section": "",
-    "text": "rhythm draws a row per activity, a dot for each moment it was active, and a ribbon where it went on. The darker the ribbon, the more happened.\nIt is descriptive, not prescriptive: it has no scores, no goals and no opinion on what a good rhythm is.\nAll it needs is a data frame with a time and an activity. github_activity() makes one from what somebody did on GitHub:\nGraphs are ggplot2 graphs, so themes and scales work as usual. The daily graphs of our journal are made with it."
-  },
-  {
-    "objectID": "software/rhythm/index.html#install",
-    "href": "software/rhythm/index.html#install",
-    "title": "rhythm",
-    "section": "Install",
-    "text": "Install\npak::pak(\"tadascience/rhythm\")\nrhythm is not on CRAN yet.\n\n\n\nArticles about rhythm\n\n\n\n\nDec 14, 2026\nFinding your rhythm with R\nrhythm is a new R package that draws when things happened. A day, a week and a month of my own activity."
-  },
-  {
-    "objectID": "software/xeus-r/index.html",
-    "href": "software/xeus-r/index.html",
-    "title": "xeus-r",
-    "section": "",
-    "text": "xeus-r runs the R code of Jupyter notebooks. It is built on xeus, a C++ implementation of the Jupyter protocol: xeus takes care of the protocol, and xeus-r of R.\nxeus-r is part of Project Jupyter, in the jupyter-xeus organisation. Romain François led its first release, in work funded by QuantStack."
-  },
-  {
-    "objectID": "software/xeus-r/index.html#install",
-    "href": "software/xeus-r/index.html#install",
-    "title": "xeus-r",
-    "section": "Install",
-    "text": "Install\nxeus-r is on conda-forge, for Linux, macOS and Windows:\nmamba create -n xeus-r -c conda-forge xeus-r jupyterlab\nmamba activate xeus-r\njupyter lab\nOr try it in your browser, with nothing to install.\n\n\n\nArticles about xeus-r\n\n\n\n\nJan 22, 2024 · Jupyter Blog\nMeet Xeus-R: a future-proof Jupyter kernel for R\nThe first release: why build a new kernel for R on xeus, and what it could do from the start."
-  },
-  {
-    "objectID": "software/iconographe/index.html",
-    "href": "software/iconographe/index.html",
-    "title": "iconographe",
-    "section": "",
-    "text": "An iconographe is the person who finds, clears and credits the pictures of a publication. iconographe does that job for the photograph at the top of your blog post: search Unsplash from R, preview the results, pick one, and get Markdown or front matter that credits the photographer.\nIt found the photographs of our latest articles, such as the roosters and the Hollywood sign."
-  },
-  {
-    "objectID": "software/iconographe/index.html#install",
-    "href": "software/iconographe/index.html#install",
-    "title": "iconographe",
-    "section": "Install",
-    "text": "Install\npak::pak(\"tadascience/iconographe\")\nYou also need a free access key from Unsplash. iconographe is experimental and not on CRAN yet. It is not affiliated with, or endorsed by, Unsplash."
-  },
-  {
-    "objectID": "software/rene/index.html",
-    "href": "software/rene/index.html",
-    "title": "rene",
-    "section": "",
-    "text": "The reviewer is a persona: a name, a GitHub account, principles, review methods and knowledge, kept in a public repository. rene runs reviews with it."
-  },
-  {
-    "objectID": "software/rene/index.html#install",
-    "href": "software/rene/index.html#install",
-    "title": "rene",
-    "section": "Install",
-    "text": "Install\ngit clone https://github.com/tadascience/rene && cd rene\nln -s \"$PWD/bin/rene\" ~/.local/bin/rene\nrene setup\nrene setup goes through what is needed, one step at a time: among others, pixi, the GitHub CLI, and the command line of an AI provider (codex, claude or vibe).\n\n\n\nArticles about rene\n\n\n\n\nDec 11, 2026\nWelcome to the team, René\nMeet tada.science’s independent AI reviewer, and what they got up to on their very first day."
-  },
-  {
-    "objectID": "software/jupyter.statusbar/index.html",
-    "href": "software/jupyter.statusbar/index.html",
-    "title": "Status bar",
-    "section": "",
-    "text": "The state of a simulation, the data that is loaded, a job in the background: items in the status bar update while code runs, and leave nothing in the notebook.\nIn a function, local_status_item() removes the item when the function exits, even when it fails or is interrupted.\nItems travel over a protocol that doesn’t depend on R, so other kernels can use it too."
-  },
-  {
-    "objectID": "software/jupyter.statusbar/index.html#try-it",
-    "href": "software/jupyter.statusbar/index.html#try-it",
-    "title": "Status bar",
-    "section": "Try it",
-    "text": "Try it\njupyter.statusbar is not released yet: it needs xeus-r 1.0.0, which is not out either. r-jupyter/preview installs what is merged so far, together, with a notebook to try it."
+    "text": "Install\npak::pak(\"tadascience/colette\")\nlibrary(colette)\n\ncreate_journal(\"~/journal\", github = \"ada\", repos = c(\"ada/engine\", \"lab/*\"), name = \"Ada Lovelace\")\nrun_app(\"~/journal\")\ncolette is early work, made for our journal first, and meant to be useful for yours.\n\n\n\nArticles about colette\n\n\n\n\nDec 22, 2026\nWelcome to the team, Colette\nMeet Colette, our AI technical editor. They read what you did on GitHub, ask you why, and draft a page of your journal."
   },
   {
     "objectID": "software/index.html",
@@ -665,20 +714,6 @@
     "text": "Working with AI agents.\nThe tools behind the team.\n\nr\n\nrene\nA command line for an independent AI reviewer of pull requests.\nPythonIn development\n\n\n\n\ncolette\nKeep a development journal, with help from an AI editor.\nRIn development\n\n\ns\n\nskills\nSkills for AI coding agents, as folders of plain Markdown.\nMarkdownIn development"
   },
   {
-    "objectID": "software/jupyter.htmlwidgets/index.html",
-    "href": "software/jupyter.htmlwidgets/index.html",
-    "title": "htmlwidgets",
-    "section": "",
-    "text": "htmlwidgets, such as leaflet maps or DT tables, show live in the notebook. They send their inputs back to R, and R can update them, as in Shiny but without a Shiny server.\nThe proxies of widget packages, such as leafletProxy(), work too. A page that is reloaded shows the widget live again while the kernel runs."
-  },
-  {
-    "objectID": "software/jupyter.htmlwidgets/index.html#try-it",
-    "href": "software/jupyter.htmlwidgets/index.html#try-it",
-    "title": "htmlwidgets",
-    "section": "Try it",
-    "text": "Try it\njupyter.htmlwidgets is not released yet: it needs xeus-r 1.0.0, which is not out either. Its own preview installs everything it needs, with a notebook to try it."
-  },
-  {
     "objectID": "software/jupyter.notifications/index.html",
     "href": "software/jupyter.notifications/index.html",
     "title": "Notifications",
@@ -693,11 +728,67 @@
     "text": "Try it\njupyter.notifications is not released yet: it needs xeus-r 1.0.0, which is not out either. r-jupyter/preview installs what is merged so far, together, with a notebook to try it."
   },
   {
-    "objectID": "posts.html",
-    "href": "posts.html",
-    "title": "Blog",
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "tada⬢science",
     "section": "",
-    "text": "A conflicted feature for Jupyter\n\n\n\nR\n\njupyter\n\nconflicted\n\nopen source\n\n\n\n\nconflicted 1.3.0 is out, and it made me wonder what JupyterLab could add to it. An experiment, and what it left behind.\n\n\n\n\n\n\nDec 17, 2026\n\n\nRomain François\n\n\n\n\n\n\n\n\n\n\n\n\nThe Shinying\n\n\n\nR\n\nshiny\n\npackage\n\nshinywood\n\n\n\n\nshinywood is a new R package that films demo videos of Shiny apps from a script. When the app changes, run the script again.\n\n\n\n\n\n\nDec 17, 2026\n\n\nRomain François\n\n\n\n\n\n\n\n\n\n\n\n\nFinding your rhythm with R\n\n\n\nR\n\npackage\n\nrhythm\n\nggplot2\n\n\n\n\nrhythm is a new R package that draws when things happened. A day, a week and a month of my own activity.\n\n\n\n\n\n\nDec 14, 2026\n\n\nRomain François\n\n\n\n\n\n\n\n\n\n\n\n\nWelcome to the team, René\n\n\n\ntada\n\nopen source\n\nsoftware engineering\n\n\n\n\nMeet tada.science’s independent AI reviewer, and what they got up to on their very first day.\n\n\n\n\n\n\nDec 11, 2026\n\n\nRomain François\n\n\n\n\n\n\n\n\n\n\n\n\nFebruary 2024\n\n\n\nwrapup\n\n\n\n\n📆 february 2024 tada⬢ science wrap up 🎉\n\n\n\n\n\n\nMar 2, 2024\n\n\nRomain François\n\n\n\n\n\n\n\n\n\n\n\n\n🔗 link\n\n\n\nR\n\npackage\n\nlink\n\n\n\n\nlink is a simple R 📦 that makes it easier to include links to packages pkgdown pages\n\n\n\n\n\n\nFeb 26, 2024\n\n\nRomain François\n\n\n\n\n\n\n\n\n\n\n\n\n🥩 raw strings 🧶\n\n\n\nR\n\nstring\n\nfacepalm\n\n\n\n\n\n\n\n\n\n\n\nFeb 17, 2024\n\n\nRomain François\n\n\n\n\n\n\n\n\n\n\n\n\n🧢 httr2::req_perform_stream(round = ) ⚾️\n\n\n\npackage\n\nhttr2\n\nR\n\nemoji\n\n\n\n\n\n\n\n\n\n\n\nFeb 15, 2024\n\n\nRomain François\n\n\n\n\n\n\n\n\n\n\n\n\n🌹 Spread the 💜 for R 📦 with valentine::roses()\n\n\n\npackage\n\nvalentine\n\npoetry\n\nai\n\nlove\n\n\n\n\nvalentine is a small R packages that uses ChatGPT via the openai package to generate roses are red … poetry about R packages.\n\n\n\n\n\n\nFeb 14, 2024\n\n\nRomain François\n\n\n\n\n\n\n\n\n\n\n\n\n📦 react\n\n\n\npackage\n\nreact\n\nshiny\n\n\n\n\nreact is a tiny package that intends to help with shiny reactivity\n\n\n\n\n\n\nFeb 9, 2024\n\n\nRomain François\n\n\n\n\n\n\n\n\n\n\n\n\nsnitch\n\n\n\nR\n\nsnitch\n\n\n\n\nThe experimental snitch 📦 spies on functions and packages. The name and logo are inspired from the Harry Potter world.\n\n\n\n\n\n\nFeb 4, 2024\n\n\nRomain François\n\n\n\n\n\n\n\n\n\n\n\n\ntada::verse() poetry\n\n\n\nR\n\nai\n\npoetry\n\ntada\n\n\n\n\nThe tada::verse() function writes poetry️ 🦋 about your R package 📦.\n\n\n\n\n\n\nFeb 2, 2024\n\n\nRomain François\n\n\n\n\n\n\n\n\n\n\n\n\nJanuary 2024\n\n\n\nwrapup\n\n\n\n\n📆 wrapping up january 2024 at tada⬢science, this was a busy month 🎉\n\n\n\n\n\n\nJan 31, 2024\n\n\nRomain François\n\n\n\n\n\n\n\n\n\n\n\n\nWelcome to the tada⬢verse\n\n\n\ntada\n\npackage\n\nR\n\n\n\n\nThe tada⬢verse is a collection of 1 opinionated package for tada⬢science. Developed by the tada⬢science team of 😷 1, the tada⬢verse is built to flip and spin data 📊 into tada 🎉.\n\n\n\n\n\n\nJan 29, 2024\n\n\nRomain François\n\n\n\n\n\nNo matching items"
+    "text": "Serious about software. Curious about everything else.\n\ntada.science is an independent software engineering and data science company, founded in 2024 by Romain François.\nWe build software, connect ecosystems and help people do more with data."
+  },
+  {
+    "objectID": "about.html#where-we-come-from.",
+    "href": "about.html#where-we-come-from.",
+    "title": "tada⬢science",
+    "section": "Where we come from.",
+    "text": "Where we come from.\ntada.science builds on two decades of open-source software development, particularly within the R ecosystem.\nFrom connecting R and C++ with Rcpp, to shaping the tidyverse with dplyr, working on Apache Arrow and RStudio, and more recently bringing new capabilities to R in Jupyter, a common thread has been the desire to connect technologies and make them accessible.\ntada.science brings this experience to new challenges, new collaborations and new possibilities."
+  },
+  {
+    "objectID": "about.html#what-we-believe.",
+    "href": "about.html#what-we-believe.",
+    "title": "tada⬢science",
+    "section": "What we believe.",
+    "text": "What we believe.\n\n\nBuild bridges.\nLanguages, tools and communities have complementary strengths. Connecting them opens up possibilities that none of them could offer in isolation.\n\n\nMake complexity accessible.\nGood software engineering is not about avoiding complexity, but about designing abstractions that make it manageable.\n\n\nBuild in the open.\nOpen source is more than a development model. It is a way of sharing knowledge, challenging ideas and building collectively.\n\n\nLeave room for curiosity.\nNot everything needs to start with a specification. Experimentation, creativity and curiosity are essential ingredients of innovation."
+  },
+  {
+    "objectID": "about.html#behind-tada.science.",
+    "href": "about.html#behind-tada.science.",
+    "title": "tada⬢science",
+    "section": "Behind tada.science.",
+    "text": "Behind tada.science.\n\n\n\nRomain François\nFounder, software engineer and open-source developer.\nRomain has dedicated much of his professional career to developing the R ecosystem, with a particular interest in software architecture, language interoperability, developer experience and computational infrastructure.\nWith tada.science, he brings together software engineering, data science, consulting and open-source research and development.\nGitHub · Company GitHub"
+  },
+  {
+    "objectID": "about.html#whats-next",
+    "href": "about.html#whats-next",
+    "title": "tada⬢science",
+    "section": "What’s next?",
+    "text": "What’s next?\nThere is always something new to explore, something to improve, and something to build together.\nExplore our work · Read the blog · Let’s talk"
+  },
+  {
+    "objectID": "posts/2024-02-17-raw-strings/index.html",
+    "href": "posts/2024-02-17-raw-strings/index.html",
+    "title": "🥩 raw strings 🧶",
+    "section": "",
+    "text": "… 🤦‍♂️ so a few days ago, the valentine 📦 hit CRAN, and on the morning of feb 14, I was eager to post something using it on various socials.\nI had already posted about it a few days ago using typical examples, e.g. valentine::roses(\"dplyr\"), or valentine::roses(\"data.table\") … so I wanted to post something different. 💡 the package had arrived on CRAN so why not inception it and do valentine::roses(\"valentine\").\nObviously, the 🤖 does not know anything about an R package called valentine, which is the perfect use case for the hint= argument so can be used to add something to the prompt before it is sent to ChatGPT through the irudnyts/openai package.\nI later realised I made a mistake, and so I almost 🗑️ the post to do it again, but then I thought I would write this post instead in the off chance that someone can learn from my mistake.\nCan you spot it ?"
+  },
+  {
+    "objectID": "posts/2024-02-17-raw-strings/index.html#lets-talk-about-strings",
+    "href": "posts/2024-02-17-raw-strings/index.html#lets-talk-about-strings",
+    "title": "🥩 raw strings 🧶",
+    "section": "Let’s talk about strings",
+    "text": "Let’s talk about strings\nIn R, strings can contain \" and ' characters, the rules are simple. If you are inside a \" string, you can have a ' character, if you are inside a ' string, you can have a \" character without needing to escape them:\n\n\"hello 'world'\"\n\n[1] \"hello 'world'\"\n\n'bonjour \"monde\"'\n\n[1] \"bonjour \\\"monde\\\"\"\n\n\nAnd otherwise you need to escape them\n\n\"ciao \\\"mondo\\\"\"\n\n[1] \"ciao \\\"mondo\\\"\"\n\n'hola \\'mundo\\''\n\n[1] \"hola 'mundo'\""
+  },
+  {
+    "objectID": "posts/2024-02-17-raw-strings/index.html#raw-strings-attached",
+    "href": "posts/2024-02-17-raw-strings/index.html#raw-strings-attached",
+    "title": "🥩 raw strings 🧶",
+    "section": "raw strings attached",
+    "text": "raw strings attached\n🤢 escaping strings is a pain, so R 4.0.0 included raw strings, which you can learn more about in this article from Josiah Parry. Bonus points for the Seinfeld gif."
+  },
+  {
+    "objectID": "posts/2024-02-17-raw-strings/index.html#back-to-valentine-and",
+    "href": "posts/2024-02-17-raw-strings/index.html#back-to-valentine-and",
+    "title": "🥩 raw strings 🧶",
+    "section": "Back to valentine and 🤦‍♂️",
+    "text": "Back to valentine and 🤦‍♂️\nWe can then use raw strings to include a mix of single and double quotes, which is perfect for our use case here, because we can to augment the prompt valentine::roses() will compose with some information about what the package does.\n\n\n\n\n\n\nTip\n\n\n\nThe valentine package was released specially for this years’s valentine’s day, its description is: Uses ‘ChatGPT’ &lt;https://openai.com/&gt; to create poems about R packages. Currently contains the roses() function to make “roses are red, …” style poems and the prompt() function to only assemble the prompt without submitting it to ‘ChatGPT’.\n\n\nWe have a happy mix of double quotes “roses are red, …” and single quotes: ‘ChatGPT’ so we can use raw strings.\n\nhint &lt;- r\"( The valentine package was released specially for this years's valentine's day, its description is: Uses 'ChatGPT' &lt;https://openai.com/&gt; to create poems about R packages. Currently contains the roses() function to make \"roses are red, ...\" style poems and the prompt() function to only assemble the prompt without submitting it to 'ChatGPT'. )\"\nhint\n\n[1] \" The valentine package was released specially for this years's valentine's day, its description is: Uses 'ChatGPT' &lt;https://openai.com/&gt; to create poems about R packages. Currently contains the roses() function to make \\\"roses are red, ...\\\" style poems and the prompt() function to only assemble the prompt without submitting it to 'ChatGPT'. \"\n\n\nWe would just need to supply hint to the corresponding argument, i.e. valentine::roses(\"valentine\", hint = r\"( ... )\") except that instead 🤦‍♂️ I included \"valentine\" in the raw string.\nChatGPT did not care much, but had to work from a weird prompt:\n\nvalentine::prompt(r\"(valentine\", hint = \"The valentine package [...] it to 'ChatGPT'.))\")\n\nMake a 4 lines \"roses are red ...\" poem about the R package \"valentine\", hint = \"The valentine package [...] it to 'ChatGPT'.)\". Include a bunch of emojis. \n\n\ninstead of:\n\nvalentine::prompt(\"valentine\", hint = r\"(The valentine package [...] it to 'ChatGPT'.))\")\n\nMake a 4 lines \"roses are red ...\" poem about the R package \"valentine\". Include a bunch of emojis. The valentine package [...] it to 'ChatGPT'.)\n\n\n\n\n\nPreviously\n\n\n\n\n\nFeb 15, 2024\n🧢 httr2::req_perform_stream(round = ) ⚾️\n\n\n\n\n\n\nFeb 14, 2024\n🌹 Spread the 💜 for R 📦 with valentine::roses()\nvalentine is a small R packages that uses ChatGPT via the openai package to generate roses are red … poetry about R packages.\n\n\n\n\n\nFeb 9, 2024\n📦 react\nreact is a tiny package that intends to help with shiny reactivity"
   },
   {
     "objectID": "posts/2024-03-02-february-2024/index.html",
@@ -740,41 +831,6 @@
     "title": "February 2024",
     "section": "To be continued",
     "text": "To be continued\nThat’s a wrap for this wrapup, March will look different for tada ⬢ science, but the dedication to R is intact.\n\n\n\n\nPreviously\n\n\n\n\n\nFeb 26, 2024\n🔗 link\nlink is a simple R 📦 that makes it easier to include links to packages pkgdown pages\n\n\n\n\n\nFeb 17, 2024\n🥩 raw strings 🧶\n\n\n\n\n\n\nFeb 15, 2024\n🧢 httr2::req_perform_stream(round = ) ⚾️"
-  },
-  {
-    "objectID": "posts/2026-12-11-welcome-rene/index.html",
-    "href": "posts/2026-12-11-welcome-rene/index.html",
-    "title": "Welcome to the team, René",
-    "section": "",
-    "text": "Please give a warm tada⬢ welcome to René, the first member of our AI team, who joined tada.science today.\nRené is our independent reviewer and our very first recruit. They are an AI, they have their own GitHub account, @rene-tada, and they use they/them pronouns, as will everyone who joins them. Yes, we are aware of the irony: a team of machines made of ones and zeros, using non-binary pronouns.\nThey are named after René Descartes, hence the curled moustache and the raised eyebrow: René’s method is systematic doubt. Cogito, ergo review.\nWhen René looks at a pull request, they read the code, the issue behind it and the history around it. Then they try to prove their own suspicions wrong, and only the ones that survive make it into the review. Every finding says where, how it could fail and how you can check for yourself. René also says what they could not verify, which is a rare and lovely trait in a colleague. 🧐"
-  },
-  {
-    "objectID": "posts/2026-12-11-welcome-rene/index.html#a-first-day",
-    "href": "posts/2026-12-11-welcome-rene/index.html#a-first-day",
-    "title": "Welcome to the team, René",
-    "section": "🎉 A first day",
-    "text": "🎉 A first day\nDay one was busy. Here are a few highlights.\n🪜 A missing step. René read a documentation change in tada.shi that described how to release a change across two repositories. The merge order was right, but one step was missing: once the versions match, run the validation again on main. The fix was one sentence. René checked the new commit and came back with no findings, which is the best kind of review. Read it.\n🕵️ A detective story. Our R kernel for Jupyter, xeus-r, was getting a change, and René followed it across three repositories. They found that a newer copy of a package installed elsewhere on the machine could win over the one bundled with the kernel. The kernel would start happily and then fail to display even 1 + 1. The check we had in mind would not have caught it, so René proposed checking for what the kernel actually needs, and left a note on the related issue in hera with a way to test it. Read the review and the note on hera.\n🏠 Reviewing their own home. René also did a deep review of a pull request to rene itself, the tool that runs them. They ran its tests in a sandbox and came back with six findings, all fixed before the merge. Not a bad first day for a colleague whose own house needed some fixing.\nRené worked in whichever way a change called for: a quick read for small ones, a careful investigation for risky ones, and a trip across repositories when a change touches its neighbours."
-  },
-  {
-    "objectID": "posts/2026-12-11-welcome-rene/index.html#good-manners",
-    "href": "posts/2026-12-11-welcome-rene/index.html#good-manners",
-    "title": "Welcome to the team, René",
-    "section": "🤝 Good manners",
-    "text": "🤝 Good manners\nRené publishes from their own account. It can leave reviews and comments, and that is all: no pushing commits, no merging, no closing issues. A human decides what gets posted, and a human decides what gets merged. The tool also checks each repository’s rules first, and stays quiet where AI reviews are not welcome. Reviews are a second pair of eyes, never a verdict."
-  },
-  {
-    "objectID": "posts/2026-12-11-welcome-rene/index.html#have-rené-over-for-a-review",
-    "href": "posts/2026-12-11-welcome-rene/index.html#have-rené-over-for-a-review",
-    "title": "Welcome to the team, René",
-    "section": "🔍 Have René over for a review",
-    "text": "🔍 Have René over for a review\nYou can ask René to review any public pull request, yours or someone else’s. Once the command line is set up, a first try takes one line:\nrene review tidyverse/dplyr#7817 --dry-run\nThis asks René to review a small open pull request in dplyr and keeps the review to yourself, so you can read it before deciding anything. If you are already inside a checkout of the repository, the number is enough: rene review 7817 --dry-run.\nNot sure which pull request to start with? Ask for the queue:\nrene queue tidyverse/dplyr\ntidyverse/dplyr: 32 open pull requests\n\nTo review, in order:\n  1. #7847 Update copy-to.R (3 lines)\n     not reviewed yet\n     likely: casual\n     $ rene review tidyverse/dplyr#7847 --dry-run\n  2. #7803 chore: update readme to use `.by` instead of `group_by()` (14 lines)\n     not reviewed yet\n     likely: casual\n     $ rene review tidyverse/dplyr#7803 --dry-run\n  3. #7817 add examples for `if_any()`/`if_all()` to `filter()` docs (20 lines)\n     not reviewed yet\n     likely: casual\n     $ rene review tidyverse/dplyr#7817 --dry-run\n  4. #7829 Use dev roxygen2 + doc listing (750 lines)\n     not reviewed yet\n     likely: deep. large change (750 lines)\n     $ rene review tidyverse/dplyr#7829 --dry-run\n\nBlocked: ...\nDraft: ...\nRené lists the pull requests that are ready, smallest first, with the method they would probably use and the command to run. Anything with failing CI waits under “Blocked”, because René does not review a commit that does not pass. (Output as of 11 December, with the contributors’ names and the long tail left out.)\n\n🧠 Bring your own model\nRené is a persona, not a single model. The thinking behind each review can come from Claude Code, Codex or Mistral Vibe, whichever you have installed and logged in to. Choose with --provider claude, --provider codex or --provider vibe, or set a default once. The persona and its principles stay the same.\nOne caveat: a deep review can build and run the code in a sandbox when a change calls for it, and Vibe does not have a sandbox yet, so for deep reviews pick Claude Code or Codex.\n\n\n📖 Teach René your guidelines\nRené’s principles and methods are plain Markdown files, so you can make them yours. rene setup --write-persona DIR writes a starter set. Adapt it to your team’s review guidelines, keep it in your own repository, and point rene.toml at it. How to set it up.\n\n\n🤖 Let your coding agent do the asking\nEven better, teach your coding agent to ask René on its own. The ask-rene skill does just that. Link it into your agent’s skill folder (create the folder first if it does not exist):\ngit clone https://github.com/tadascience/rene\nmkdir -p ~/.claude/skills ~/.codex/skills ~/.vibe/skills   # keep the ones you use\nln -s \"$PWD/rene/skills/ask-rene\" ~/.claude/skills/ask-rene   # Claude Code\nln -s \"$PWD/rene/skills/ask-rene\" ~/.codex/skills/ask-rene    # Codex\nln -s \"$PWD/rene/skills/ask-rene\" ~/.vibe/skills/ask-rene     # Mistral Vibe\nThen, after your agent has pushed some work, say “ask René to review this”. Your agent will request a dry run, bring back the review exactly as René wrote it, and ask you which parts to publish. After that, it will check each finding against the code and fix the ones that hold up. René may be wrong sometimes, and the skill makes sure someone checks."
-  },
-  {
-    "objectID": "posts/2026-12-11-welcome-rene/index.html#welcome-aboard-rené",
-    "href": "posts/2026-12-11-welcome-rene/index.html#welcome-aboard-rené",
-    "title": "Welcome to the team, René",
-    "section": "🥳 Welcome aboard, René",
-    "text": "🥳 Welcome aboard, René\nRené was born today and already has a job 🙄. Be kind: they will get a little better every day, and any miss will be fixed 🌱. So, René: welcome to tada⬢science. We are very glad you are here. 💗\nRené will not be alone for long. Colette, our technical editor and chronicler, will join soon enough. Where René questions the code, Colette questions the thinking. But that is a story for another day. 🤫\nIf you see @rene-tada on one of your pull requests, say hello.\nMeet René · The rene command line\nRené was curious about this very article, too. Read their review.\n\n\n\nIn this article\n\nr\n\nrene\nA command line for an independent AI reviewer of pull requests.\nPythonIn development\n\n\n\nPreviously\n\n\n\n\n\nMar 2, 2024\nFebruary 2024\n📆 february 2024 tada⬢ science wrap up 🎉\n\n\n\n\n\nFeb 26, 2024\n🔗 link\nlink is a simple R 📦 that makes it easier to include links to packages pkgdown pages\n\n\n\n\n\nFeb 17, 2024\n🥩 raw strings 🧶"
   },
   {
     "objectID": "posts/2024-02-04-snitch/index.html",
@@ -826,73 +882,66 @@
     "text": "Your turn\npak::pak(\"tadascience/shinywood\")\nYou also need Chrome, and the av package or ffmpeg. Make a movie goes through the script step by step.\n\n\n\nIn this article\n\n\n\nshinywood\nFilm demos of Shiny apps from a script.\nRIn development\n\n\n\nPreviously\n\n\n\n\n\nDec 17, 2026\nA conflicted feature for Jupyter\nconflicted 1.3.0 is out, and it made me wonder what JupyterLab could add to it. An experiment, and what it left behind.\n\n\n\n\n\nDec 14, 2026\nFinding your rhythm with R\nrhythm is a new R package that draws when things happened. A day, a week and a month of my own activity.\n\n\n\n\n\nDec 11, 2026\nWelcome to the team, René\nMeet tada.science’s independent AI reviewer, and what they got up to on their very first day."
   },
   {
-    "objectID": "posts/2024-02-09-react/index.html",
-    "href": "posts/2024-02-09-react/index.html",
-    "title": "📦 react",
+    "objectID": "posts/2024-02-02-tada-verse-poems/index.html",
+    "href": "posts/2024-02-02-tada-verse-poems/index.html",
+    "title": "tada::verse() poetry",
     "section": "",
-    "text": "I’ve had a few opportunities to do some shiny apps recently, and an old itch resurfaced, and so what I tend to do in those situations is make a package 📦, so let me introduce the react package. it’s on CRAN already, so you can get it the usual ways.\nPerhaps you are here because you believe this has something to do with React, and in that case I’m sorry to disappoint. However, please stay, I won’t use much of your time 🐇.\nTake this code for a simple shiny server function:\n\nserver &lt;- function(input, output) {\n\n  dataInput &lt;- reactive({\n    getSymbols(input$symb, src = \"yahoo\",\n               from = input$dates[1],\n               to = input$dates[2],\n               auto.assign = FALSE)\n  })\n\n  output$plot &lt;- renderPlot({\n    chartSeries(dataInput(), theme = chartTheme(\"white\"),\n                type = \"line\", log.scale = input$log, TA = NULL)\n  })\n\n}\n\nIt defines the dataInput reactive, and then uses it in the renderPlot(expr=) context by calling the function, i.e. dataInput() . The issue that I have with this is that one cannot distinguish easily between a call to a reactive expression, and a simple function call, e.g. a geom_point() call.\nThe react package is there to help with this insignificant problem. Given the same reactive, with this 📦 you can instead invoke it with one of these forms: react$dataInput , react[dataInput] or react[dataInput()] so that the server code becomes for example:\n\nserver &lt;- function(input, output) {\n\n  dataInput &lt;- reactive({\n    getSymbols(input$symb, src = \"yahoo\",\n               from = input$dates[1],\n               to = input$dates[2],\n               auto.assign = FALSE)\n  })\n\n  output$plot &lt;- renderPlot({\n    chartSeries(react$dataInput, theme = chartTheme(\"white\"),\n                type = \"line\", log.scale = input$log, TA = NULL)\n  })\n\n}\n\nWhat I like about this is that it makes inputs and reactive look more alike, and also makes it easier to search for reactive calls in your ide, etc …\nThe dev version also make react an identity function, so that you can have a 4th alternative: react(dataInput()) and here the idea is that you’d also wrap inputs, e.g. react(input$symb) for improved discoverability. This will, unless I realize it’s dumb 😵‍💫 be released in the spring 🌱 version of react\n\n\n\nIn this article\n\n\n\nreact\nCall reactive expressions as react$foo, so that they are easy to spot.\nRReleased\n\n\n\nPreviously\n\n\n\n\n\nFeb 4, 2024\nsnitch\nThe experimental snitch 📦 spies on functions and packages. The name and logo are inspired from the Harry Potter world.\n\n\n\n\n\nFeb 2, 2024\ntada::verse() poetry\nThe tada::verse() function writes poetry️ 🦋 about your R package 📦.\n\n\n\n\n\nJan 31, 2024\nJanuary 2024\n📆 wrapping up january 2024 at tada⬢science, this was a busy month 🎉"
+    "text": "I just received the Thanks, on its way to CRAN email 📧 about the tada package 🎉, so it’s a good time for a celebration, and what better way to celebrate than with a dash of poetry.\nThe @dev version gains a verse() function to write poetry about R packages, thanks for the heavy lifting of the mlverse/chattr 📦. We try to maintain a @main branch that could be released at any time, and chattr is not yet released. We hope it will be for the spring 🌤️ release of tada, but it will be for the meantime available in the @dev branch.\n\n\n\n\n\n── chattr \n\n\n• Provider: Open AI - Chat Completions\n\n\n• Path/URL: https://api.openai.com/v1/chat/completions\n\n\n• Model: gpt-3.5-turbo\n\n\nSo let’s dive right in and do some ggplot2 poetry 🪶\n\n\n\n\n\nFor additional fun, we can write some poetry about a random package we discover with tada::pkg_roulette()\n\ntada::pkg_roulette() |&gt; tada::verse()\n\n\n\n\n\nPreviously\n\n\n\n\n\nJan 31, 2024\nJanuary 2024\n📆 wrapping up january 2024 at tada⬢science, this was a busy month 🎉\n\n\n\n\n\nJan 29, 2024\nWelcome to the tada⬢verse\nThe tada⬢verse is a collection of 1 opinionated package for tada⬢science. Developed by the tada⬢science team of 😷 1, the tada⬢verse is built to flip and spin data 📊 into tada 🎉."
   },
   {
-    "objectID": "posts/2024-01-31-january-2024/index.html",
-    "href": "posts/2024-01-31-january-2024/index.html",
-    "title": "January 2024",
+    "objectID": "posts/2024-02-15-httr2-req-perform-stream-round/index.html",
+    "href": "posts/2024-02-15-httr2-req-perform-stream-round/index.html",
+    "title": "🧢 httr2::req_perform_stream(round = ) ⚾️",
     "section": "",
-    "text": "It’s already time to sunset 🌅 january, so let’s obey the tradition of rounding up what happened on the previous month. Ok this is mostly a motivational tradition at this point, as it has happened exactly zero times in the past, but you gotta start somewhere right ?!"
+    "text": "httr2 is an amazing 📦 from the r-lib team. Built on top of the strong foundations of curl, experience from the previous incarnation with httr and tidy principles and design, httr2 is an easy goto for anything api related.\nBut … I found a bug 🪲, or let’s call it a missed opportunity 🤓. TL;DR it was fixed. Let’s rewind."
   },
   {
-    "objectID": "posts/2024-01-31-january-2024/index.html#xeus-r",
-    "href": "posts/2024-01-31-january-2024/index.html#xeus-r",
-    "title": "January 2024",
-    "section": "xeus-r",
-    "text": "xeus-r\nThis has been in the |&gt; line for a while, but we finally were able to announce the initial version of xeus-r and write 📝 about it the Jupyter blog. xeus-r is a Jupyter kernel for R that is, as the name implies, based on the strong foundations of Xeus. Working on bootstrapping this project with the QuantStack team has been a privilege. Our vision is that it is going to open many doors for the intersection of Jupyter and R users. There is still a lot to do, let’s go 🚀."
+    "objectID": "posts/2024-02-15-httr2-req-perform-stream-round/index.html#in-da-beginning-there-was-emoji",
+    "href": "posts/2024-02-15-httr2-req-perform-stream-round/index.html#in-da-beginning-there-was-emoji",
+    "title": "🧢 httr2::req_perform_stream(round = ) ⚾️",
+    "section": "In da beginning, there was emoji",
+    "text": "In da beginning, there was emoji\n🎉 aka :tada: is the best emoji, this is not open for debate 😂.\n\n(tada &lt;- emo::ji(\"tada\"))\n\n🎉 \n\n\nLet’s dissect it with the help of 📦 utf8splain and uni I totally forgot about. tada is a single code point emoji U+1F389 aka \"\\U1F389\" in R:\n\ncat(\"\\U1F389\")\n\n🎉\n\ndplyr::filter(uni::code, rune == \"U+1F389\")\n\n# A tibble: 1 × 7\n      id rune    description     block                 countries languages type \n   &lt;int&gt; &lt;chr&gt;   &lt;chr&gt;           &lt;chr&gt;                 &lt;chr&gt;     &lt;chr&gt;     &lt;chr&gt;\n1 127881 U+1F389 \" Party Popper\" miscellaneous-symbol… &lt;NA&gt;      &lt;NA&gt;      &lt;NA&gt; \n\n\nIn utf-8, i.e. the encoding to rule them all, 🎉 is encoded with 4 bytes that follow the convention explained in the UTF-8 wikipedia page. 11110000 : starts with 11110 to indicate it is a 4 bytes encoded code point (or rune 🀄️), followed by 3 continuation bytes that start with 10 : 10011111, 10001110, 10001001.\n(I still don’t know how to reveal the ansi escape codes in quarto, so using a screenshot instead so that you have colors 🌈).\n\n\n\n\n\nJust like 🎉, many characters are encoded using more than on byte in utf-8 and other encodings."
   },
   {
-    "objectID": "posts/2024-01-31-january-2024/index.html#tadascience",
-    "href": "posts/2024-01-31-january-2024/index.html#tadascience",
-    "title": "January 2024",
-    "section": "tada⬢science",
-    "text": "tada⬢science\nI bought the tada⬢science domain a while back, but did not do much with it apart from leaving some breadcrumbs 🍞 here and there, but I’ve now bit the bullet 🚄 and dived in to quarto to start structuring the site and this blog. It’s early days at the time of writing this wrapup, i.e. the landing page mostly contain a 🎉 emoji, but what else do you need really, that’s the best emoji.\nI’ve asked ChatGPT what a tada scientist is, and this is one of this cases where the 🤖 was a bit unimaginative and gave me the typo treatment:\n\nIt seems like there might be a typo in your question. Did you mean to ask about a “data scientist”? A data scientist is a professional who uses scientific methods, processes, algorithms, and systems to extract knowledge and insights from structured and unstructured data. They often apply their skills in statistics, data analysis, and machine learning to analyze data and generate actionable insights. If this is not what you meant, could you please clarify your question?\n\n… I would have prefered an hallucination 💭 in that instance, so I guess we are going to have to invent what is a tada⬢science, I’ll expand on that over time, but we can start with a new spin on the practice of data science. Let’s go from tidy data to tada duty 🤝."
+    "objectID": "posts/2024-02-15-httr2-req-perform-stream-round/index.html#golem-poem",
+    "href": "posts/2024-02-15-httr2-req-perform-stream-round/index.html#golem-poem",
+    "title": "🧢 httr2::req_perform_stream(round = ) ⚾️",
+    "section": "golem poem",
+    "text": "golem poem\nWhile we’re in ThinkR realm (uni and utf8splain) are weekend 📦 we developed when I was working with them 💜, let’s look at what started this side quest of fixing a 🐞 in httr2. In the tada::verse() post I introduced a function to compose 📦 poems with ChatGPT via the mlverse/chattr package, and was annoyed that the function would not work to write a golem poem.\n&gt; chattr::chattr(\"Can you write a poem about the R package called 'golem'. Please add a bunch of emojis.\")\nSure! Here's a poem about the R package 'golem' with a bunch of emojis:\n\nError in `discard()`:\nℹ In index: 1.\nCaused by error:\n! `.p()` must return a single `TRUE` or `FALSE`, not `NA`.\nRun `rlang::last_trace()` to see where the error occurred.\nWarning messages:\n1: In strsplit(., \"data: \") :\n  unable to translate 'data: {\"id\":\"chatcmpl-8nsIIxlfPHfY8BhhuUu7NFsIO57AC\",\"object\":\"chat.completion.chunk\",\"created\":1706897470,\"model\":\"gpt-3.5-turbo-0613\",\"system_fingerprint\":null,\"choices\":[{\"index\":0,\"delta\":{\"role\":\"assistant\",\"content\":\"\"},\"logprobs\":null,\"finish_re...' to a wide string\n2: In strsplit(., \"data: \") : input string 1 is invalid\nThat was embarrassing and curbed my enthusiasm about sharing the poem with the team. I still did, but I had to use the normal ChatGPT app like a human instead of the api 😥."
   },
   {
-    "objectID": "posts/2024-01-31-january-2024/index.html#tada",
-    "href": "posts/2024-01-31-january-2024/index.html#tada",
-    "title": "January 2024",
-    "section": "tada 🎉",
-    "text": "tada 🎉\nThe tada 📦 was born and is currently in the release process 🏓 with CRAN. It currently only ships the pkg_roulette() function for a fun and engaging way to discover new R packages. You can find our more (not really) about it in this blog post but if you’re in a rush, here it is again.\n\n\n\n\n\nThis was received with a bit of curiosity and enthusiasm and a drop of “is that it?” from the community when I posted about it on linkedin and various other socials. I can relate to both the enthusiasm and the frustration, it’s a 🐣 package at this point. It will serve as a host for various tools to support the practice of tada⬢science."
+    "objectID": "posts/2024-02-15-httr2-req-perform-stream-round/index.html#fixing-mlversechattr",
+    "href": "posts/2024-02-15-httr2-req-perform-stream-round/index.html#fixing-mlversechattr",
+    "title": "🧢 httr2::req_perform_stream(round = ) ⚾️",
+    "section": "Fixing mlverse/chattr",
+    "text": "Fixing mlverse/chattr\nmlerse/chattr is not the only R 📦 that can speak to ChatGPT and I successfully used irudnyts/openai for another similar quest with the valentine package that writes roses are red … poems about packages. This does work, e.g.\n\nvalentine::roses(\"golem\")\n\nRoses are red, 🌹\nGolem is neat, 💫\nWith R package power, 💪\nCoding dreams complete! ✨\n\n\nThe advantage of mlverse/chattr though is that is uses streaming to get tokens faster rather than wait for the whole poem to be composed.\nSo naturally, I went for a dive on how mlverse/chattr works, using snitch to get some understanding of its implementation, and sending a bottle in the issues in case the chattr team wanted to spare my quest.\nI sent a first clunky pull request that did the job, while looking kind of ugly and hacky. When that happens, that’s usually a good sign that this is a solution to the wrong problem, so I abandonned that PR and decided to go earlier in the 📦 chain and look at r-lib/httr2 because chattr uses httr2::req_perform_stream() to … process the stream.\nThe stream from ChatGPT is processed by fixed-size chunks of bytes, and so the problem was that on occasions, these chunks cut an emoji in the middle, which causes issues down the line:\n\ntad &lt;- charToRaw(tada)[1:3]\ntad\n\n[1] f0 9f 8e\n\nrawToChar(tad)\n\n[1] \"\\xf0\\x9f\\x8e\"\n\nnchar(tad)\n\n[1] 2 2 2\n\n\nThis confused other parts of the mlverse/chattr codebase."
   },
   {
-    "objectID": "posts/2024-01-31-january-2024/index.html#you-r",
-    "href": "posts/2024-01-31-january-2024/index.html#you-r",
-    "title": "January 2024",
-    "section": "You & R",
-    "text": "You & R\nOne of my commitments for 2024 is the You & R podcast, which I hinted at in this linkedin post. I received many applications through the survey I shared with the post, and I can’t wait to get started and have these conversations. You & R is meant to be people centered safe place where we exchange stories about how we relate to R. I’ll invite people across() 😉 the spectrum of trajectories. No matter where you ® in your journey with our favorite data science tool, your story matters, and we’re all in this together. I want to hear and amplify stories about new R users who give us the privilege to hop on board this ⛵️ with us, as well as more experience R users.\nI’m currently in the process of gearing up 🎙️🎧 🎥 and learning about things 🛠️ like riverside, so please bear with my while I upskill and stay tuned 🎶 for more You & R news."
+    "objectID": "posts/2024-02-15-httr2-req-perform-stream-round/index.html#fixing-r-libhttr2",
+    "href": "posts/2024-02-15-httr2-req-perform-stream-round/index.html#fixing-r-libhttr2",
+    "title": "🧢 httr2::req_perform_stream(round = ) ⚾️",
+    "section": "Fixing r-lib/httr2",
+    "text": "Fixing r-lib/httr2\nNow that this was reframed as a missed r-lib/httr2 opportunity, and I had been looking for an excuse to peep on how httr2 works, I deep dived and opened a pull request last week. Hadley started to review it the next day and we 🏓 on it and iterated a few times until we were happy about it.\n\n\n\n\n\nIt is now merged, and so will be released as part of the next httr2 release, but you can take it for a spin with pak::pak(\"r-lib/httr2\").\nMy initial proposal was to add a req_perform_stream_lines(), based on the idea that if we know the stream is text encoded in utf-8, instead of streaming all the bytes, and taking the risk that chunks might cut emojis or other character mid rune, we can buffer the bytes and process line by line.\nThis kind of worked, but we ended up having the two sister functions req_perform_stream() and req_perform_stream_lines() that shared a lot of logic but were different. Something was off.\nWe continued to iterate, and Hadley has been as usual generous with reviewing and improving the pull request. Hadley even contributed the tests that allowed us to 🏃‍♂️ the last kilometer 💚.\nWe settled on adding the extra argument round= to the req_perform_stream() function, so that instead of processing fixed-size chunks of bytes, the callback function could receive a truncated sequence of bytes.\nHere is the updated documentation for req_perform_stream() :\n\nThe default behavior remains round = \"byte\" so that the risk of the pull request being dispruptive is minimal, so by default the full chunk of buffer_kb kilobytes is sent to the callback.\nThe added value of the pull request though is that you can now round = \"line\" so that the stream is buffered and cut at the last newline character, a new line is a character that is encoded in a single byte, i.e. its utf-8 representation is the same as its ascii 00001010 .\n\nutf8splain::runes(\"\\n\")\n\nutf-8 encoded string with 1 runes\n\nU+000A   0A   00001010    New Line (Nl) : line feed (lf) : end of line (eol) : LF\n\nutf8splain::bytes(\"\\n\")\n\n# A tibble: 1 × 4\n     id byte  decimal binary  \n  &lt;int&gt; &lt;raw&gt;   &lt;int&gt; &lt;chr&gt;   \n1     1 0a         10 00001010\n\n\nWe also contemplated on implementing round = \"utf8\" to round at the last valid utf-8 sequence, but we eventually arbitrated that it’s probably not worth it at this stage.\nBut round = is flexible enough to accomodate for other ways of rounding, and is passed through the internal httr2::as_round_function() :\n\nas_round_function &lt;- function(round = c(\"byte\", \"line\"),\n                              error_call = caller_env()) {\n  if (is.function(round)) {\n    check_function2(round, args = \"bytes\")\n    round\n  } else if (is.character(round)) {\n    round &lt;- arg_match(round, error_call = error_call)\n    switch(round,\n      byte = function(bytes) length(bytes),\n      line = function(bytes) which(bytes == charToRaw(\"\\n\"))\n    )\n  } else {\n    cli::cli_abort(\n      '{.arg round} must be \"byte\", \"line\" or a function.',\n      call = error_call\n    )\n  }\n}\n\nI’ll talk about cli_abort(), arg_match() and error_call some other day. Working on this pull request was great and I believe we end up with the right solution."
   },
   {
-    "objectID": "posts/2024-01-31-january-2024/index.html#bandwidth",
-    "href": "posts/2024-01-31-january-2024/index.html#bandwidth",
-    "title": "January 2024",
-    "section": "Bandwidth 🧘‍♂️",
-    "text": "Bandwidth 🧘‍♂️\nThere is currently some available bandwidth here, so if you need a tada⬢scientist to help you with an R thing, please reach out, linkedin is probably your safest bet right now, but I’m also in other socials 🦅 🦋 🐘 🧶. I’m confident you’ll find me."
+    "objectID": "posts/2024-02-15-httr2-req-perform-stream-round/index.html#fixing-mlversechattr-take-2",
+    "href": "posts/2024-02-15-httr2-req-perform-stream-round/index.html#fixing-mlversechattr-take-2",
+    "title": "🧢 httr2::req_perform_stream(round = ) ⚾️",
+    "section": "Fixing mlverse/chattr, take 2",
+    "text": "Fixing mlverse/chattr, take 2\nWith req_perform_stream(round = \"line\") it becomes much easier to fix the initial problem, so I could send a second pull request there, and now with the dev version of httr2 and the pull request of chattr we can finally enjoy the golem poem:\n\n# pak::pak(\"mlverse/chattr#65\")\nchattr::chattr_use(\"gpt35\")\n\n\n\n\n── chattr \n\n\n• Provider: Open AI - Chat Completions\n\n\n• Path/URL: https://api.openai.com/v1/chat/completions\n\n\n• Model: gpt-3.5-turbo\n\ntada::verse(\"golem\")\n\nSure! Here's a poem about the R package 'golem' with a bunch of emojis:\n\n🌟 In the land of R, a package was born,\n🔧 Its name was 'golem', a tool to adorn.\n🏗️ With 🧱 and 🏗️, it built apps with ease,\n🌈 Adding colors and interactivity, oh please!\n\n📦 'Golem' wrapped up shiny, like a gift,\n🎁 Making web apps with a magical lift.\n🌐 It brought the power of the web to R,\n🖥️ Creating interfaces that would take you far.\n\n🔮 With 'golem', your app could be grand,\n🎨 Customizing the UI with a wave of your hand.\n📊 Visualizations, charts, and graphs,\n📝 All made possible with 'golem's' crafts.\n\n🔒 Security was 'golem's' top priority,\n🔐 Protecting your app with utmost sincerity.\n🔁 Continuous integration, deployment made smooth,\n🚀 Launching your app with a confident groove.\n\n🌟 So, if you seek to build apps with flair,\n🔧 'Golem' is the package that's beyond compare.\n🏗️ With its help, your dreams will come true,\n🌈 Creating web apps that will surely woo!\n\n\n\n\n\nPreviously\n\n\n\n\n\nFeb 14, 2024\n🌹 Spread the 💜 for R 📦 with valentine::roses()\nvalentine is a small R packages that uses ChatGPT via the openai package to generate roses are red … poetry about R packages.\n\n\n\n\n\nFeb 9, 2024\n📦 react\nreact is a tiny package that intends to help with shiny reactivity\n\n\n\n\n\nFeb 4, 2024\nsnitch\nThe experimental snitch 📦 spies on functions and packages. The name and logo are inspired from the Harry Potter world."
   },
   {
-    "objectID": "posts/2024-01-31-january-2024/index.html#never-search-alone",
-    "href": "posts/2024-01-31-january-2024/index.html#never-search-alone",
-    "title": "January 2024",
-    "section": "Never Search Alone",
-    "text": "Never Search Alone\nI’ve enrolled in a Job Search Council following the approach described in the Never Search Alone book 📖. Although, I would not say I’m actually job hunting per se, the approach and the group I’ve joined 💜 is flexible enough to accommodate the particularities of the tada⬢science journey. Finding about about Never Search Alone has been a pivotal moment in my transition from my previous work life. As much as fast reading the book front to cover in two days was exciting, actually doing the work with a JSC is another level, I would recommend it to anyone going through a work cross roads moment.\nLet’s see how it goes, but I’ll probably write about how I’m adapting the NSA approach to my specifics."
-  },
-  {
-    "objectID": "posts/2024-01-31-january-2024/index.html#reading",
-    "href": "posts/2024-01-31-january-2024/index.html#reading",
-    "title": "January 2024",
-    "section": "Reading",
-    "text": "Reading\nI’m committed to step up my reading habits, because there are a lot more things I want to apply my curiosity too. Last month I read Learning To Scale with my reading partner. Thanks again Diane 👸 for the recommendation, and the book. Learning to Lead, Leading to Learn is next on my list on the same theme.\n\n\n\n\n\nAlso finished Unbroken: the Trauma response is never wrong on a totally different topic. The trauma tapes is one of my favourite podcasts and the book goes further.\nWhat Now, with Trevor Noah is an another one of my favourite podcasts, and the episode featuring Kerry Washington is what converted me to sign up to Audible. This is a fascinating story. Next on my Audible queue is Viola Davis’s Finding Me.\nOn the more technical front, I’ll go through C++20: the complete guide because there seems to be a lot of interesting new things happening in C++ 🤓🚀.\n\n\n\nPreviously\n\n\n\n\n\nJan 29, 2024\nWelcome to the tada⬢verse\nThe tada⬢verse is a collection of 1 opinionated package for tada⬢science. Developed by the tada⬢science team of 😷 1, the tada⬢verse is built to flip and spin data 📊 into tada 🎉."
-  },
-  {
-    "objectID": "posts/2024-01-29-welcome-to-the-tadaverse/index.html",
-    "href": "posts/2024-01-29-welcome-to-the-tadaverse/index.html",
-    "title": "Welcome to the tada⬢verse",
+    "objectID": "posts/2024-02-14-roses-are-red/index.html",
+    "href": "posts/2024-02-14-roses-are-red/index.html",
+    "title": "🌹 Spread the 💜 for R 📦 with valentine::roses()",
     "section": "",
-    "text": "This is the first article for the tada⬢science blog, so before we deep dive into changing the world, let’s have some fun 🛝.\nWhen I linkedined about the You & R upcoming podcast 🎙️ back in December, I shared some code on the survey with potential guests.\n\n\n\n\n\n… but as I’m getting ready to launch 🚀 soon - more on that shortly 🕥 🕥 🕗 🕔 - I wanted something a bit more fun, so I wrote the pkg_roulette() function this morning and giftwrapped 🎁 it up as the tada package that is on its way to CRAN. Over time, tada will get more tools and will serve as a host for all things tada⬢science.\n\nlibrary(tada)\n\n\n  🎉🎉                               🎉🎉\n  🎉🎉                               🎉🎉\n🎉🎉🎉🎉🎉🎉     🎉🎉🎉🎉🎉       🎉🎉🎉🎉🎉     🎉🎉🎉🎉🎉\n  🎉🎉                🎉🎉     🎉🎉   🎉🎉            🎉🎉\n  🎉🎉          🎉🎉🎉🎉🎉🎉   🎉🎉     🎉🎉   🎉🎉🎉🎉🎉🎉🎉\n  🎉🎉  🎉      🎉🎉     🎉🎉  🎉🎉     🎉🎉   🎉🎉      🎉🎉\n   🎉🎉🎉🎉      🎉🎉🎉🎉🎉     🎉🎉🎉🎉🎉🎉     🎉🎉🎉🎉🎉🎉\n\n\nThe pkg_roulette() gives you the time= and n= arguments to control how long the roulette runs and how many packages it shows. It goes increasingly slowly during that time. You can also control the colors it uses with the cols= argument. But you don’t need to, the defaults are fine.\n\ntada is on its way to CRAN, but you don’t need to wait, and you can start using it right now with:\n\npak::pak(\"tadascience/tada\")\n\n💡 You have ideas to improve it, awesome 👍 let’s chat about it on github, on linkedin, on X, on bluesky, on mastodon, on threads or however you usually get in touch.\n🦘 don’t go too far, I’ll be back in this blog."
+    "text": "To get ready, at least in the R world 😝, for Valentine’s day, I’ve cooked a little R 📦 to spread the love by generating Roses are Red, … poems about packages using ChatGPT though the openai package.\nYou can install it with pak::pak(\"tadascience/valentine\") and perhaps it will be released to CRAN in time for Valentine’s day, it’s in the pipeline.\nIf you are not already set with an OPENAI_API_KEY, see you later in this article, otherwise let’s make some 🤖 poetry 🪶 📝\n\nvalentine::roses(\"tidyverse\")\n\n🌹 Roses are red, 📦\n✨ tidyverse is my love, 💕\n💡 It makes coding fun, 🤩\n🌈 With tidy data, I rise above! 📊\n\n\nYou can tweak the prompt that is sent with the hint= argument.\n\nvalentine::roses(\"lubridate\", hint = \"make it kinky\")\n\nRoses are red 🌹\nLubridate keeps time in your bed 🕒💤\nDate parsing and manipulation so fine 😍💃\nIt's the R package that sparks a kinky line! 🔥😉\n\n\nBefore you can use valentine::roses() you need to be setup with an API key you can get from OpenAI. Once you’re there, click the “Create new secret key”, name it whatever you like:\n\n\n\n\n\nAnd then copy the secret key.\n\n\n\n\n\n… and store it in your .Renviron file, e.g. by using usethis::edit_r_environ()\n\n\n\n\n\nRestart R, and 🦆\n\nvalentine::roses(\"data.table\")\n\nRoses are 🔴, \nData.table is 💪,\nEfficient and 🚀,\nIt's a 🎁 to me!\n\n\n\n\n\nIn this article\n\n\n\nvalentine\nSpread the love for R packages, with poetry.\nRReleased\n\n\n\nPreviously\n\n\n\n\n\nFeb 9, 2024\n📦 react\nreact is a tiny package that intends to help with shiny reactivity\n\n\n\n\n\nFeb 4, 2024\nsnitch\nThe experimental snitch 📦 spies on functions and packages. The name and logo are inspired from the Harry Potter world.\n\n\n\n\n\nFeb 2, 2024\ntada::verse() poetry\nThe tada::verse() function writes poetry️ 🦋 about your R package 📦."
+  },
+  {
+    "objectID": "posts.html",
+    "href": "posts.html",
+    "title": "Blog",
+    "section": "",
+    "text": "Welcome to the team, Colette\n\n\n\nR\n\nshiny\n\npackage\n\ncolette\n\nrhythm\n\n\n\n\nMeet Colette, our AI technical editor. They read what you did on GitHub, ask you why, and draft a page of your journal.\n\n\n\n\n\n\nDec 22, 2026\n\n\nRomain François\n\n\n\n\n\n\n\n\n\n\n\n\nThe Shinying\n\n\n\nR\n\nshiny\n\npackage\n\nshinywood\n\n\n\n\nshinywood is a new R package that films demo videos of Shiny apps from a script. When the app changes, run the script again.\n\n\n\n\n\n\nDec 17, 2026\n\n\nRomain François\n\n\n\n\n\n\n\n\n\n\n\n\nA conflicted feature for Jupyter\n\n\n\nR\n\njupyter\n\nconflicted\n\nopen source\n\n\n\n\nconflicted 1.3.0 is out, and it made me wonder what JupyterLab could add to it. An experiment, and what it left behind.\n\n\n\n\n\n\nDec 17, 2026\n\n\nRomain François\n\n\n\n\n\n\n\n\n\n\n\n\nFinding your rhythm with R\n\n\n\nR\n\npackage\n\nrhythm\n\nggplot2\n\n\n\n\nrhythm is a new R package that draws when things happened. A day, a week and a month of my own activity.\n\n\n\n\n\n\nDec 14, 2026\n\n\nRomain François\n\n\n\n\n\n\n\n\n\n\n\n\nWelcome to the team, René\n\n\n\ntada\n\nopen source\n\nsoftware engineering\n\n\n\n\nMeet tada.science’s independent AI reviewer, and what they got up to on their very first day.\n\n\n\n\n\n\nDec 11, 2026\n\n\nRomain François\n\n\n\n\n\n\n\n\n\n\n\n\nFebruary 2024\n\n\n\nwrapup\n\n\n\n\n📆 february 2024 tada⬢ science wrap up 🎉\n\n\n\n\n\n\nMar 2, 2024\n\n\nRomain François\n\n\n\n\n\n\n\n\n\n\n\n\n🔗 link\n\n\n\nR\n\npackage\n\nlink\n\n\n\n\nlink is a simple R 📦 that makes it easier to include links to packages pkgdown pages\n\n\n\n\n\n\nFeb 26, 2024\n\n\nRomain François\n\n\n\n\n\n\n\n\n\n\n\n\n🥩 raw strings 🧶\n\n\n\nR\n\nstring\n\nfacepalm\n\n\n\n\n\n\n\n\n\n\n\nFeb 17, 2024\n\n\nRomain François\n\n\n\n\n\n\n\n\n\n\n\n\n🧢 httr2::req_perform_stream(round = ) ⚾️\n\n\n\npackage\n\nhttr2\n\nR\n\nemoji\n\n\n\n\n\n\n\n\n\n\n\nFeb 15, 2024\n\n\nRomain François\n\n\n\n\n\n\n\n\n\n\n\n\n🌹 Spread the 💜 for R 📦 with valentine::roses()\n\n\n\npackage\n\nvalentine\n\npoetry\n\nai\n\nlove\n\n\n\n\nvalentine is a small R packages that uses ChatGPT via the openai package to generate roses are red … poetry about R packages.\n\n\n\n\n\n\nFeb 14, 2024\n\n\nRomain François\n\n\n\n\n\n\n\n\n\n\n\n\n📦 react\n\n\n\npackage\n\nreact\n\nshiny\n\n\n\n\nreact is a tiny package that intends to help with shiny reactivity\n\n\n\n\n\n\nFeb 9, 2024\n\n\nRomain François\n\n\n\n\n\n\n\n\n\n\n\n\nsnitch\n\n\n\nR\n\nsnitch\n\n\n\n\nThe experimental snitch 📦 spies on functions and packages. The name and logo are inspired from the Harry Potter world.\n\n\n\n\n\n\nFeb 4, 2024\n\n\nRomain François\n\n\n\n\n\n\n\n\n\n\n\n\ntada::verse() poetry\n\n\n\nR\n\nai\n\npoetry\n\ntada\n\n\n\n\nThe tada::verse() function writes poetry️ 🦋 about your R package 📦.\n\n\n\n\n\n\nFeb 2, 2024\n\n\nRomain François\n\n\n\n\n\n\n\n\n\n\n\n\nJanuary 2024\n\n\n\nwrapup\n\n\n\n\n📆 wrapping up january 2024 at tada⬢science, this was a busy month 🎉\n\n\n\n\n\n\nJan 31, 2024\n\n\nRomain François\n\n\n\n\n\n\n\n\n\n\n\n\nWelcome to the tada⬢verse\n\n\n\ntada\n\npackage\n\nR\n\n\n\n\nThe tada⬢verse is a collection of 1 opinionated package for tada⬢science. Developed by the tada⬢science team of 😷 1, the tada⬢verse is built to flip and spin data 📊 into tada 🎉.\n\n\n\n\n\n\nJan 29, 2024\n\n\nRomain François\n\n\n\n\n\nNo matching items"
   }
 ]

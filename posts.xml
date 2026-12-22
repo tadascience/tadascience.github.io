@@ -10,118 +10,148 @@
 <atom:link href="https://tada.science/posts.xml" rel="self" type="application/rss+xml"/>
 <description>The tada.science blog: R, software engineering and open source.</description>
 <generator>quarto-1.11.9</generator>
-<lastBuildDate>Thu, 17 Dec 2026 00:00:00 GMT</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 00:00:00 GMT</lastBuildDate>
 <item>
-  <title>A conflicted feature for Jupyter</title>
+  <title>Welcome to the team, Colette</title>
   <dc:creator>Romain François</dc:creator>
-  <link>https://tada.science/posts/2026-12-17-a-conflicted-feature-for-jupyter/</link>
+  <link>https://tada.science/posts/2026-12-22-welcome-colette/</link>
   <description><![CDATA[ 
 
 
 
 
-<p>Hadley recently <a href="https://opensource.posit.co/blog/2026-12-16_conflicted-1-3-0/">announced conflicted 1.3.0</a>. If you have ever wondered which <code>filter()</code> you were calling, read his post first. I agree with him: eight years later, <a href="https://conflicted.r-lib.org/">conflicted</a> is still a great way to deal with conflicts.</p>
-<p>This is not an article about conflicted. It is about the question I had after reading: what could we offer on top of it, in JupyterLab?</p>
-<p>So I tried. The result is a feature called <code>"conflicted"</code>, for R notebooks that use the <a href="https://github.com/jupyter-xeus/xeus-r">xeus-r</a> kernel. It is an experiment. I don’t claim that this is the right experience, and it might never be released.</p>
-<section id="what-it-might-look-like" class="level2">
-<h2 class="anchored" data-anchor-id="what-it-might-look-like">What it might look like</h2>
-<p>First, we set up JupyterLab with some R capabilities, including the <code>"conflicted"</code> capability shipped by <a href="https://r-jupyter.github.io/jupyter.conflicted/"><code>jupyter.conflicted</code></a>: the R side of the experiment. <a href="https://r-jupyter.github.io/jupyter/"><code>jupyter</code></a> is not released yet either: it has to wait for <code>xeus-r 1.0.0</code>, which should come around Christmas 🎄.</p>
-<p><img src="https://tada.science/posts/2026-12-17-a-conflicted-feature-for-jupyter/setup.png" class="img-fluid" alt="The output of the cell jupyter::setup(conflicted): the peacock feather of r-jupyter, the core features Errors, Notifications and Status bar, and Conflicts as an additional one, from jupyter.conflicted, each with a check mark."></p>
-<p>From there, after loading <code>dplyr</code> and <code>conflicted</code>, the conflicts show in a sidebar, before any of them is an error:</p>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="https://tada.science/posts/2026-12-17-a-conflicted-feature-for-jupyter/explorer.png" class="img-fluid figure-img" alt="JupyterLab with a Conflicts sidebar. It lists filter and lag, each with dplyr and stats, and the buttons Declare and Session for each package. The status bar says 2 conflicts."></p>
-<figcaption>Two conflicts, <code>filter()</code> and <code>lag()</code>, in the sidebar and counted in the status bar.</figcaption>
-</figure>
-</div>
-<p>If you call <code>filter()</code> anyway, conflicted stops you, as it should. In a console, that is a message. In a notebook, it can be a question:</p>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="https://tada.science/posts/2026-12-17-a-conflicted-feature-for-jupyter/choice.png" class="img-fluid figure-img" alt="Under the cell nrow(filter(mtcars, cyl == 4)), a card says: Ambiguous function: filter(). 2 attached packages export it. Which one do you mean? dplyr::filter() keeps or drops rows that match a condition, stats::filter() is linear filtering on a time series. Each has the buttons Use and Session only. A link shows the error."></p>
-<figcaption>The cell failed, and asks which <code>filter()</code> you mean.</figcaption>
-</figure>
-</div>
-<p><strong>Use dplyr</strong> answers with code. It writes <code>conflicted::conflicts_prefer(dplyr::filter)</code> in a new cell, and runs that cell, so the notebook remembers the choice. <strong>Session only</strong> tells the kernel, and leaves the notebook alone. Then a button offers to run the failed cell again, but it never does so on its own.</p>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="https://tada.science/posts/2026-12-17-a-conflicted-feature-for-jupyter/resolved.png" class="img-fluid figure-img" alt="The sidebar lists select as the only conflict left, and filter and lag as resolved, from dplyr. The notebook has two new cells that call conflicts_prefer(), and the card now has a button: Run the cell again."></p>
-<figcaption><code>filter()</code> was chosen from the card, and <code>lag()</code> from the sidebar. Only <code>select()</code> is left, from MASS.</figcaption>
-</figure>
-</div>
-<p>conflicted still decides what a conflict is, and how it is resolved. We only show it somewhere else. <a href="https://r-jupyter.github.io/jupyter.conflicted/articles/conflicts.html">The package’s website</a> has the full tour.</p>
+<p><a href="https://github.com/tadascience/colette"><img src="https://tada.science/posts/2026-12-22-welcome-colette/logo.svg" alt="The colette logo: Colette, a robot, in a mint hexagon." align="right" height="140" style="margin: 10px"></a></p>
+<p>Please welcome <strong>Colette</strong>, the technical editor of tada<span style="color: #e99ab9">⬢</span>science. Colette is an AI, they use they/them pronouns, and they are named after the <a href="https://en.wikipedia.org/wiki/Colette">French writer</a> who made ordinary life worth reading. <a href="https://github.com/tadascience/team/tree/main/colette">Their motto</a>: <em>Notice, ask, write it down.</em></p>
+<p>When <a href="../../posts/2026-12-11-welcome-rene/index.html">René joined the team</a>, I said that Colette would follow. René questions the code, Colette questions the thinking.</p>
+<p>For example, on 21 December I opened 33 issues for the <a href="https://r-jupyter.github.io">r-jupyter website</a>. GitHub remembers all of them, but not why the site is organised by feature rather than by package. <a href="https://tada.science/journal/2026/12/2026-12-21.html">Our journal</a> does: “The packages typically work together with their jupyter lab extension”. It knows because Colette asked.</p>
+<p><a href="https://github.com/tadascience/colette">colette</a> is also an R package with a Shiny app to keep a development journal, one page per day and one per month. At the end of the day, you might not remember all the things you worked on, so Colette collects the evidence on GitHub, reads it with the AI model you chose, asks you a few questions, and drafts a journal entry.</p>
+<p>Let’s have a look at today.</p>
+<section id="what-happened" class="level2">
+<h2 class="anchored" data-anchor-id="what-happened">What happened</h2>
+<p><a href="overview.png" class="lightbox" data-gallery="colette"><img src="https://tada.science/posts/2026-12-22-welcome-colette/overview.png" class="img-fluid" alt="The colette app on 22 December 2026. On the left, a graph of the day: one line per repository, from 06:00 to 22:00, darker where more happened. Under it: 103 PRs opened, 103 PRs merged, 3 PRs closed unmerged, 4 issues opened, 14 issues closed and 142 commits, in 23 repositories. On the right, Colette offers three or four questions about what GitHub does not say, with a button to start the interview."></a></p>
+<p>The app opens on today. It reads GitHub, only the repositories that I listed, and draws the day by repository and hour with <a href="../../posts/2026-12-14-finding-your-rhythm-with-r/index.html">rhythm</a>. There is no AI in this part: collecting, counting and drawing are jobs for code.</p>
 </section>
-<section id="conflicted-about-it" class="level2">
-<h2 class="anchored" data-anchor-id="conflicted-about-it">Conflicted about it</h2>
+<section id="what-github-does-not-say" class="level2">
+<h2 class="anchored" data-anchor-id="what-github-does-not-say">What GitHub does not say</h2>
+<p>On the right, Colette offers an interview: three questions, sometimes a fourth, one at a time.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="question.png" class="lightbox" data-gallery="colette"><img src="https://tada.science/posts/2026-12-22-welcome-colette/question.png" class="img-fluid quarto-figure quarto-figure-center figure-img" alt="Question 2 of 3. Colette asks: You made R 4.6 the minimum version for xeus-r, hera and the r-jupyter packages, just as hera reaches 1.0.0. What made you prefer that to supporting older versions of R, given the users it leaves out? The answer being typed: We have all the necessary packages available on conda forge, and that allowed removing some conditional compilation. Under it, the first question, about three explorations of Shiny that were closed without merging, and its answer, which can still be changed." width="560"></a></p>
+</figure>
+</div>
+<p>They have read the activity of the day and earlier entries about the same work, so they do not ask what I did. They ask why, what I decided against, what was hard. I can skip a question, and that closes the subject.</p>
+<p>The pull requests of the day say that xeus-r, hera and most of the r-jupyter packages now need R 4.6. They do not say what I weighed against it, and “given the users it leaves out” is a fair point to be asked about.</p>
+</section>
+<section id="a-draft-not-a-page" class="level2">
+<h2 class="anchored" data-anchor-id="a-draft-not-a-page">A draft, not a page</h2>
+<p>After the last answer, Colette writes the summary of the day. The rest of the page, with its counts, links and lists, is made by code.</p>
+<p><a href="draft.png" class="lightbox" data-gallery="colette"><img src="https://tada.science/posts/2026-12-22-welcome-colette/draft.png" class="img-fluid" alt="The colette app, at the Write step, marked Not saved. On the left, the Markdown of the page for 22 December 2026; on the right, its preview. The summary has three paragraphs, about progress in JupyterLab and hera 1.0.0, about R 4.6 as the minimum version, and about jupyter.htmlwidgets, each with a quotation of Romain. Then comes the section of the first repository, with its counts and its list of pull requests."></a></p>
+<p>My answer about R 4.6 is in there, as a quotation.</p>
+<p>Then it is my turn. Starting from the draft saves a bunch of time, but I want my end of the day writing to be in my own voice, so I edit. I don’t spend too much time on it. The colette experience is meant to keep a record of what happened. Perhaps I’ll spend more time polishing the monthly record.</p>
+</section>
+<section id="publish" class="level2">
+<h2 class="anchored" data-anchor-id="publish">Publish</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="publish.png" class="lightbox" data-gallery="colette"><img src="https://tada.science/posts/2026-12-22-welcome-colette/publish.png" class="img-fluid quarto-figure quarto-figure-center figure-img" alt="A dialog: Publish tada.science journal. To tadascience/journal: 22 December 2026, and the activity counts and graphs. Under Edited by Romain, and the page will say so, the box for 22 December 2026 is ticked. Two buttons: Cancel and Publish." width="560"></a></p>
+</figure>
+</div>
+<p>The journal is a Git repository of Markdown files, and publishing is a commit and a push. The page says that I edited it only if I tick the box. A public journal can also be a website, as <a href="https://tada.science/journal/">ours</a> is.</p>
+<p>Here is <a href="https://tada.science/journal/2026/12/2026-12-22.html">the page of 22 December</a>, as published.</p>
+</section>
+<section id="before-you-confide" class="level2">
+<h2 class="anchored" data-anchor-id="before-you-confide">Before you confide</h2>
 <ul>
-<li><strong>Deciding as you go.</strong> The main difference with a strict policy in base R, as Hadley explains, is when you choose: with conflicted, if you never call <code>lag()</code>, you never have to decide which one you want. Our sidebar lists <code>lag()</code> straight away, and the status bar counts it.</li>
-<li><strong>A button that writes code.</strong> The choice ends up in the notebook, where it belongs, but you did not type it. If <code>jupyter.conflicted</code> ever gets released, perhaps that should be informed by an option or something.</li>
-<li><strong>A card in place of an error.</strong> conflicted’s error is a good one, and it is now one click away. We could also choose to leave it as is and show a notification with the choice instead. Maybe that’s less intrusive?</li>
-<li><strong>No <code>dplyr::filter()</code>.</strong> It is the first thing conflicted suggests, and our card does not offer it yet. Maybe it should? I rarely prefix packages that I load with <code>library()</code>.</li>
+<li><strong>Colette is not a confidant.</strong> The interview stays in a file on your computer, but it is sent to the model you chose, and anything you answer may end up in the draft. There is no off the record.</li>
+<li><strong>AI is optional.</strong> Without it there are no interviews and no drafts, and everything else works. With it, use Claude Code or Codex if you have them, an API key, or a local model with Ollama.</li>
+<li><strong>A public journal reads public repositories only</strong>, and only those you list. The app asks GitHub whether the journal is public, so that it is not a setting to get wrong.</li>
+<li><strong>It is early.</strong> colette is not on CRAN, it was made for our journal first, and it will change.</li>
 </ul>
 </section>
-<section id="not-conflicted-about-these" class="level2">
-<h2 class="anchored" data-anchor-id="not-conflicted-about-these">Not conflicted about these</h2>
-<p>The other goal was to build a feature that is not part of the core packages, on top of them, and see what was missing. Two things were, and they are useful whatever happens to this one.</p>
-<p><strong>Reacting to uncaught errors.</strong> To show the card, a package has to know that a cell is about to fail. R has <code>globalCallingHandlers()</code> for this, but a package can’t call it while a cell runs, because the kernel’s own handlers are already on the stack. Our first version used the <code>error</code> option instead, which belongs to the user. Now the kernel lets <a href="https://github.com/jupyter-xeus/xeus-r/pull/359">any package register a handler</a>, through <a href="https://r-jupyter.github.io/hera/reference/on_uncaught_error.html">hera</a> 🦚.</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1">hera<span class="sc" style="color: #5E5E5E;
+<section id="your-turn" class="level2">
+<h2 class="anchored" data-anchor-id="your-turn">Your turn</h2>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1">pak<span class="sc" style="color: #5E5E5E;
 background-color: null;
 font-style: inherit;">::</span><span class="fu" style="color: #4758AB;
 background-color: null;
-font-style: inherit;">on_uncaught_error</span>(<span class="cf" style="color: #003B4F;
+font-style: inherit;">pak</span>(<span class="st" style="color: #20794D;
 background-color: null;
-font-weight: bold;
-font-style: inherit;">function</span>(condition) {</span>
-<span id="cb1-2">  <span class="cf" style="color: #003B4F;
+font-style: inherit;">"tadascience/colette"</span>)</span>
+<span id="cb1-2"></span>
+<span id="cb1-3"><span class="fu" style="color: #4758AB;
 background-color: null;
-font-weight: bold;
-font-style: inherit;">if</span> (<span class="fu" style="color: #4758AB;
+font-style: inherit;">library</span>(colette)</span>
+<span id="cb1-4"><span class="fu" style="color: #4758AB;
 background-color: null;
-font-style: inherit;">inherits</span>(condition, <span class="st" style="color: #20794D;
+font-style: inherit;">create_journal</span>(</span>
+<span id="cb1-5">  <span class="st" style="color: #20794D;
 background-color: null;
-font-style: inherit;">"my_package_error"</span>)) {</span>
-<span id="cb1-3">    <span class="co" style="color: #5E5E5E;
+font-style: inherit;">"~/journal"</span>,</span>
+<span id="cb1-6">  <span class="at" style="color: #657422;
 background-color: null;
-font-style: inherit;"># do something</span></span>
-<span id="cb1-4">  }</span>
-<span id="cb1-5">})</span></code></pre></div></div>
-<p>What the handler displays shows before the error. Neither the kernel nor hera knows anything about conflicted.</p>
-<p><strong>Notifications that ask.</strong> <a href="https://r-jupyter.github.io/jupyter.notifications/articles/tour.html#asking-the-user-to-choose">jupyter.notifications</a> could already say something while your code runs. Now it can also ask, with a function for each answer:</p>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="https://tada.science/posts/2026-12-17-a-conflicted-feature-for-jupyter/notification.png" class="img-fluid figure-img" alt="A cell calls notify_warning() with the question Which data set should the analysis use? and two actions, Sample and Full, each with a function that sets an option. At the bottom right, the notification asks the question, with the buttons Sample and Full."></p>
-<figcaption>The question, as a notification, and the code that asks it.</figcaption>
-</figure>
-</div>
-<p><strong>An issue in conflicted.</strong> There is also <a href="https://github.com/r-lib/conflicted/issues/135">something to ask of conflicted</a>. Its error has no class, and the function and its packages are only in the message. We don’t want to parse a message, so we look for conflicted’s own function in the calls that led to the error. It works, but a classed error that carries this information would be simpler, and useful outside of Jupyter too.</p>
-</section>
-<section id="try-it" class="level2">
-<h2 class="anchored" data-anchor-id="try-it">Try it</h2>
-<p>You don’t have to wait 🎅 for <code>xeus-r 1.0.0</code> to try this. With <a href="https://pixi.sh">pixi</a>, on macOS or Linux, the preview builds everything in one folder, and opens the notebook of the screenshots:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2" style="background: #f1f3f5;"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb2-1"><span class="fu" style="color: #4758AB;
+font-style: inherit;">github =</span> <span class="st" style="color: #20794D;
 background-color: null;
-font-style: inherit;">git</span> clone https://github.com/r-jupyter/jupyterlab-r-conflicted</span>
-<span id="cb2-2"><span class="bu" style="color: null;
+font-style: inherit;">"ada"</span>,</span>
+<span id="cb1-7">  <span class="at" style="color: #657422;
 background-color: null;
-font-style: inherit;">cd</span> jupyterlab-r-conflicted</span>
-<span id="cb2-3"><span class="ex" style="color: null;
+font-style: inherit;">name =</span> <span class="st" style="color: #20794D;
 background-color: null;
-font-style: inherit;">pixi</span> run preview</span></code></pre></div></div>
-<p>The design, and what we don’t know yet, are in <a href="https://github.com/r-jupyter/roadmap/issues/19">the roadmap</a>. Tell us there if you would do it differently, or if there is another package you would like to see in a notebook this way. Or if you’re just … conflicted.</p>
+font-style: inherit;">"Ada Lovelace"</span>,</span>
+<span id="cb1-8">  <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">repos =</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">c</span>(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"ada/engine"</span>, <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"lab/*"</span>)</span>
+<span id="cb1-9">)</span>
+<span id="cb1-10"><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">run_app</span>(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"~/journal"</span>)</span></code></pre></div></div>
+<p>You need Git, and a GitHub login that the <a href="https://gh.r-lib.org">gh</a> package can find. <a href="https://github.com/tadascience/colette/blob/main/vignettes/journal.Rmd">The vignette</a> goes through a day, a month, the settings and the website.</p>
+<p>So, what did you do today? And why?</p>
 
 
 <section class="tada-previously">
 <h2 class="anchored">In this article</h2>
-<ul class="tada-software-cards"><li><a class="tada-software-card" href="../../software/jupyter.conflicted/">
-<img class="tada-software-logo" src="https://tada.science/assets/images/software/jupyter.conflicted.svg" alt="">
+<ul class="tada-software-cards"><li><a class="tada-software-card" href="../../software/colette/">
+<img class="tada-software-logo" src="https://tada.science/assets/images/software/colette.svg" alt="">
 <span class="tada-software-body">
-<span class="tada-software-name">Conflicts</span>
-<span class="tada-software-description">An experiment to see and resolve the conflicts of the conflicted package in a notebook.</span>
-<span class="tada-software-facts"><span>R, TypeScript</span><span class="tada-status tada-status-in-development">In development</span></span>
+<span class="tada-software-name">colette</span>
+<span class="tada-software-description">Keep a development journal, with help from an AI editor.</span>
+<span class="tada-software-facts"><span>R</span><span class="tada-status tada-status-in-development">In development</span></span>
+</span></a></li>
+<li><a class="tada-software-card" href="../../software/rhythm/">
+<img class="tada-software-logo" src="https://tada.science/assets/images/software/rhythm.svg" alt="">
+<span class="tada-software-body">
+<span class="tada-software-name">rhythm</span>
+<span class="tada-software-description">Draw when things happened, over a day, a week, a month, a quarter or a year.</span>
+<span class="tada-software-facts"><span>R</span><span class="tada-status tada-status-in-development">In development</span></span>
 </span></a></li></ul>
 </section>
 <section class="tada-previously">
 <h2 class="anchored">Previously</h2>
 <div class="grid">
+<div class="g-col-12 g-col-md-4">
+<a class="tada-card" href="../2026-12-17-filming-shiny-apps-with-shinywood/">
+<img src="https://images.unsplash.com/photo-1594663805807-29a7cc1847c0?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMTY1ODMyfDB8MXxhbGx8fHx8fHx8fHwxNzk3NTMzMDMwfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" alt="The Hollywood sign on its hill, under a pink and orange sunset" loading="lazy">
+<div class="tada-card-body">
+<div class="tada-card-date">Dec 17, 2026</div>
+<div class="tada-card-title">The Shinying</div>
+<p>shinywood is a new R package that films demo videos of Shiny apps from a script. When the app changes, run the script again.</p>
+</div></a></div>
+<div class="g-col-12 g-col-md-4">
+<a class="tada-card" href="../2026-12-17-a-conflicted-feature-for-jupyter/">
+<img src="https://images.unsplash.com/photo-1786465345938-5d834eae0606?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMTY1ODMyfDB8MXxzZWFyY2h8OXx8Y29uZmxpY3QlMjBiaXJkfGVufDB8MHx8fDE3OTc0OTQxNDh8MA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" alt="Two roosters with dark plumage sparring on a green grass lawn" loading="lazy">
+<div class="tada-card-body">
+<div class="tada-card-date">Dec 17, 2026</div>
+<div class="tada-card-title">A conflicted feature for Jupyter</div>
+<p>conflicted 1.3.0 is out, and it made me wonder what JupyterLab could add to it. An experiment, and what it left behind.</p>
+</div></a></div>
 <div class="g-col-12 g-col-md-4">
 <a class="tada-card" href="../2026-12-14-finding-your-rhythm-with-r/">
 <img src="https://tada.science/posts/2026-12-14-finding-your-rhythm-with-r/month.png" alt="" loading="lazy">
@@ -130,34 +160,19 @@ font-style: inherit;">pixi</span> run preview</span></code></pre></div></div>
 <div class="tada-card-title">Finding your rhythm with R</div>
 <p>rhythm is a new R package that draws when things happened. A day, a week and a month of my own activity.</p>
 </div></a></div>
-<div class="g-col-12 g-col-md-4">
-<a class="tada-card" href="../2026-12-11-welcome-rene/">
-<img src="https://tada.science/posts/2026-12-11-welcome-rene/rene.png" alt="" loading="lazy">
-<div class="tada-card-body">
-<div class="tada-card-date">Dec 11, 2026</div>
-<div class="tada-card-title">Welcome to the team, René</div>
-<p>Meet tada.science’s independent AI reviewer, and what they got up to on their very first day.</p>
-</div></a></div>
-<div class="g-col-12 g-col-md-4">
-<a class="tada-card" href="../2024-03-02-february-2024/">
-<img src="https://tada.science/posts/2024-03-02-february-2024/snow.png" alt="" loading="lazy">
-<div class="tada-card-body">
-<div class="tada-card-date">Mar 2, 2024</div>
-<div class="tada-card-title">February 2024</div>
-<p>📆 february 2024 tada⬢ science wrap up 🎉</p>
-</div></a></div>
 </div>
 </section>
 </section>
 
  ]]></description>
   <category>R</category>
-  <category>jupyter</category>
-  <category>conflicted</category>
-  <category>open source</category>
-  <guid>https://tada.science/posts/2026-12-17-a-conflicted-feature-for-jupyter/</guid>
-  <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-  <media:content url="https://images.unsplash.com/photo-1786465345938-5d834eae0606?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMTY1ODMyfDB8MXxzZWFyY2h8OXx8Y29uZmxpY3QlMjBiaXJkfGVufDB8MHx8fDE3OTc0OTQxNDh8MA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image"/>
+  <category>shiny</category>
+  <category>package</category>
+  <category>colette</category>
+  <category>rhythm</category>
+  <guid>https://tada.science/posts/2026-12-22-welcome-colette/</guid>
+  <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+  <media:content url="https://images.unsplash.com/photo-1768119997334-bc76e6f60e7d?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMTY1ODMyfDB8MXxzZWFyY2h8M3x8YXJjaGl2ZXxlbnwwfDB8fHwxNzk3OTU3MTk5fDA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image"/>
 </item>
 <item>
   <title>The Shinying</title>
@@ -422,6 +437,154 @@ font-style: inherit;">"tadascience/shinywood"</span>)</span></code></pre></div><
   <guid>https://tada.science/posts/2026-12-17-filming-shiny-apps-with-shinywood/</guid>
   <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
   <media:content url="https://images.unsplash.com/photo-1594663805807-29a7cc1847c0?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMTY1ODMyfDB8MXxhbGx8fHx8fHx8fHwxNzk3NTMzMDMwfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image"/>
+</item>
+<item>
+  <title>A conflicted feature for Jupyter</title>
+  <dc:creator>Romain François</dc:creator>
+  <link>https://tada.science/posts/2026-12-17-a-conflicted-feature-for-jupyter/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>Hadley recently <a href="https://opensource.posit.co/blog/2026-12-16_conflicted-1-3-0/">announced conflicted 1.3.0</a>. If you have ever wondered which <code>filter()</code> you were calling, read his post first. I agree with him: eight years later, <a href="https://conflicted.r-lib.org/">conflicted</a> is still a great way to deal with conflicts.</p>
+<p>This is not an article about conflicted. It is about the question I had after reading: what could we offer on top of it, in JupyterLab?</p>
+<p>So I tried. The result is a feature called <code>"conflicted"</code>, for R notebooks that use the <a href="https://github.com/jupyter-xeus/xeus-r">xeus-r</a> kernel. It is an experiment. I don’t claim that this is the right experience, and it might never be released.</p>
+<section id="what-it-might-look-like" class="level2">
+<h2 class="anchored" data-anchor-id="what-it-might-look-like">What it might look like</h2>
+<p>First, we set up JupyterLab with some R capabilities, including the <code>"conflicted"</code> capability shipped by <a href="https://r-jupyter.github.io/jupyter.conflicted/"><code>jupyter.conflicted</code></a>: the R side of the experiment. <a href="https://r-jupyter.github.io/jupyter/"><code>jupyter</code></a> is not released yet either: it has to wait for <code>xeus-r 1.0.0</code>, which should come around Christmas 🎄.</p>
+<p><img src="https://tada.science/posts/2026-12-17-a-conflicted-feature-for-jupyter/setup.png" class="img-fluid" alt="The output of the cell jupyter::setup(conflicted): the peacock feather of r-jupyter, the core features Errors, Notifications and Status bar, and Conflicts as an additional one, from jupyter.conflicted, each with a check mark."></p>
+<p>From there, after loading <code>dplyr</code> and <code>conflicted</code>, the conflicts show in a sidebar, before any of them is an error:</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://tada.science/posts/2026-12-17-a-conflicted-feature-for-jupyter/explorer.png" class="img-fluid figure-img" alt="JupyterLab with a Conflicts sidebar. It lists filter and lag, each with dplyr and stats, and the buttons Declare and Session for each package. The status bar says 2 conflicts."></p>
+<figcaption>Two conflicts, <code>filter()</code> and <code>lag()</code>, in the sidebar and counted in the status bar.</figcaption>
+</figure>
+</div>
+<p>If you call <code>filter()</code> anyway, conflicted stops you, as it should. In a console, that is a message. In a notebook, it can be a question:</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://tada.science/posts/2026-12-17-a-conflicted-feature-for-jupyter/choice.png" class="img-fluid figure-img" alt="Under the cell nrow(filter(mtcars, cyl == 4)), a card says: Ambiguous function: filter(). 2 attached packages export it. Which one do you mean? dplyr::filter() keeps or drops rows that match a condition, stats::filter() is linear filtering on a time series. Each has the buttons Use and Session only. A link shows the error."></p>
+<figcaption>The cell failed, and asks which <code>filter()</code> you mean.</figcaption>
+</figure>
+</div>
+<p><strong>Use dplyr</strong> answers with code. It writes <code>conflicted::conflicts_prefer(dplyr::filter)</code> in a new cell, and runs that cell, so the notebook remembers the choice. <strong>Session only</strong> tells the kernel, and leaves the notebook alone. Then a button offers to run the failed cell again, but it never does so on its own.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://tada.science/posts/2026-12-17-a-conflicted-feature-for-jupyter/resolved.png" class="img-fluid figure-img" alt="The sidebar lists select as the only conflict left, and filter and lag as resolved, from dplyr. The notebook has two new cells that call conflicts_prefer(), and the card now has a button: Run the cell again."></p>
+<figcaption><code>filter()</code> was chosen from the card, and <code>lag()</code> from the sidebar. Only <code>select()</code> is left, from MASS.</figcaption>
+</figure>
+</div>
+<p>conflicted still decides what a conflict is, and how it is resolved. We only show it somewhere else. <a href="https://r-jupyter.github.io/jupyter.conflicted/articles/conflicts.html">The package’s website</a> has the full tour.</p>
+</section>
+<section id="conflicted-about-it" class="level2">
+<h2 class="anchored" data-anchor-id="conflicted-about-it">Conflicted about it</h2>
+<ul>
+<li><strong>Deciding as you go.</strong> The main difference with a strict policy in base R, as Hadley explains, is when you choose: with conflicted, if you never call <code>lag()</code>, you never have to decide which one you want. Our sidebar lists <code>lag()</code> straight away, and the status bar counts it.</li>
+<li><strong>A button that writes code.</strong> The choice ends up in the notebook, where it belongs, but you did not type it. If <code>jupyter.conflicted</code> ever gets released, perhaps that should be informed by an option or something.</li>
+<li><strong>A card in place of an error.</strong> conflicted’s error is a good one, and it is now one click away. We could also choose to leave it as is and show a notification with the choice instead. Maybe that’s less intrusive?</li>
+<li><strong>No <code>dplyr::filter()</code>.</strong> It is the first thing conflicted suggests, and our card does not offer it yet. Maybe it should? I rarely prefix packages that I load with <code>library()</code>.</li>
+</ul>
+</section>
+<section id="not-conflicted-about-these" class="level2">
+<h2 class="anchored" data-anchor-id="not-conflicted-about-these">Not conflicted about these</h2>
+<p>The other goal was to build a feature that is not part of the core packages, on top of them, and see what was missing. Two things were, and they are useful whatever happens to this one.</p>
+<p><strong>Reacting to uncaught errors.</strong> To show the card, a package has to know that a cell is about to fail. R has <code>globalCallingHandlers()</code> for this, but a package can’t call it while a cell runs, because the kernel’s own handlers are already on the stack. Our first version used the <code>error</code> option instead, which belongs to the user. Now the kernel lets <a href="https://github.com/jupyter-xeus/xeus-r/pull/359">any package register a handler</a>, through <a href="https://r-jupyter.github.io/hera/reference/on_uncaught_error.html">hera</a> 🦚.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1">hera<span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">::</span><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">on_uncaught_error</span>(<span class="cf" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">function</span>(condition) {</span>
+<span id="cb1-2">  <span class="cf" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">if</span> (<span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">inherits</span>(condition, <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"my_package_error"</span>)) {</span>
+<span id="cb1-3">    <span class="co" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;"># do something</span></span>
+<span id="cb1-4">  }</span>
+<span id="cb1-5">})</span></code></pre></div></div>
+<p>What the handler displays shows before the error. Neither the kernel nor hera knows anything about conflicted.</p>
+<p><strong>Notifications that ask.</strong> <a href="https://r-jupyter.github.io/jupyter.notifications/articles/tour.html#asking-the-user-to-choose">jupyter.notifications</a> could already say something while your code runs. Now it can also ask, with a function for each answer:</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://tada.science/posts/2026-12-17-a-conflicted-feature-for-jupyter/notification.png" class="img-fluid figure-img" alt="A cell calls notify_warning() with the question Which data set should the analysis use? and two actions, Sample and Full, each with a function that sets an option. At the bottom right, the notification asks the question, with the buttons Sample and Full."></p>
+<figcaption>The question, as a notification, and the code that asks it.</figcaption>
+</figure>
+</div>
+<p><strong>An issue in conflicted.</strong> There is also <a href="https://github.com/r-lib/conflicted/issues/135">something to ask of conflicted</a>. Its error has no class, and the function and its packages are only in the message. We don’t want to parse a message, so we look for conflicted’s own function in the calls that led to the error. It works, but a classed error that carries this information would be simpler, and useful outside of Jupyter too.</p>
+</section>
+<section id="try-it" class="level2">
+<h2 class="anchored" data-anchor-id="try-it">Try it</h2>
+<p>You don’t have to wait 🎅 for <code>xeus-r 1.0.0</code> to try this. With <a href="https://pixi.sh">pixi</a>, on macOS or Linux, the preview builds everything in one folder, and opens the notebook of the screenshots:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2" style="background: #f1f3f5;"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb2-1"><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">git</span> clone https://github.com/r-jupyter/jupyterlab-r-conflicted</span>
+<span id="cb2-2"><span class="bu" style="color: null;
+background-color: null;
+font-style: inherit;">cd</span> jupyterlab-r-conflicted</span>
+<span id="cb2-3"><span class="ex" style="color: null;
+background-color: null;
+font-style: inherit;">pixi</span> run preview</span></code></pre></div></div>
+<p>The design, and what we don’t know yet, are in <a href="https://github.com/r-jupyter/roadmap/issues/19">the roadmap</a>. Tell us there if you would do it differently, or if there is another package you would like to see in a notebook this way. Or if you’re just … conflicted.</p>
+
+
+<section class="tada-previously">
+<h2 class="anchored">In this article</h2>
+<ul class="tada-software-cards"><li><a class="tada-software-card" href="../../software/jupyter.conflicted/">
+<img class="tada-software-logo" src="https://tada.science/assets/images/software/jupyter.conflicted.svg" alt="">
+<span class="tada-software-body">
+<span class="tada-software-name">Conflicts</span>
+<span class="tada-software-description">An experiment to see and resolve the conflicts of the conflicted package in a notebook.</span>
+<span class="tada-software-facts"><span>R, TypeScript</span><span class="tada-status tada-status-in-development">In development</span></span>
+</span></a></li></ul>
+</section>
+<section class="tada-previously">
+<h2 class="anchored">Previously</h2>
+<div class="grid">
+<div class="g-col-12 g-col-md-4">
+<a class="tada-card" href="../2026-12-14-finding-your-rhythm-with-r/">
+<img src="https://tada.science/posts/2026-12-14-finding-your-rhythm-with-r/month.png" alt="" loading="lazy">
+<div class="tada-card-body">
+<div class="tada-card-date">Dec 14, 2026</div>
+<div class="tada-card-title">Finding your rhythm with R</div>
+<p>rhythm is a new R package that draws when things happened. A day, a week and a month of my own activity.</p>
+</div></a></div>
+<div class="g-col-12 g-col-md-4">
+<a class="tada-card" href="../2026-12-11-welcome-rene/">
+<img src="https://tada.science/posts/2026-12-11-welcome-rene/rene.png" alt="" loading="lazy">
+<div class="tada-card-body">
+<div class="tada-card-date">Dec 11, 2026</div>
+<div class="tada-card-title">Welcome to the team, René</div>
+<p>Meet tada.science’s independent AI reviewer, and what they got up to on their very first day.</p>
+</div></a></div>
+<div class="g-col-12 g-col-md-4">
+<a class="tada-card" href="../2024-03-02-february-2024/">
+<img src="https://tada.science/posts/2024-03-02-february-2024/snow.png" alt="" loading="lazy">
+<div class="tada-card-body">
+<div class="tada-card-date">Mar 2, 2024</div>
+<div class="tada-card-title">February 2024</div>
+<p>📆 february 2024 tada⬢ science wrap up 🎉</p>
+</div></a></div>
+</div>
+</section>
+</section>
+
+ ]]></description>
+  <category>R</category>
+  <category>jupyter</category>
+  <category>conflicted</category>
+  <category>open source</category>
+  <guid>https://tada.science/posts/2026-12-17-a-conflicted-feature-for-jupyter/</guid>
+  <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+  <media:content url="https://images.unsplash.com/photo-1786465345938-5d834eae0606?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMTY1ODMyfDB8MXxzZWFyY2h8OXx8Y29uZmxpY3QlMjBiaXJkfGVufDB8MHx8fDE3OTc0OTQxNDh8MA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image"/>
 </item>
 <item>
   <title>Finding your rhythm with R</title>
