@@ -1,0 +1,41 @@
+---
+title: "tada.shi"
+description: "The headers of shi as an R package, for the LinkingTo of yours."
+software:
+  language: R, C++
+  status: In development
+  repository: tadascience/tada.shi
+  people: [Romain François]
+---
+
+tada.shi is how R packages use [shi](../shi/index.qmd), our C++20 library for
+interoperability with R. Add it to `DESCRIPTION`:
+
+```
+LinkingTo: tada.shi
+```
+
+and set `CXX_STD = CXX20` in `src/Makevars`. Then include what you need, or
+everything with `<tada/shi/all>`.
+
+It comes with a worked example,
+[shi.answer](https://github.com/tadascience/tada.shi/tree/main/inst/examples/shi.answer),
+a package of C++ functions that all return 42:
+
+```r
+devtools::install(system.file("examples", "shi.answer", package = "tada.shi"))
+library(shi.answer)
+
+api$answer_for_vector(c(40L, 2L))
+#> [1] 42
+```
+
+Say the name aloud and you get Tadashi Hamada, who builds Baymax in *Big Hero 6*.
+
+## Install
+
+```r
+pak::pak("tadascience/tada.shi")
+```
+
+It needs a C++20 toolchain. Like shi, it is early work, not released yet.

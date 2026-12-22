@@ -1,0 +1,42 @@
+---
+title: "Notifications"
+description: "Notifications in JupyterLab, sent from R while a cell runs."
+software:
+  language: R, TypeScript
+  status: In development
+  repository: [r-jupyter/jupyter.notifications, r-jupyter/jupyterlab-r-notifications]
+  documentation: https://r-jupyter.github.io/jupyter.notifications/
+  people: [Romain François]
+---
+
+Notifications from R show with JupyterLab's own, while the cell is still
+running, and leave nothing in the notebook.
+
+```r
+library(jupyter.notifications)
+
+notify("All tests pass", emoji = "🎉")
+
+n <- notify_progress("Fitting models")
+n$update(progress = 0.5)
+n$update("Models fitted", type = "success")
+```
+
+A notification can also ask you to choose, with buttons that run R functions
+between cells:
+
+```r
+notify_warning(
+  "Which filter() would you like to use?",
+  actions = list(
+    "Prefer dplyr" = function() conflicted::conflicts_prefer(dplyr::filter),
+    "Prefer stats" = function() conflicted::conflicts_prefer(stats::filter)
+  )
+)
+```
+
+## Try it
+
+jupyter.notifications is not released yet: it needs xeus-r 1.0.0, which is not out either.
+[r-jupyter/preview](https://github.com/r-jupyter/preview) installs what is
+merged so far, together, with a notebook to try it.

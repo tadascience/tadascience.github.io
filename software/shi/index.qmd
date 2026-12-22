@@ -41,7 +41,7 @@ auto scaled(doubles_view x, double k)
 
 ## Use it in a package
 
-The [tada.shi](https://github.com/tadascience/tada.shi) package distributes the
+The [tada.shi](../tada.shi/index.qmd) package distributes the
 headers. Add `LinkingTo: tada.shi` to `DESCRIPTION`, and `CXX_STD = CXX20` to
 `src/Makevars`.
 

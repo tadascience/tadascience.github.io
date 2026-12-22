@@ -2,10 +2,11 @@
 -- project (assets/software/title-block.html) and the articles about it.
 --
 -- Also used on articles, which end with cards of the software they are about.
--- An article is about a project when it has the project's category.
+-- An article is about a project when it has the project's category, or when the
+-- page of the project names it.
 --
 -- Projects are listed in software/_software.yml. Everything is read when the
--- site renders, so adding an article or a project needs no other change.
+-- site renders, so adding an article needs no other change.
 
 local str = pandoc.utils.stringify
 local path = pandoc.path
@@ -39,23 +40,26 @@ local function field(meta, name)
   return meta and meta[name] and str(meta[name]) or nil
 end
 
--- A project, from its entry in _software.yml or the front matter of its page.
--- `up` is the way from the page being rendered to the root of the site.
-local function project(entry, up)
-  local page = field(entry, "page")
-  local meta, name, description, url = entry, field(entry, "name"), field(entry, "description"), field(entry, "url")
-  if page then
-    local front = front_matter(path.join({ root, "software", page, "index.qmd" }))
-    if not front then error("software/" .. page .. "/index.qmd does not exist") end
-    meta, name, description = front.software, field(front, "title"), field(front, "description")
-    url = up .. "software/" .. page .. "/"
+-- A project, from the front matter of its page. `up` is the way from the page
+-- being rendered to the root of the site.
+local function project(name, up)
+  local front = front_matter(path.join({ root, "software", name, "index.qmd" }))
+  if not front or not front.software then
+    error("software/" .. name .. "/index.qmd does not exist, or has no software field")
   end
-  local result = { name = name, description = description, url = url, page = page }
+  local result = {
+    name = field(front, "title"),
+    description = field(front, "description"),
+    url = up .. "software/" .. name .. "/",
+    posts = {},
+    articles = front.software.articles
+  }
   for _, key in ipairs({ "language", "status", "logo", "category" }) do
-    result[key] = field(meta, key)
+    result[key] = field(front.software, key)
   end
-  for _, key in ipairs({ "name", "description", "url", "language", "status" }) do
-    if not result[key] then error("software/_software.yml: no " .. key .. " for " .. (name or "?")) end
+  for _, post in ipairs(front.software.posts or {}) do result.posts[str(post)] = true end
+  for _, key in ipairs({ "name", "description", "language", "status" }) do
+    if not result[key] then error("software/" .. name .. "/index.qmd: no " .. key) end
   end
   return result
 end
@@ -95,9 +99,11 @@ local function software_cards(items, up)
   return '<ul class="tada-software-cards">' .. table.concat(cards, "\n") .. "</ul>"
 end
 
-local function has_category(meta, category)
+-- Whether an article, by the name of its folder, is about a project.
+local function is_about(item, name, meta)
+  if item.posts[name] then return true end
   for _, value in ipairs(meta.categories or {}) do
-    if str(value) == category then return true end
+    if str(value) == item.category then return true end
   end
   return false
 end
@@ -107,17 +113,17 @@ local months = { "Jan", "Feb", "Mar", "Apr", "May", "Jun",
 
 -- The articles about a project, the latest first, as the cards of Previously
 -- (assets/article.lua).
--- `elsewhere` has those published on other sites, which say where.
-local function articles(category, elsewhere, up)
+-- Those published on other sites say where.
+local function articles(item, up)
   local posts = path.join({ root, "posts" })
   local found = {}
   for _, name in ipairs(pandoc.system.list_directory(posts)) do
     local meta = front_matter(path.join({ posts, name, "index.qmd" }))
-    if meta and meta.date and not meta.draft and category and has_category(meta, category) then
+    if meta and meta.date and not meta.draft and is_about(item, name, meta) then
       table.insert(found, { name = name, date = str(meta.date), meta = meta, href = up .. "posts/" .. name .. "/" })
     end
   end
-  for _, meta in ipairs(elsewhere or {}) do
+  for _, meta in ipairs(item.articles or {}) do
     for _, key in ipairs({ "title", "url", "source", "date" }) do
       if not meta[key] then error("An article published elsewhere has no " .. key) end
     end
@@ -164,15 +170,18 @@ end
 
 local function project_page(doc, name)
   local up = "../../"
-  local item = project({ page = pandoc.MetaString(name) }, up)
+  local item = project(name, up)
   local meta = doc.meta.software
 
   local line = { facts(item) }
-  local documentation, repository = field(meta, "documentation"), field(meta, "repository")
+  local documentation = field(meta, "documentation")
+  local repositories = meta.repository or {}
+  if pandoc.utils.type(repositories) ~= "List" then repositories = { repositories } end
   if documentation then
     table.insert(line, '<a href="' .. escape(documentation) .. '">Documentation</a>')
   end
-  if repository then
+  for _, value in ipairs(repositories) do
+    local repository = str(value)
     table.insert(line, '<a href="https://github.com/' .. escape(repository) .. '">' ..
       '<i class="bi bi-github" aria-hidden="true"></i> ' .. escape(repository) .. "</a>")
   end
@@ -183,8 +192,8 @@ local function project_page(doc, name)
       (avatar and '<img src="' .. escape(str(avatar)) .. '" alt="">' or "") ..
       escape(str(person)) .. "</span>")
   end
-  if field(meta, "contributors") == "true" and repository then
-    table.insert(people, '<a href="https://github.com/' .. escape(repository) ..
+  if field(meta, "contributors") == "true" and repositories[1] then
+    table.insert(people, '<a href="https://github.com/' .. escape(str(repositories[1])) ..
       '/graphs/contributors">contributors</a>')
   end
   if #people > 0 then
@@ -196,20 +205,18 @@ local function project_page(doc, name)
   doc.meta["software-logo"] = raw(logo(item, up))
   doc.meta["software-facts"] = raw('<div class="tada-software-facts">' .. table.concat(line, "\n") .. "</div>")
 
-  -- As written on the page: Quarto has processed doc.meta.
-  local elsewhere = front_matter(quarto.doc.input_file).software.articles
-  local list = articles(item.category, elsewhere, up)
+  local list = articles(item, up)
   if list then doc.blocks:insert(section("Articles about " .. item.name, list)) end
 end
 
-local function article(doc)
+local function article(doc, name)
   local up = "../../"
   local all = groups()
   local items = {}
   for _, group in pairs(all) do
     for _, entry in ipairs(group) do
-      local item = project(entry, up)
-      if item.category and has_category(doc.meta, item.category) then table.insert(items, item) end
+      local item = project(str(entry), up)
+      if is_about(item, name, doc.meta) then table.insert(items, item) end
     end
   end
   if #items == 0 then return end
@@ -221,7 +228,7 @@ function Pandoc(doc)
   local directory = path.directory(quarto.doc.input_file)
   local parent = path.filename(path.directory(directory))
   if parent == "posts" then
-    article(doc)
+    article(doc, path.filename(directory))
   elseif doc.meta.software then
     project_page(doc, path.filename(directory))
   else
@@ -232,7 +239,7 @@ function Pandoc(doc)
         local group = all[div.attributes.group]
         if not group then error("software/_software.yml: no group " .. tostring(div.attributes.group)) end
         local items = {}
-        for _, entry in ipairs(group) do table.insert(items, project(entry, "../")) end
+        for _, entry in ipairs(group) do table.insert(items, project(str(entry), "../")) end
         return pandoc.RawBlock("html", software_cards(items, "../"))
       end
     })

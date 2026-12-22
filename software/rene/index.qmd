@@ -1,0 +1,39 @@
+---
+title: "rene"
+description: "A command line for an independent AI reviewer of pull requests."
+software:
+  language: Python
+  status: In development
+  repository: tadascience/rene
+  people: [Romain François]
+  posts: [2026-12-11-welcome-rene]
+---
+
+The reviewer is a persona: a name, a GitHub account, principles, review methods
+and knowledge, kept in a public repository. rene runs reviews with it.
+
+```sh
+rene queue tadascience/shi
+rene review tadascience/shi#45 --dry-run
+rene publish <run>
+```
+
+- **Independent.** Each review is a fresh, isolated session, which sees public
+  material only.
+- **Accountable.** Reviews are comments of the reviewer's own GitHub account,
+  which can't write to your repositories.
+- **Yours.** The first reviewer is
+  [René](https://github.com/tadascience/team/tree/main/rene), of our team.
+  Another organisation runs its own, with its own persona and account.
+
+## Install
+
+```sh
+git clone https://github.com/tadascience/rene && cd rene
+ln -s "$PWD/bin/rene" ~/.local/bin/rene
+rene setup
+```
+
+`rene setup` goes through what is needed, one step at a time: among others,
+[pixi](https://pixi.sh), the GitHub CLI, and the command line of an AI provider
+(`codex`, `claude` or `vibe`).

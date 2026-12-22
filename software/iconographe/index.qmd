@@ -1,0 +1,38 @@
+---
+title: "iconographe"
+description: "Find, preview and credit Unsplash photographs for blogs and documents."
+software:
+  language: R
+  status: In development
+  logo: iconographe.svg
+  repository: tadascience/iconographe
+  documentation: https://tada.science/iconographe/
+  people: [Romain François]
+---
+
+An *iconographe* is the person who finds, clears and credits the pictures of a
+publication. iconographe does that job for the photograph at the top of your
+blog post: search [Unsplash](https://unsplash.com) from R, preview the results,
+pick one, and get Markdown or front matter that credits the photographer.
+
+```r
+library(iconographe)
+
+photos <- unsplash_search("conflict bird", orientation = "landscape")
+unsplash_view(photos$photo)
+
+unsplash_front_matter(photos$photo[1], format = "quarto")
+```
+
+It found the photographs of our latest articles, such as the
+[roosters](../../posts/2026-12-17-a-conflicted-feature-for-jupyter/index.qmd)
+and the [Hollywood sign](../../posts/2026-12-17-filming-shiny-apps-with-shinywood/index.qmd).
+
+## Install
+
+```r
+pak::pak("tadascience/iconographe")
+```
+
+You also need a free access key from Unsplash. iconographe is experimental and
+not on CRAN yet. It is not affiliated with, or endorsed by, Unsplash.

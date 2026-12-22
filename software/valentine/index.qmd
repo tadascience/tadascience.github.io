@@ -1,0 +1,34 @@
+---
+title: "valentine"
+description: "Spread the love for R packages, with poetry."
+software:
+  language: R
+  status: Released
+  logo: valentine.png
+  category: valentine
+  repository: tadascience/valentine
+  documentation: https://valentine.tada.science/
+  people: [Romain François]
+---
+
+valentine writes "roses are red" poems about your favourite R packages, with the
+help of an AI model:
+
+```r
+valentine::roses("dplyr")
+#> Roses are red,
+#> dplyr is my bae 🌹
+#> With pipes and verbs,
+#> My data never goes astray 💖
+```
+
+It talks to the model through [ellmer](https://ellmer.tidyverse.org/), so you
+can choose which one, and need an API key for it.
+
+## Install
+
+valentine is on CRAN:
+
+```r
+pak::pak("valentine")
+```

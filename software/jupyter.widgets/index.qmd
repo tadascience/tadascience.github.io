@@ -1,0 +1,42 @@
+---
+title: "Jupyter widgets"
+description: "Sliders, buttons, dropdowns and the other controls of ipywidgets, from R."
+software:
+  language: R
+  status: In development
+  repository: r-jupyter/jupyter.widgets
+  people: [Romain François]
+---
+
+The controls of [ipywidgets](https://ipywidgets.readthedocs.io/), for R, shown
+by JupyterLab's own widget manager. Each one is an R6 object that keeps its
+values in sync with the notebook.
+
+```r
+library(jupyter.widgets)
+
+slider <- IntSlider(value = 5, min = 0, max = 10, description = "Slider")
+slider
+
+slider$value <- 8
+slider$observe("value", function(new, ...) {
+  cat("The slider is at", new, "\n")
+})
+```
+
+`interact()` makes the controls of a function from its arguments, and shows its
+result, plots included:
+
+```r
+interact(
+  function(n = c(10, 500), colour = c("steelblue", "tomato")) {
+    hist(rnorm(n), col = colour, main = NULL)
+  }
+)
+```
+
+## Try it
+
+jupyter.widgets is not released yet: it needs xeus-r 1.0.0, which is not out either.
+[Its own preview](https://github.com/r-jupyter/jupyter.widgets/blob/main/preview/README.md)
+installs everything it needs, with a notebook to try it.

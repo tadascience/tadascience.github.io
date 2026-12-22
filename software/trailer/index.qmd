@@ -1,0 +1,36 @@
+---
+title: "trailer"
+description: "Guided tours of Shiny apps, written with pipes."
+software:
+  language: R
+  status: In development
+  repository: tadascience/trailer
+  documentation: https://tada.science/trailer/
+  people: [Romain François]
+---
+
+A tour is a series of scenes: a title, a text, and what to point at.
+
+```r
+library(trailer)
+
+guide <- tour() |>
+  scene("Reactivity", "This app summarises a dataset, and follows what you choose.") |>
+  scene("Choose a dataset", "Pick one of three datasets.", at = "dataset") |>
+  scene("How many rows", "The table shows this many.", at = "obs", side = "right")
+```
+
+- **It is data.** Print it, count its scenes, check them in tests.
+- **The app shows it**, with `use_tour(guide)` in the UI, and knows when it
+  starts, which scene shows and how it ends. The tour itself is drawn by
+  [driver.js](https://driverjs.com).
+- **[shinywood](../shinywood/index.qmd) films it**, for a video that follows the
+  same tour as your users.
+
+## Install
+
+```r
+pak::pak("tadascience/trailer")
+```
+
+trailer is experimental and not on CRAN.

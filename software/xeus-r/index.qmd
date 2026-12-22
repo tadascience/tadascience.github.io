@@ -29,7 +29,7 @@ Jupyter protocol: xeus takes care of the protocol, and xeus-r of R.
 - R in the browser, without a server: xeus-r also compiles to WebAssembly, for
   [JupyterLite](https://jupyter-xeus.github.io/xeus-r/).
 - Packages can extend it from R, with
-  [hera](https://github.com/r-jupyter/hera). The other features of
+  [hera](../hera/index.qmd). The other features of
   [R in Jupyter](../index.qmd#jupyter) build on both.
 
 xeus-r is part of Project Jupyter, in the

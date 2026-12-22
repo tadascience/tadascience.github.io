@@ -56,13 +56,13 @@ Preserve existing article URLs when editing published content.
 
 ## Software
 
-`/software/` shows cards of what we build, from `software/_software.yml`.
-A project can have its own page, `software/<name>/index.qmd`: its entry is
-then only `page: <name>`, and the front matter of the page has the rest.
+`/software/` shows cards of what we build, listed in
+`software/_software.yml`. Each project has a page,
+`software/<name>/index.qmd`, whose front matter gives its card.
 
 Articles and software link to each other when an article has the `category`
-of the project among its categories. Articles published on other sites are
-listed in the front matter of the page, under `articles`.
+of the project among its categories. The front matter of the page can also
+name other articles, ours or published on other sites.
 
 ## Publication
 

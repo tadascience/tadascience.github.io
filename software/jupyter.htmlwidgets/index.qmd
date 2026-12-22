@@ -1,0 +1,33 @@
+---
+title: "htmlwidgets"
+description: "Live htmlwidgets, such as leaflet maps, that talk with R without a Shiny server."
+software:
+  language: R, TypeScript
+  status: In development
+  repository: [r-jupyter/jupyter.htmlwidgets, r-jupyter/jupyterlab-r-htmlwidget]
+  people: [Romain François]
+---
+
+[htmlwidgets](https://www.htmlwidgets.org/), such as leaflet maps or DT
+tables, show live in the notebook. They send their inputs back to R, and R can
+update them, as in Shiny but without a Shiny server.
+
+```r
+library(jupyter.htmlwidgets)
+library(leaflet)
+
+m <- as_widget(leaflet() |> addTiles())
+m
+
+on_input(m, "bounds", function(value) str(value))
+update_widget(m, leaflet() |> addTiles() |> setView(2.35, 48.85, 5))
+```
+
+The proxies of widget packages, such as `leafletProxy()`, work too. A page that
+is reloaded shows the widget live again while the kernel runs.
+
+## Try it
+
+jupyter.htmlwidgets is not released yet: it needs xeus-r 1.0.0, which is not out either.
+[Its own preview](https://github.com/r-jupyter/jupyterlab-r-htmlwidget#try-it-the-preview)
+installs everything it needs, with a notebook to try it.
