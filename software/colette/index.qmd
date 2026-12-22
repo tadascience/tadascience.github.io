@@ -5,6 +5,7 @@ software:
   language: R
   status: In development
   logo: colette.svg
+  category: colette
   repository: tadascience/colette
   people: [Romain François]
 ---

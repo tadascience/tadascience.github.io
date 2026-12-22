@@ -1,0 +1,93 @@
+---
+title: "Welcome to the team, Colette"
+description: "Meet Colette, our AI technical editor. They read what you did on GitHub, ask you why, and draft a page of your journal."
+author:
+  - name: Romain François
+    affiliation: tada⬢science
+    affiliation-url: https://tada.science
+date: 2026-12-22
+categories: [R, shiny, package, colette, rhythm]
+image: "https://images.unsplash.com/photo-1768119997334-bc76e6f60e7d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY1ODMyfDB8MXxzZWFyY2h8M3x8YXJjaGl2ZXxlbnwwfDB8fHwxNzk3OTU3MTk5fDA&ixlib=rb-4.1.0&q=80&w=1080"
+image-alt: "Rows of old filing cabinets with labels"
+photo:
+  url: "https://unsplash.com/photos/rows-of-old-filing-cabinets-with-labels-wKfAiJTgyK8?utm_source=iconographe&utm_medium=referral"
+  author: "MIKE STOLL"
+---
+
+![](https://images.unsplash.com/photo-1768119997334-bc76e6f60e7d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY1ODMyfDB8MXxzZWFyY2h8M3x8YXJjaGl2ZXxlbnwwfDB8fHwxNzk3OTU3MTk5fDA&ixlib=rb-4.1.0&q=80&w=1080){fig-alt="Rows of old filing cabinets with labels"}
+
+::: photo-credit
+Photo by [MIKE STOLL](https://unsplash.com/@bmpskier?utm_source=iconographe&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=iconographe&utm_medium=referral) [Found with [`iconographe::unsplash_search("archive")`](https://github.com/tadascience/iconographe)]{.photo-found}
+:::
+
+<a href="https://github.com/tadascience/colette"><img src="logo.svg" alt="The colette logo: Colette, a robot, in a mint hexagon." align="right" height="140" style="margin: 10px"/></a>
+
+Please welcome **Colette**, the technical editor of tada[⬢]{style="color: #e99ab9"}science. Colette is an AI, they use they/them pronouns, and they are named after the [French writer](https://en.wikipedia.org/wiki/Colette) who made ordinary life worth reading. [Their motto](https://github.com/tadascience/team/tree/main/colette): *Notice, ask, write it down.*
+
+When [René joined the team](../2026-12-11-welcome-rene/index.qmd), I said that Colette would follow. René questions the code, Colette questions the thinking.
+
+For example, on 21 December I opened 33 issues for the [r-jupyter website](https://r-jupyter.github.io). GitHub remembers all of them, but not why the site is organised by feature rather than by package. [Our journal](https://tada.science/journal/2026/12/2026-12-21.html) does: "The packages typically work together with their jupyter lab extension". It knows because Colette asked.
+
+[colette](https://github.com/tadascience/colette) is also an R package with a Shiny app to keep a development journal, one page per day and one per month. At the end of the day, you might not remember all the things you worked on, so Colette collects the evidence on GitHub, reads it with the AI model you chose, asks you a few questions, and drafts a journal entry.
+
+Let's have a look at today.
+
+## What happened
+
+![](overview.png){.lightbox group="colette" fig-alt="The colette app on 22 December 2026. On the left, a graph of the day: one line per repository, from 06:00 to 22:00, darker where more happened. Under it: 103 PRs opened, 103 PRs merged, 3 PRs closed unmerged, 4 issues opened, 14 issues closed and 142 commits, in 23 repositories. On the right, Colette offers three or four questions about what GitHub does not say, with a button to start the interview."}
+
+The app opens on today. It reads GitHub, only the repositories that I listed, and draws the day by repository and hour with [rhythm](../2026-12-14-finding-your-rhythm-with-r/index.qmd). There is no AI in this part: collecting, counting and drawing are jobs for code.
+
+## What GitHub does not say
+
+On the right, Colette offers an interview: three questions, sometimes a fourth, one at a time.
+
+![](question.png){.lightbox group="colette" width="560" fig-align="center" fig-alt="Question 2 of 3. Colette asks: You made R 4.6 the minimum version for xeus-r, hera and the r-jupyter packages, just as hera reaches 1.0.0. What made you prefer that to supporting older versions of R, given the users it leaves out? The answer being typed: We have all the necessary packages available on conda forge, and that allowed removing some conditional compilation. Under it, the first question, about three explorations of Shiny that were closed without merging, and its answer, which can still be changed."}
+
+They have read the activity of the day and earlier entries about the same work, so they do not ask what I did. They ask why, what I decided against, what was hard. I can skip a question, and that closes the subject.
+
+The pull requests of the day say that xeus-r, hera and most of the r-jupyter packages now need R 4.6. They do not say what I weighed against it, and "given the users it leaves out" is a fair point to be asked about.
+
+## A draft, not a page
+
+After the last answer, Colette writes the summary of the day. The rest of the page, with its counts, links and lists, is made by code.
+
+![](draft.png){.lightbox group="colette" fig-alt="The colette app, at the Write step, marked Not saved. On the left, the Markdown of the page for 22 December 2026; on the right, its preview. The summary has three paragraphs, about progress in JupyterLab and hera 1.0.0, about R 4.6 as the minimum version, and about jupyter.htmlwidgets, each with a quotation of Romain. Then comes the section of the first repository, with its counts and its list of pull requests."}
+
+My answer about R 4.6 is in there, as a quotation.
+
+Then it is my turn. Starting from the draft saves a bunch of time, but I want my end of the day writing to be in my own voice, so I edit. I don't spend too much time on it. The colette experience is meant to keep a record of what happened. Perhaps I'll spend more time polishing the monthly record.
+
+## Publish
+
+![](publish.png){.lightbox group="colette" width="560" fig-align="center" fig-alt="A dialog: Publish tada.science journal. To tadascience/journal: 22 December 2026, and the activity counts and graphs. Under Edited by Romain, and the page will say so, the box for 22 December 2026 is ticked. Two buttons: Cancel and Publish."}
+
+The journal is a Git repository of Markdown files, and publishing is a commit and a push. The page says that I edited it only if I tick the box. A public journal can also be a website, as [ours](https://tada.science/journal/) is.
+
+Here is [the page of 22 December](https://tada.science/journal/2026/12/2026-12-22.html), as published.
+
+## Before you confide
+
+- **Colette is not a confidant.** The interview stays in a file on your computer, but it is sent to the model you chose, and anything you answer may end up in the draft. There is no off the record.
+- **AI is optional.** Without it there are no interviews and no drafts, and everything else works. With it, use Claude Code or Codex if you have them, an API key, or a local model with Ollama.
+- **A public journal reads public repositories only**, and only those you list. The app asks GitHub whether the journal is public, so that it is not a setting to get wrong.
+- **It is early.** colette is not on CRAN, it was made for our journal first, and it will change.
+
+## Your turn
+
+``` r
+pak::pak("tadascience/colette")
+
+library(colette)
+create_journal(
+  "~/journal",
+  github = "ada",
+  name = "Ada Lovelace",
+  repos = c("ada/engine", "lab/*")
+)
+run_app("~/journal")
+```
+
+You need Git, and a GitHub login that the [gh](https://gh.r-lib.org) package can find. [The vignette](https://github.com/tadascience/colette/blob/main/vignettes/journal.Rmd) goes through a day, a month, the settings and the website.
+
+So, what did you do today? And why?
