@@ -105,7 +105,8 @@ end
 local months = { "Jan", "Feb", "Mar", "Apr", "May", "Jun",
                  "Jul", "Aug", "Sep", "Oct", "Nov", "Dec" }
 
--- The articles about a project, the latest first.
+-- The articles about a project, the latest first, as the cards of Previously
+-- (assets/article.lua).
 local function articles(category, up)
   local posts = path.join({ root, "posts" })
   local found = {}
@@ -125,14 +126,26 @@ local function articles(category, up)
   for _, article in ipairs(found) do
     local y, m, d = article.date:match("^(%d+)-(%d+)-(%d+)")
     local shown = y and (months[tonumber(m)] .. " " .. tonumber(d) .. ", " .. y) or article.date
+    local href = up .. "posts/" .. article.name .. "/"
+    local image = ""
+    local src = field(article.meta, "image")
+    if src then
+      if not src:match("^https?://") and not src:match("^/") then src = href .. src end
+      image = '<img src="' .. escape(src) .. '" alt="' ..
+        escape(field(article.meta, "image-alt") or "") .. '" loading="lazy">'
+    end
     table.insert(items, table.concat({
-      '<li><span class="tada-card-date">' .. escape(shown) .. "</span>",
-      '<a href="' .. up .. "posts/" .. escape(article.name) .. '/">' ..
-        escape(field(article.meta, "title") or article.name) .. "</a>",
-      "<p>" .. escape(field(article.meta, "description") or "") .. "</p></li>"
+      '<div class="g-col-12 g-col-md-4">',
+      '<a class="tada-card" href="' .. escape(href) .. '">',
+      image,
+      '<div class="tada-card-body">',
+      '<div class="tada-card-date">' .. escape(shown) .. "</div>",
+      '<div class="tada-card-title">' .. escape(field(article.meta, "title") or article.name) .. "</div>",
+      "<p>" .. escape(field(article.meta, "description") or "") .. "</p>",
+      "</div></a></div>"
     }, "\n"))
   end
-  return '<ul class="tada-software-articles">' .. table.concat(items, "\n") .. "</ul>"
+  return '<div class="grid">' .. table.concat(items, "\n") .. "</div>"
 end
 
 local function section(title, html)

@@ -814,8 +814,7 @@ footer.footer .nav-footer {
     margin-bottom: 1rem;
 }
 
-.tada-software-cards,
-.tada-software-articles {
+.tada-software-cards {
     list-style: none;
     margin: 0;
     padding: 0;
@@ -940,19 +939,6 @@ footer.footer .nav-footer {
 }
 
 .tada-software-header .tada-software-facts {
-    font-size: 0.95rem;
-}
-
-.tada-software-articles li + li {
-    margin-top: 1.25rem;
-}
-
-.tada-software-articles .tada-card-date {
-    display: block;
-}
-
-.tada-software-articles p {
-    margin: 0;
     font-size: 0.95rem;
 }
 
