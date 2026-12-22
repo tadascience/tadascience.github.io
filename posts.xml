@@ -226,6 +226,16 @@ font-style: inherit;">"tadascience/shinywood"</span>)</span></code></pre></div><
 
 
 <section class="tada-previously">
+<h2 class="anchored">In this article</h2>
+<ul class="tada-software-cards"><li><a class="tada-software-card" href="../../software/shinywood/">
+<img class="tada-software-logo" src="https://tada.science/assets/images/software/shinywood.svg" alt="">
+<span class="tada-software-body">
+<span class="tada-software-name">shinywood</span>
+<span class="tada-software-description">Film demos of Shiny apps from a script.</span>
+<span class="tada-software-facts"><span>R</span><span class="tada-status tada-status-in-development">In development</span></span>
+</span></a></li></ul>
+</section>
+<section class="tada-previously">
 <h2 class="anchored">Previously</h2>
 <div class="grid">
 <div class="g-col-12 g-col-md-4">
@@ -363,6 +373,16 @@ font-style: inherit;">pixi</span> run preview</span></code></pre></div></div>
 <p>The design, and what we don’t know yet, are in <a href="https://github.com/r-jupyter/roadmap/issues/19">the roadmap</a>. Tell us there if you would do it differently, or if there is another package you would like to see in a notebook this way. Or if you’re just … conflicted.</p>
 
 
+<section class="tada-previously">
+<h2 class="anchored">In this article</h2>
+<ul class="tada-software-cards"><li><a class="tada-software-card" href="../../software/jupyter.conflicted/">
+<img class="tada-software-logo" src="https://tada.science/assets/images/software/jupyter.conflicted.svg" alt="">
+<span class="tada-software-body">
+<span class="tada-software-name">Conflicts</span>
+<span class="tada-software-description">An experiment to see and resolve the conflicts of the conflicted package in a notebook.</span>
+<span class="tada-software-facts"><span>R, TypeScript</span><span class="tada-status tada-status-in-development">In development</span></span>
+</span></a></li></ul>
+</section>
 <section class="tada-previously">
 <h2 class="anchored">Previously</h2>
 <div class="grid">
@@ -674,6 +694,16 @@ font-style: inherit;">"#315CB2"</span>)</span></code></pre></div></div>
 
 
 <section class="tada-previously">
+<h2 class="anchored">In this article</h2>
+<ul class="tada-software-cards"><li><a class="tada-software-card" href="../../software/rhythm/">
+<img class="tada-software-logo" src="https://tada.science/assets/images/software/rhythm.svg" alt="">
+<span class="tada-software-body">
+<span class="tada-software-name">rhythm</span>
+<span class="tada-software-description">Draw when things happened, over a day, a week, a month, a quarter or a year.</span>
+<span class="tada-software-facts"><span>R</span><span class="tada-status tada-status-in-development">In development</span></span>
+</span></a></li></ul>
+</section>
+<section class="tada-previously">
 <h2 class="anchored">Previously</h2>
 <div class="grid">
 <div class="g-col-12 g-col-md-4">
@@ -847,6 +877,16 @@ font-style: inherit;"># Mistral Vibe</span></span></code></pre></div></div>
 <p>René was curious about this very article, too. <a href="https://github.com/tadascience/tadascience.github.io/pull/27#pullrequestreview-6301467037">Read their review.</a></p>
 
 
+<section class="tada-previously">
+<h2 class="anchored">In this article</h2>
+<ul class="tada-software-cards"><li><a class="tada-software-card" href="../../software/rene/">
+
+<span class="tada-software-body">
+<span class="tada-software-name">rene</span>
+<span class="tada-software-description">A command line for an independent AI reviewer of pull requests.</span>
+<span class="tada-software-facts"><span>Python</span><span class="tada-status tada-status-in-development">In development</span></span>
+</span></a></li></ul>
+</section>
 <section class="tada-previously">
 <h2 class="anchored">Previously</h2>
 <div class="grid">
@@ -1085,6 +1125,16 @@ link::auto(keep_braces = FALSE, keep_pkg_prefix = FALSE)
 </div>
 
 
+<section class="tada-previously">
+<h2 class="anchored">In this article</h2>
+<ul class="tada-software-cards"><li><a class="tada-software-card" href="../../software/link/">
+<img class="tada-software-logo" src="https://tada.science/assets/images/software/link.png" alt="">
+<span class="tada-software-body">
+<span class="tada-software-name">link</span>
+<span class="tada-software-description">Turn the functions and packages named in a document into links.</span>
+<span class="tada-software-facts"><span>R</span><span class="tada-status tada-status-released">Released</span></span>
+</span></a></li></ul>
+</section>
 <section class="tada-previously">
 <h2 class="anchored">Previously</h2>
 <div class="grid">
@@ -1781,6 +1831,16 @@ It's a 🎁 to me!</code></pre>
 
 
 <section class="tada-previously">
+<h2 class="anchored">In this article</h2>
+<ul class="tada-software-cards"><li><a class="tada-software-card" href="../../software/valentine/">
+<img class="tada-software-logo" src="https://tada.science/assets/images/software/valentine.png" alt="">
+<span class="tada-software-body">
+<span class="tada-software-name">valentine</span>
+<span class="tada-software-description">Spread the love for R packages, with poetry.</span>
+<span class="tada-software-facts"><span>R</span><span class="tada-status tada-status-released">Released</span></span>
+</span></a></li></ul>
+</section>
+<section class="tada-previously">
 <h2 class="anchored">Previously</h2>
 <div class="grid">
 <div class="g-col-12 g-col-md-4">
@@ -1994,6 +2054,16 @@ font-style: inherit;">NULL</span>)</span>
 <p>The dev version also make <code>react</code> an identity function, so that you can have a 4th alternative: <code>react(dataInput())</code> and here the idea is that you’d also wrap inputs, e.g.&nbsp;<code>react(input$symb)</code> for improved discoverability. This will, unless I realize it’s dumb 😵‍💫 be released in the spring 🌱 version of <code>react</code></p>
 
 
+<section class="tada-previously">
+<h2 class="anchored">In this article</h2>
+<ul class="tada-software-cards"><li><a class="tada-software-card" href="../../software/react/">
+<img class="tada-software-logo" src="https://tada.science/assets/images/software/react.png" alt="">
+<span class="tada-software-body">
+<span class="tada-software-name">react</span>
+<span class="tada-software-description">Call reactive expressions as react$foo, so that they are easy to spot.</span>
+<span class="tada-software-facts"><span>R</span><span class="tada-status tada-status-released">Released</span></span>
+</span></a></li></ul>
+</section>
 <section class="tada-previously">
 <h2 class="anchored">Previously</h2>
 <div class="grid">

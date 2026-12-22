@@ -795,3 +795,200 @@ footer.footer .nav-footer {
 .nav-footer a:hover {
     color: var(--tada-pink-deep);
 }
+
+/* Software (assets/software.lua): the cards of /software/, the header of the
+   page of a project, and the articles about it. */
+
+.tada-software main.content {
+    max-width: 1200px;
+    width: 100%;
+    margin-inline: auto;
+}
+
+.tada-software .tada-section {
+    padding: 2.5rem 0;
+}
+
+.tada-software .tada-section h2 {
+    margin-top: 0;
+    margin-bottom: 1rem;
+}
+
+.tada-software-cards {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.tada-software-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr));
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.tada-software-card {
+    display: flex;
+    gap: 1rem;
+    height: 100%;
+    padding: 1.1rem;
+    border: 1px solid var(--tada-border);
+    border-radius: 0.5rem;
+    color: var(--tada-grey);
+    text-decoration: none;
+}
+
+.tada-software-card:hover,
+.tada-software-card:focus-visible {
+    border-color: var(--tada-pink);
+    color: var(--tada-grey);
+}
+
+.tada-software-logo {
+    flex: none;
+    width: 3.25rem;
+    height: 3.75rem;
+    object-fit: contain;
+}
+
+/* A project without a logo: a hexagon with its first letter. */
+.tada-software-letter {
+    display: grid;
+    place-items: center;
+    background: #fbeef3;
+    clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
+    color: var(--tada-pink-deep);
+    font-family: var(--tada-font-handwritten);
+    font-size: 1.4rem;
+}
+
+.tada-software-body {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-width: 0;
+}
+
+.tada-software-name {
+    font-size: 1.1rem;
+    font-weight: 650;
+}
+
+.tada-software-description {
+    margin-bottom: 0.75rem;
+    font-size: 0.9rem;
+}
+
+.tada-software-facts {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.4rem 1rem;
+    margin-top: auto;
+    font-size: 0.8rem;
+}
+
+.tada-status {
+    padding: 0.1rem 0.5rem;
+    border: 1px solid var(--tada-border);
+    border-radius: 0.375rem;
+}
+
+.tada-status-released {
+    background: #fbeef3;
+    border-color: #fbeef3;
+}
+
+.tada-status-design-stage {
+    border-style: dashed;
+}
+
+.tada-software-header {
+    margin-bottom: 2rem;
+}
+
+.tada-breadcrumb {
+    padding-top: 1.5rem;
+    font-size: 0.9rem;
+}
+
+.tada-breadcrumb a,
+.tada-software-header .tada-software-facts a {
+    color: var(--tada-grey);
+}
+
+.tada-software-title {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    margin: 1.5rem 0;
+}
+
+#title-block-header .tada-software-title .title {
+    margin: 0;
+    padding-bottom: 0.5rem;
+}
+
+.tada-software-title .tada-software-logo {
+    width: 6rem;
+    height: 6.93rem;
+}
+
+.tada-software-title .tada-software-letter {
+    font-size: 2.5rem;
+}
+
+.tada-software-header .tada-software-facts {
+    font-size: 0.95rem;
+}
+
+@media (max-width: 575.98px) {
+    .tada-software-title {
+        align-items: flex-start;
+        gap: 1rem;
+    }
+
+    .tada-software-title .tada-software-logo {
+        width: 4rem;
+        height: 4.62rem;
+    }
+}
+
+/* The packages of r-jupyter on the home page, as a honeycomb around hera. */
+
+.tada-hexes {
+    display: block;
+    width: 100%;
+    max-width: 30rem;
+    height: auto;
+    margin: 0.5rem auto 1.5rem;
+}
+
+.tada-hexes a {
+    outline: none;
+}
+
+.tada-hexes polygon {
+    pointer-events: all;
+    stroke: transparent;
+    stroke-width: 22;
+    stroke-linejoin: round;
+}
+
+.tada-hexes a:hover polygon,
+.tada-hexes a:focus-visible polygon {
+    stroke: var(--rj-gold);
+}
+
+#projects .grid + p {
+    margin-top: 1.5rem;
+}
+
+/* Screenshots of JupyterLab, on the pages of its features. */
+
+.tada-screenshot {
+    display: block;
+    margin-block: 1.5rem;
+    border: 1px solid var(--tada-border);
+    border-radius: 0.5rem;
+}

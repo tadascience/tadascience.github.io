@@ -11,7 +11,7 @@
     "href": "index.html#what-were-building.",
     "title": "tada⬢science",
     "section": "What we’re building.",
-    "text": "What we’re building.\n\n\nR in Jupyter\nR as a first-class citizen in Jupyter. Around xeus-r, the Jupyter kernel for R, the r-jupyter organisation builds R packages and the JupyterLab extensions that go with them:\n\nhera extends the kernel: rich representations, display data and comms.\nR errors as panels, with their message and backtrace side by side.\nNotifications and status bar items, sent from R while a cell runs.\nData frames as tables, and other everyday values shown richly.\n\njupyter::setup() attaches them, and reports the features they bring to your notebook.\nComing next, by design: live htmlwidgets, Jupyter widgets from R, and clickable code in outputs. Nothing is released yet; most of it needs xeus-r 0.12.0.\nExplore r-jupyter →\n\n\ntada/shi\nA C++20 foundation for R interoperability, combining expressive APIs, explicit semantics and efficient abstractions.\n\nViews of R vectors that standard algorithms and ranges work on.\nR’s NA semantics, kept explicit in C++.\nRoutines registered from their C++ signatures, with exceptions turned into R errors.\n\nEarly work, not released yet. Next: data frames, matrices, attributes and environments.\nExplore shi →"
+    "text": "What we’re building.\n\n\nR in Jupyter\n\n\n  Tables and HTML\n  Errors\n  Notifications\n  Status bar\n  jupyter\n  hera\n  Jupyter widgets\n  Progress\n  htmlwidgets\n  Conflicts\n  Clickable code\n\nR as a first-class citizen in Jupyter: R packages, and the JupyterLab extensions that go with them, around xeus-r, the Jupyter kernel for R.\nEarly work, not released yet. Most of it needs xeus-r 1.0.0, which comes next.\nExplore r-jupyter →\n\n\ntada/shi\nA C++20 foundation for R interoperability, combining expressive APIs, explicit semantics and efficient abstractions.\n\nViews of R vectors that standard algorithms and ranges work on.\nR’s NA semantics, kept explicit in C++.\nRoutines registered from their C++ signatures, with exceptions turned into R errors.\n\nEarly work, not released yet. Next: data frames, matrices, attributes and environments.\nExplore shi →\n\n\nAll our software →"
   },
   {
     "objectID": "index.html#read-the-blog.",
@@ -25,7 +25,7 @@
     "href": "posts/2024-02-14-roses-are-red/index.html",
     "title": "🌹 Spread the 💜 for R 📦 with valentine::roses()",
     "section": "",
-    "text": "To get ready, at least in the R world 😝, for Valentine’s day, I’ve cooked a little R 📦 to spread the love by generating Roses are Red, … poems about packages using ChatGPT though the openai package.\nYou can install it with pak::pak(\"tadascience/valentine\") and perhaps it will be released to CRAN in time for Valentine’s day, it’s in the pipeline.\nIf you are not already set with an OPENAI_API_KEY, see you later in this article, otherwise let’s make some 🤖 poetry 🪶 📝\n\nvalentine::roses(\"tidyverse\")\n\n🌹 Roses are red, 📦\n✨ tidyverse is my love, 💕\n💡 It makes coding fun, 🤩\n🌈 With tidy data, I rise above! 📊\n\n\nYou can tweak the prompt that is sent with the hint= argument.\n\nvalentine::roses(\"lubridate\", hint = \"make it kinky\")\n\nRoses are red 🌹\nLubridate keeps time in your bed 🕒💤\nDate parsing and manipulation so fine 😍💃\nIt's the R package that sparks a kinky line! 🔥😉\n\n\nBefore you can use valentine::roses() you need to be setup with an API key you can get from OpenAI. Once you’re there, click the “Create new secret key”, name it whatever you like:\n\n\n\n\n\nAnd then copy the secret key.\n\n\n\n\n\n… and store it in your .Renviron file, e.g. by using usethis::edit_r_environ()\n\n\n\n\n\nRestart R, and 🦆\n\nvalentine::roses(\"data.table\")\n\nRoses are 🔴, \nData.table is 💪,\nEfficient and 🚀,\nIt's a 🎁 to me!\n\n\n\n\n\nPreviously\n\n\n\n\n\nFeb 9, 2024\n📦 react\nreact is a tiny package that intends to help with shiny reactivity\n\n\n\n\n\nFeb 4, 2024\nsnitch\nThe experimental snitch 📦 spies on functions and packages. The name and logo are inspired from the Harry Potter world.\n\n\n\n\n\nFeb 2, 2024\ntada::verse() poetry\nThe tada::verse() function writes poetry️ 🦋 about your R package 📦."
+    "text": "To get ready, at least in the R world 😝, for Valentine’s day, I’ve cooked a little R 📦 to spread the love by generating Roses are Red, … poems about packages using ChatGPT though the openai package.\nYou can install it with pak::pak(\"tadascience/valentine\") and perhaps it will be released to CRAN in time for Valentine’s day, it’s in the pipeline.\nIf you are not already set with an OPENAI_API_KEY, see you later in this article, otherwise let’s make some 🤖 poetry 🪶 📝\n\nvalentine::roses(\"tidyverse\")\n\n🌹 Roses are red, 📦\n✨ tidyverse is my love, 💕\n💡 It makes coding fun, 🤩\n🌈 With tidy data, I rise above! 📊\n\n\nYou can tweak the prompt that is sent with the hint= argument.\n\nvalentine::roses(\"lubridate\", hint = \"make it kinky\")\n\nRoses are red 🌹\nLubridate keeps time in your bed 🕒💤\nDate parsing and manipulation so fine 😍💃\nIt's the R package that sparks a kinky line! 🔥😉\n\n\nBefore you can use valentine::roses() you need to be setup with an API key you can get from OpenAI. Once you’re there, click the “Create new secret key”, name it whatever you like:\n\n\n\n\n\nAnd then copy the secret key.\n\n\n\n\n\n… and store it in your .Renviron file, e.g. by using usethis::edit_r_environ()\n\n\n\n\n\nRestart R, and 🦆\n\nvalentine::roses(\"data.table\")\n\nRoses are 🔴, \nData.table is 💪,\nEfficient and 🚀,\nIt's a 🎁 to me!\n\n\n\n\n\nIn this article\n\n\n\nvalentine\nSpread the love for R packages, with poetry.\nRReleased\n\n\n\nPreviously\n\n\n\n\n\nFeb 9, 2024\n📦 react\nreact is a tiny package that intends to help with shiny reactivity\n\n\n\n\n\nFeb 4, 2024\nsnitch\nThe experimental snitch 📦 spies on functions and packages. The name and logo are inspired from the Harry Potter world.\n\n\n\n\n\nFeb 2, 2024\ntada::verse() poetry\nThe tada::verse() function writes poetry️ 🦋 about your R package 📦."
   },
   {
     "objectID": "posts/2024-02-15-httr2-req-perform-stream-round/index.html",
@@ -116,7 +116,7 @@
     "href": "posts/2026-12-17-filming-shiny-apps-with-shinywood/index.html#your-turn",
     "title": "The Shinying",
     "section": "Your turn",
-    "text": "Your turn\npak::pak(\"tadascience/shinywood\")\nYou also need Chrome, and the av package or ffmpeg. Make a movie goes through the script step by step.\n\n\n\nPreviously\n\n\n\n\n\nDec 17, 2026\nA conflicted feature for Jupyter\nconflicted 1.3.0 is out, and it made me wonder what JupyterLab could add to it. An experiment, and what it left behind.\n\n\n\n\n\nDec 14, 2026\nFinding your rhythm with R\nrhythm is a new R package that draws when things happened. A day, a week and a month of my own activity.\n\n\n\n\n\nDec 11, 2026\nWelcome to the team, René\nMeet tada.science’s independent AI reviewer, and what they got up to on their very first day."
+    "text": "Your turn\npak::pak(\"tadascience/shinywood\")\nYou also need Chrome, and the av package or ffmpeg. Make a movie goes through the script step by step.\n\n\n\nIn this article\n\n\n\nshinywood\nFilm demos of Shiny apps from a script.\nRIn development\n\n\n\nPreviously\n\n\n\n\n\nDec 17, 2026\nA conflicted feature for Jupyter\nconflicted 1.3.0 is out, and it made me wonder what JupyterLab could add to it. An experiment, and what it left behind.\n\n\n\n\n\nDec 14, 2026\nFinding your rhythm with R\nrhythm is a new R package that draws when things happened. A day, a week and a month of my own activity.\n\n\n\n\n\nDec 11, 2026\nWelcome to the team, René\nMeet tada.science’s independent AI reviewer, and what they got up to on their very first day."
   },
   {
     "objectID": "posts/2024-02-04-snitch/index.html",
@@ -231,6 +231,216 @@
     "text": "What’s next?\nThere is always something new to explore, something to improve, and something to build together.\nExplore our work · Read the blog · Let’s talk"
   },
   {
+    "objectID": "software/jupyter.notifications/index.html",
+    "href": "software/jupyter.notifications/index.html",
+    "title": "Notifications",
+    "section": "",
+    "text": "Notifications from R show with JupyterLab’s own, while the cell is still running, and leave nothing in the notebook.\nA notification can also ask you to choose, with buttons that run R functions between cells:"
+  },
+  {
+    "objectID": "software/jupyter.notifications/index.html#try-it",
+    "href": "software/jupyter.notifications/index.html#try-it",
+    "title": "Notifications",
+    "section": "Try it",
+    "text": "Try it\njupyter.notifications is not released yet: it needs xeus-r 1.0.0, which is not out either. r-jupyter/preview installs what is merged so far, together, with a notebook to try it."
+  },
+  {
+    "objectID": "software/index.html",
+    "href": "software/index.html",
+    "title": "Software",
+    "section": "",
+    "text": "R as a first-class citizen in Jupyter, in the r-jupyter organisation: R packages, and the JupyterLab extensions that go with them. The features need the next release of xeus-r, which is not out yet.\n\n\n\nxeus-r\nThe Jupyter kernel for R, a Project Jupyter effort.\nC++Released\n\n\n\n\nhera\nExtend the kernel from R: rich representations, display data and comms.\nRIn development\n\n\n\n\njupyter\nAttach the r-jupyter packages, and check which features work in your notebook.\nRIn development\n\n\n\n\nTables and HTML\nData frames, matrices and htmltools tags, shown richly.\nRIn development\n\n\n\n\nErrors\nR errors as panels, with their message and backtrace side by side.\nR, TypeScriptIn development\n\n\n\n\nNotifications\nNotifications in JupyterLab, sent from R while a cell runs.\nR, TypeScriptIn development\n\n\n\n\nStatus bar\nItems in the status bar of JupyterLab, updated from R.\nR, TypeScriptIn development\n\n\n\n\nProgress\nThe progress of R code, as a thin bar on the cell that runs it.\nR, TypeScriptIn development\n\n\n\n\nhtmlwidgets\nLive htmlwidgets, such as leaflet maps, that talk with R without a Shiny server.\nR, TypeScriptIn development\n\n\n\n\nJupyter widgets\nSliders, buttons, dropdowns and the other controls of ipywidgets, from R.\nRIn development\n\n\n\n\nConflicts\nAn experiment to see and resolve the conflicts of the conflicted package in a notebook.\nR, TypeScriptIn development\n\n\n\n\nClickable code\nRun the code that messages and errors suggest, with a click.\nR, TypeScriptDesign stage"
+  },
+  {
+    "objectID": "software/index.html#jupyter",
+    "href": "software/index.html#jupyter",
+    "title": "Software",
+    "section": "",
+    "text": "R as a first-class citizen in Jupyter, in the r-jupyter organisation: R packages, and the JupyterLab extensions that go with them. The features need the next release of xeus-r, which is not out yet.\n\n\n\nxeus-r\nThe Jupyter kernel for R, a Project Jupyter effort.\nC++Released\n\n\n\n\nhera\nExtend the kernel from R: rich representations, display data and comms.\nRIn development\n\n\n\n\njupyter\nAttach the r-jupyter packages, and check which features work in your notebook.\nRIn development\n\n\n\n\nTables and HTML\nData frames, matrices and htmltools tags, shown richly.\nRIn development\n\n\n\n\nErrors\nR errors as panels, with their message and backtrace side by side.\nR, TypeScriptIn development\n\n\n\n\nNotifications\nNotifications in JupyterLab, sent from R while a cell runs.\nR, TypeScriptIn development\n\n\n\n\nStatus bar\nItems in the status bar of JupyterLab, updated from R.\nR, TypeScriptIn development\n\n\n\n\nProgress\nThe progress of R code, as a thin bar on the cell that runs it.\nR, TypeScriptIn development\n\n\n\n\nhtmlwidgets\nLive htmlwidgets, such as leaflet maps, that talk with R without a Shiny server.\nR, TypeScriptIn development\n\n\n\n\nJupyter widgets\nSliders, buttons, dropdowns and the other controls of ipywidgets, from R.\nRIn development\n\n\n\n\nConflicts\nAn experiment to see and resolve the conflicts of the conflicted package in a notebook.\nR, TypeScriptIn development\n\n\n\n\nClickable code\nRun the code that messages and errors suggest, with a click.\nR, TypeScriptDesign stage"
+  },
+  {
+    "objectID": "software/index.html#r-and-c.",
+    "href": "software/index.html#r-and-c.",
+    "title": "Software",
+    "section": "R and C++.",
+    "text": "R and C++.\n\ns\n\nshi\nA C++20 foundation for R interoperability.\nC++In development\n\n\nt\n\ntada.shi\nThe headers of shi as an R package, for the LinkingTo of yours.\nR, C++In development"
+  },
+  {
+    "objectID": "software/index.html#shiny.",
+    "href": "software/index.html#shiny.",
+    "title": "Software",
+    "section": "Shiny.",
+    "text": "Shiny.\n\n\n\nshinywood\nFilm demos of Shiny apps from a script.\nRIn development\n\n\nt\n\ntrailer\nGuided tours of Shiny apps, written with pipes.\nRIn development\n\n\n\n\nreact\nCall reactive expressions as react$foo, so that they are easy to spot.\nRReleased"
+  },
+  {
+    "objectID": "software/index.html#packages-for-r-users.",
+    "href": "software/index.html#packages-for-r-users.",
+    "title": "Software",
+    "section": "Packages for R users.",
+    "text": "Packages for R users.\n\n\n\nrhythm\nDraw when things happened, over a day, a week, a month, a quarter or a year.\nRIn development\n\n\n\n\niconographe\nFind, preview and credit Unsplash photographs for blogs and documents.\nRIn development\n\n\nl\n\nlumiere\nShed light on your cinematic universe, from your Letterboxd diary.\nRIn development\n\n\n\n\nlink\nTurn the functions and packages named in a document into links.\nRReleased\n\n\n\n\nvalentine\nSpread the love for R packages, with poetry.\nRReleased"
+  },
+  {
+    "objectID": "software/index.html#working-with-ai-agents.",
+    "href": "software/index.html#working-with-ai-agents.",
+    "title": "Software",
+    "section": "Working with AI agents.",
+    "text": "Working with AI agents.\nThe tools behind the team.\n\nr\n\nrene\nA command line for an independent AI reviewer of pull requests.\nPythonIn development\n\n\n\n\ncolette\nKeep a development journal, with help from an AI editor.\nRIn development\n\n\ns\n\nskills\nSkills for AI coding agents, as folders of plain Markdown.\nMarkdownIn development"
+  },
+  {
+    "objectID": "software/colette/index.html",
+    "href": "software/colette/index.html",
+    "title": "colette",
+    "section": "",
+    "text": "colette is an R package with a Shiny application for a journal kept as Markdown files in a Git repository. It collects your GitHub activity, draws it with rhythm, helps you write a page per day and a review per month, and publishes them.\nColette is also who helps you write: an AI editor who can interview you about your day, and suggest a draft.\nOur journal is made with it."
+  },
+  {
+    "objectID": "software/colette/index.html#install",
+    "href": "software/colette/index.html#install",
+    "title": "colette",
+    "section": "Install",
+    "text": "Install\npak::pak(\"tadascience/colette\")\nlibrary(colette)\n\ncreate_journal(\"~/journal\", github = \"ada\", repos = c(\"ada/engine\", \"lab/*\"), name = \"Ada Lovelace\")\nrun_app(\"~/journal\")\ncolette is early work, made for our journal first, and meant to be useful for yours."
+  },
+  {
+    "objectID": "software/jupyter.display/index.html",
+    "href": "software/jupyter.display/index.html",
+    "title": "Tables and HTML",
+    "section": "",
+    "text": "With jupyter.display, data frames, tibbles and matrices show as tables in notebooks, and htmltools tags as HTML. Without it, they show as print() writes them."
+  },
+  {
+    "objectID": "software/jupyter.display/index.html#try-it",
+    "href": "software/jupyter.display/index.html#try-it",
+    "title": "Tables and HTML",
+    "section": "Try it",
+    "text": "Try it\njupyter.display is not released yet: it needs xeus-r 1.0.0, which is not out either. r-jupyter/preview installs what is merged so far, together, with a notebook to try it."
+  },
+  {
+    "objectID": "software/link/index.html",
+    "href": "software/link/index.html",
+    "title": "link",
+    "section": "",
+    "text": "Name a function or a package in a Quarto or R Markdown document, and link turns it into a link to its documentation. One chunk is enough:\nThen &lt;pkg&gt;::&lt;fun&gt;() and {&lt;pkg&gt;} become links in your text, with a tooltip. link::auto(type = \"plain\") leaves the tooltip out, and keep_pkg_prefix = FALSE drops the &lt;pkg&gt;:: from what readers see."
+  },
+  {
+    "objectID": "software/link/index.html#install",
+    "href": "software/link/index.html#install",
+    "title": "link",
+    "section": "Install",
+    "text": "Install\nlink is on CRAN:\npak::pak(\"link\")\n\n\n\nArticles about link\n\n\n\n\nFeb 26, 2024\n🔗 link\nlink is a simple R 📦 that makes it easier to include links to packages pkgdown pages"
+  },
+  {
+    "objectID": "software/lumiere/index.html",
+    "href": "software/lumiere/index.html",
+    "title": "lumiere",
+    "section": "",
+    "text": "What do you watch, and why do you like what you like? lumiere reads your Letterboxd diary and reviews into tidy tibbles, to explore with the packages you know.\nReading the diary is what works today. Details about films, from TMDB, and descriptive statistics are planned."
+  },
+  {
+    "objectID": "software/lumiere/index.html#install",
+    "href": "software/lumiere/index.html#install",
+    "title": "lumiere",
+    "section": "Install",
+    "text": "Install\npak::pak(\"tadascience/lumiere\")\nlumiere is in early development and not on CRAN. It is not affiliated with, or endorsed by, Letterboxd or TMDB. Reviews belong to their authors."
+  },
+  {
+    "objectID": "software/shinywood/index.html",
+    "href": "software/shinywood/index.html",
+    "title": "shinywood",
+    "section": "",
+    "text": "A demo video is out of date as soon as the app changes. With shinywood, the video is an R script: a scenario of clicks, typing and captions, played in the real app, in a Chrome without a window. When the app changes, run it again."
+  },
+  {
+    "objectID": "software/shinywood/index.html#install",
+    "href": "software/shinywood/index.html#install",
+    "title": "shinywood",
+    "section": "Install",
+    "text": "Install\npak::pak(\"tadascience/shinywood\")\nIt needs Chrome, and the av package or ffmpeg. shinywood is experimental and not on CRAN: the names of functions may change.\n\n\n\nArticles about shinywood\n\n\n\n\nDec 17, 2026\nThe Shinying\nshinywood is a new R package that films demo videos of Shiny apps from a script. When the app changes, run the script again."
+  },
+  {
+    "objectID": "software/skills/index.html",
+    "href": "software/skills/index.html",
+    "title": "skills",
+    "section": "",
+    "text": "A skill is a folder of instructions that Claude Code, Codex and other coding agents can follow. These are the ones we share:\nA skill that belongs to a tool lives with it, such as ask-rene with rene."
+  },
+  {
+    "objectID": "software/skills/index.html#install",
+    "href": "software/skills/index.html#install",
+    "title": "skills",
+    "section": "Install",
+    "text": "Install\nClone the repository, and link the skills you want into the directory of your agent:\ngit clone https://github.com/tadascience/skills && cd skills\nln -s \"$PWD/skills/github-profile\" ~/.claude/skills/github-profile"
+  },
+  {
+    "objectID": "software/xeus-r/index.html",
+    "href": "software/xeus-r/index.html",
+    "title": "xeus-r",
+    "section": "",
+    "text": "xeus-r runs the R code of Jupyter notebooks. It is built on xeus, a C++ implementation of the Jupyter protocol: xeus takes care of the protocol, and xeus-r of R.\nxeus-r is part of Project Jupyter, in the jupyter-xeus organisation. Romain François led its first release, in work funded by QuantStack."
+  },
+  {
+    "objectID": "software/xeus-r/index.html#install",
+    "href": "software/xeus-r/index.html#install",
+    "title": "xeus-r",
+    "section": "Install",
+    "text": "Install\nxeus-r is on conda-forge, for Linux, macOS and Windows:\nmamba create -n xeus-r -c conda-forge xeus-r jupyterlab\nmamba activate xeus-r\njupyter lab\nOr try it in your browser, with nothing to install.\n\n\n\nArticles about xeus-r\n\n\n\n\nJan 22, 2024 · Jupyter Blog\nMeet Xeus-R: a future-proof Jupyter kernel for R\nThe first release: why build a new kernel for R on xeus, and what it could do from the start."
+  },
+  {
+    "objectID": "software/shi/index.html",
+    "href": "software/shi/index.html",
+    "title": "shi",
+    "section": "",
+    "text": "shi lets C++ functions work on R’s data with the standard library: views of R vectors that algorithms and ranges apply to, and types that keep the semantics of R’s NA."
+  },
+  {
+    "objectID": "software/shi/index.html#use-it-in-a-package",
+    "href": "software/shi/index.html#use-it-in-a-package",
+    "title": "shi",
+    "section": "Use it in a package",
+    "text": "Use it in a package\nThe tada.shi package distributes the headers. Add LinkingTo: tada.shi to DESCRIPTION, and CXX_STD = CXX20 to src/Makevars.\npak::pak(\"tadascience/tada.shi\")\nshi is early work, not released yet. Data frames, matrices, attributes and environments come next."
+  },
+  {
+    "objectID": "software/jupyter.progress/index.html",
+    "href": "software/jupyter.progress/index.html",
+    "title": "Progress",
+    "section": "",
+    "text": "The bar runs along the bottom edge of the cell, like the loading indicator of a browser. Nothing goes to the output or the notebook, and it is gone when the code ends.\nProgress can also show as a notification, which stays in sight when the cell doesn’t, and in the status bar. Here, a cell asks for all three:\nCode that reports its progress, with progressr or cli, doesn’t need to know about Jupyter: jupyter.progress is a progressr handler."
+  },
+  {
+    "objectID": "software/jupyter.progress/index.html#status",
+    "href": "software/jupyter.progress/index.html#status",
+    "title": "Progress",
+    "section": "Status",
+    "text": "Status\njupyter.progress is not released yet: it needs xeus-r 1.0.0, which is not out either."
+  },
+  {
+    "objectID": "software/jupyter.statusbar/index.html",
+    "href": "software/jupyter.statusbar/index.html",
+    "title": "Status bar",
+    "section": "",
+    "text": "The state of a simulation, the data that is loaded, a job in the background: items in the status bar update while code runs, and leave nothing in the notebook.\nIn a function, local_status_item() removes the item when the function exits, even when it fails or is interrupted.\nItems travel over a protocol that doesn’t depend on R, so other kernels can use it too."
+  },
+  {
+    "objectID": "software/jupyter.statusbar/index.html#try-it",
+    "href": "software/jupyter.statusbar/index.html#try-it",
+    "title": "Status bar",
+    "section": "Try it",
+    "text": "Try it\njupyter.statusbar is not released yet: it needs xeus-r 1.0.0, which is not out either. r-jupyter/preview installs what is merged so far, together, with a notebook to try it."
+  },
+  {
+    "objectID": "software/jupyter/index.html",
+    "href": "software/jupyter/index.html",
+    "title": "jupyter",
+    "section": "",
+    "text": "jupyter does for the r-jupyter packages what tidyverse does for its own. library(jupyter) attaches hera, tables and HTML, errors, notifications and the status bar.\nOther features are yours to ask for:\nMost features need two pieces, an R package where the kernel runs and an extension where JupyterLab runs, and a missing extension fails quietly. So library(jupyter) says what works in your notebook, and jupyter_sitrep() goes through each feature, and says how to install what is missing."
+  },
+  {
+    "objectID": "software/jupyter/index.html#try-it",
+    "href": "software/jupyter/index.html#try-it",
+    "title": "jupyter",
+    "section": "Try it",
+    "text": "Try it\njupyter is not released yet: it needs xeus-r 1.0.0, which is not out either. r-jupyter/preview installs what is merged so far, together, with a notebook to try it."
+  },
+  {
     "objectID": "EDITORIAL.html",
     "href": "EDITORIAL.html",
     "title": "Editorial guidelines",
@@ -308,11 +518,186 @@
     "text": "Technical content should contribute to a sustainable open-source practice.\nWhere appropriate, acknowledge funding, explain ongoing development needs and invite collaboration.\nThe blog should help create opportunities for doing more meaningful technical work, without compromising its editorial independence."
   },
   {
+    "objectID": "software/tada.shi/index.html",
+    "href": "software/tada.shi/index.html",
+    "title": "tada.shi",
+    "section": "",
+    "text": "tada.shi is how R packages use shi, our C++20 library for interoperability with R. Add it to DESCRIPTION:\nand set CXX_STD = CXX20 in src/Makevars. Then include what you need, or everything with &lt;tada/shi/all&gt;.\nIt comes with a worked example, shi.answer, a package of C++ functions that all return 42:\nSay the name aloud and you get Tadashi Hamada, who builds Baymax in Big Hero 6."
+  },
+  {
+    "objectID": "software/tada.shi/index.html#install",
+    "href": "software/tada.shi/index.html#install",
+    "title": "tada.shi",
+    "section": "Install",
+    "text": "Install\npak::pak(\"tadascience/tada.shi\")\nIt needs a C++20 toolchain. Like shi, it is early work, not released yet."
+  },
+  {
+    "objectID": "software/hera/index.html",
+    "href": "software/hera/index.html",
+    "title": "hera",
+    "section": "",
+    "text": "hera is how R packages and notebooks talk to xeus-r: they give R objects rich representations, publish display data, and communicate with the frontend through comms."
+  },
+  {
+    "objectID": "software/hera/index.html#try-it",
+    "href": "software/hera/index.html#try-it",
+    "title": "hera",
+    "section": "Try it",
+    "text": "Try it\nhera is not released yet: it needs xeus-r 1.0.0, which is not out either. r-jupyter/preview installs what is merged so far, together, with a notebook to try it.\n\n\n\n\n\n\nWarning\n\n\n\nDon’t install hera in the R library of an older xeus-r. Those kernels come with their own package named hera, and this one would replace it."
+  },
+  {
+    "objectID": "software/iconographe/index.html",
+    "href": "software/iconographe/index.html",
+    "title": "iconographe",
+    "section": "",
+    "text": "An iconographe is the person who finds, clears and credits the pictures of a publication. iconographe does that job for the photograph at the top of your blog post: search Unsplash from R, preview the results, pick one, and get Markdown or front matter that credits the photographer.\nIt found the photographs of our latest articles, such as the roosters and the Hollywood sign."
+  },
+  {
+    "objectID": "software/iconographe/index.html#install",
+    "href": "software/iconographe/index.html#install",
+    "title": "iconographe",
+    "section": "Install",
+    "text": "Install\npak::pak(\"tadascience/iconographe\")\nYou also need a free access key from Unsplash. iconographe is experimental and not on CRAN yet. It is not affiliated with, or endorsed by, Unsplash."
+  },
+  {
+    "objectID": "software/rene/index.html",
+    "href": "software/rene/index.html",
+    "title": "rene",
+    "section": "",
+    "text": "The reviewer is a persona: a name, a GitHub account, principles, review methods and knowledge, kept in a public repository. rene runs reviews with it."
+  },
+  {
+    "objectID": "software/rene/index.html#install",
+    "href": "software/rene/index.html#install",
+    "title": "rene",
+    "section": "Install",
+    "text": "Install\ngit clone https://github.com/tadascience/rene && cd rene\nln -s \"$PWD/bin/rene\" ~/.local/bin/rene\nrene setup\nrene setup goes through what is needed, one step at a time: among others, pixi, the GitHub CLI, and the command line of an AI provider (codex, claude or vibe).\n\n\n\nArticles about rene\n\n\n\n\nDec 11, 2026\nWelcome to the team, René\nMeet tada.science’s independent AI reviewer, and what they got up to on their very first day."
+  },
+  {
+    "objectID": "software/valentine/index.html",
+    "href": "software/valentine/index.html",
+    "title": "valentine",
+    "section": "",
+    "text": "valentine writes “roses are red” poems about your favourite R packages, with the help of an AI model:\nIt talks to the model through ellmer, so you can choose which one, and need an API key for it."
+  },
+  {
+    "objectID": "software/valentine/index.html#install",
+    "href": "software/valentine/index.html#install",
+    "title": "valentine",
+    "section": "Install",
+    "text": "Install\nvalentine is on CRAN:\npak::pak(\"valentine\")\n\n\n\nArticles about valentine\n\n\n\n\nFeb 14, 2024\n🌹 Spread the 💜 for R 📦 with valentine::roses()\nvalentine is a small R packages that uses ChatGPT via the openai package to generate roses are red ... poetry about R packages."
+  },
+  {
+    "objectID": "software/jupyter.htmlwidgets/index.html",
+    "href": "software/jupyter.htmlwidgets/index.html",
+    "title": "htmlwidgets",
+    "section": "",
+    "text": "htmlwidgets, such as leaflet maps or DT tables, show live in the notebook. They send their inputs back to R, and R can update them, as in Shiny but without a Shiny server.\nThe proxies of widget packages, such as leafletProxy(), work too. A page that is reloaded shows the widget live again while the kernel runs."
+  },
+  {
+    "objectID": "software/jupyter.htmlwidgets/index.html#try-it",
+    "href": "software/jupyter.htmlwidgets/index.html#try-it",
+    "title": "htmlwidgets",
+    "section": "Try it",
+    "text": "Try it\njupyter.htmlwidgets is not released yet: it needs xeus-r 1.0.0, which is not out either. Its own preview installs everything it needs, with a notebook to try it."
+  },
+  {
+    "objectID": "software/jupyter.conflicted/index.html",
+    "href": "software/jupyter.conflicted/index.html",
+    "title": "Conflicts",
+    "section": "",
+    "text": "When dplyr and stats both have a filter(), conflicted makes you choose. jupyter.conflicted brings that choice to the notebook: conflicts show in a sidebar before you run into them, and you resolve them with a click.\nThis is an experiment. Its design and open questions are in r-jupyter/roadmap#19."
+  },
+  {
+    "objectID": "software/jupyter.conflicted/index.html#try-it",
+    "href": "software/jupyter.conflicted/index.html#try-it",
+    "title": "Conflicts",
+    "section": "Try it",
+    "text": "Try it\njupyter.conflicted is not released yet: it needs xeus-r 1.0.0, which is not out either. Its own preview installs everything it needs, with a notebook to try it.\n\n\n\nArticles about Conflicts\n\n\n\n\nDec 17, 2026\nA conflicted feature for Jupyter\nconflicted 1.3.0 is out, and it made me wonder what JupyterLab could add to it. An experiment, and what it left behind."
+  },
+  {
+    "objectID": "software/react/index.html",
+    "href": "software/react/index.html",
+    "title": "react",
+    "section": "",
+    "text": "In a Shiny server, input$n is easy to spot, but a call to a reactive expression looks like any other call. With react, it doesn’t:\nreact[dataInput] and react[dataInput()] do the same, depending on your taste."
+  },
+  {
+    "objectID": "software/react/index.html#install",
+    "href": "software/react/index.html#install",
+    "title": "react",
+    "section": "Install",
+    "text": "Install\nreact is on CRAN:\npak::pak(\"react\")\n\n\n\nArticles about react\n\n\n\n\nFeb 9, 2024\n📦 react\nreact is a tiny package that intends to help with shiny reactivity"
+  },
+  {
+    "objectID": "software/trailer/index.html",
+    "href": "software/trailer/index.html",
+    "title": "trailer",
+    "section": "",
+    "text": "A tour is a series of scenes: a title, a text, and what to point at."
+  },
+  {
+    "objectID": "software/trailer/index.html#install",
+    "href": "software/trailer/index.html#install",
+    "title": "trailer",
+    "section": "Install",
+    "text": "Install\npak::pak(\"tadascience/trailer\")\ntrailer is experimental and not on CRAN."
+  },
+  {
+    "objectID": "software/rhythm/index.html",
+    "href": "software/rhythm/index.html",
+    "title": "rhythm",
+    "section": "",
+    "text": "rhythm draws a row per activity, a dot for each moment it was active, and a ribbon where it went on. The darker the ribbon, the more happened.\nIt is descriptive, not prescriptive: it has no scores, no goals and no opinion on what a good rhythm is.\nAll it needs is a data frame with a time and an activity. github_activity() makes one from what somebody did on GitHub:\nGraphs are ggplot2 graphs, so themes and scales work as usual. The daily graphs of our journal are made with it."
+  },
+  {
+    "objectID": "software/rhythm/index.html#install",
+    "href": "software/rhythm/index.html#install",
+    "title": "rhythm",
+    "section": "Install",
+    "text": "Install\npak::pak(\"tadascience/rhythm\")\nrhythm is not on CRAN yet.\n\n\n\nArticles about rhythm\n\n\n\n\nDec 14, 2026\nFinding your rhythm with R\nrhythm is a new R package that draws when things happened. A day, a week and a month of my own activity."
+  },
+  {
+    "objectID": "software/jupyter.widgets/index.html",
+    "href": "software/jupyter.widgets/index.html",
+    "title": "Jupyter widgets",
+    "section": "",
+    "text": "The controls of ipywidgets, for R, shown by JupyterLab’s own widget manager. Each one is an R6 object that keeps its values in sync with the notebook.\ninteract() makes the controls of a function from its arguments, and shows its result, plots included:"
+  },
+  {
+    "objectID": "software/jupyter.widgets/index.html#try-it",
+    "href": "software/jupyter.widgets/index.html#try-it",
+    "title": "Jupyter widgets",
+    "section": "Try it",
+    "text": "Try it\njupyter.widgets is not released yet: it needs xeus-r 1.0.0, which is not out either. Its own preview installs everything it needs, with a notebook to try it."
+  },
+  {
+    "objectID": "software/jupyter.errors/index.html",
+    "href": "software/jupyter.errors/index.html",
+    "title": "Errors",
+    "section": "",
+    "text": "The error that ends a cell shows as a panel: the message and its causes on the left, the backtrace on the right. The kernel gives its structure, and the jupyterlab-r-errors extension shows it.\nThe jupyter.errors package does the same from R, for the last error, once its output is gone, and for the errors that your code catches:\nFrontends without the extension show text, as R does outside a kernel."
+  },
+  {
+    "objectID": "software/jupyter.errors/index.html#try-it",
+    "href": "software/jupyter.errors/index.html#try-it",
+    "title": "Errors",
+    "section": "Try it",
+    "text": "Try it\njupyter.errors is not released yet: it needs xeus-r 1.0.0, which is not out either. r-jupyter/preview installs what is merged so far, together, with a notebook to try it."
+  },
+  {
+    "objectID": "software/jupyter.run/index.html",
+    "href": "software/jupyter.run/index.html",
+    "title": "Clickable code",
+    "section": "",
+    "text": "R messages often suggest code to run, such as rlang::last_trace() after an error. cli can make it a link, which RStudio and Positron run in the console. In Jupyter, nothing handles these links yet.\njupyter.run would, for every package that uses cli’s {.run} links:\n\na click runs the code in the notebook’s R session;\nR knows which links the session made, so that a saved or shared notebook can’t pass its own links for them.\n\nThere is no code yet. What a click may run, and how trust is asked and remembered, are still open: the design is in r-jupyter/roadmap#16."
+  },
+  {
     "objectID": "posts/2024-02-26-link/index.html",
     "href": "posts/2024-02-26-link/index.html",
     "title": "🔗 link",
     "section": "",
-    "text": "link  is a simple goofy R 📦 that makes it simple to include links to packages, e.g.   tidyverse ,   dplyr  and function calls   summarise()    ggplot()  in your .Rmd or .qmd files.\nThis works by setting the   knitr  text hook with   auto()  somewhere in your document. You can learn more about   knitr  hooks in the Writing knitr hooks article from Danielle Navarro’s Notes from a data witch blog.\n```{r}\n#| echo: false\nlink::auto(keep_braces = FALSE, keep_pkg_prefix = FALSE)\n```\nThe defaults keep_braces = TRUE and keep_pkg_prefix keeps the braces around the 📦 names and the package prefix in the calls. This is popular style but I don’t like it and find it too noisy.\n  link  is heavily based on   downlit  and especially   href_package()  and   autolink()  which do the actual work. We just go the extra mile and make this automatic by means of a   knitr  hook.\nThis very article uses   auto() , i.e. here is how it looks in rstudio:\n\n\n\n\n\n\n\n\nPreviously\n\n\n\n\n\nFeb 17, 2024\n🥩 raw strings 🧶\n\n\n\n\n\n\nFeb 15, 2024\n🧢 httr2::req_perform_stream(round = ) ⚾️\n\n\n\n\n\n\nFeb 14, 2024\n🌹 Spread the 💜 for R 📦 with valentine::roses()\nvalentine is a small R packages that uses ChatGPT via the openai package to generate roses are red … poetry about R packages."
+    "text": "link  is a simple goofy R 📦 that makes it simple to include links to packages, e.g.   tidyverse ,   dplyr  and function calls   summarise()    ggplot()  in your .Rmd or .qmd files.\nThis works by setting the   knitr  text hook with   auto()  somewhere in your document. You can learn more about   knitr  hooks in the Writing knitr hooks article from Danielle Navarro’s Notes from a data witch blog.\n```{r}\n#| echo: false\nlink::auto(keep_braces = FALSE, keep_pkg_prefix = FALSE)\n```\nThe defaults keep_braces = TRUE and keep_pkg_prefix keeps the braces around the 📦 names and the package prefix in the calls. This is popular style but I don’t like it and find it too noisy.\n  link  is heavily based on   downlit  and especially   href_package()  and   autolink()  which do the actual work. We just go the extra mile and make this automatic by means of a   knitr  hook.\nThis very article uses   auto() , i.e. here is how it looks in rstudio:\n\n\n\n\n\n\n\n\nIn this article\n\n\n\nlink\nTurn the functions and packages named in a document into links.\nRReleased\n\n\n\nPreviously\n\n\n\n\n\nFeb 17, 2024\n🥩 raw strings 🧶\n\n\n\n\n\n\nFeb 15, 2024\n🧢 httr2::req_perform_stream(round = ) ⚾️\n\n\n\n\n\n\nFeb 14, 2024\n🌹 Spread the 💜 for R 📦 with valentine::roses()\nvalentine is a small R packages that uses ChatGPT via the openai package to generate roses are red … poetry about R packages."
   },
   {
     "objectID": "posts/2024-01-29-welcome-to-the-tadaverse/index.html",
@@ -326,7 +711,7 @@
     "href": "posts/2024-02-09-react/index.html",
     "title": "📦 react",
     "section": "",
-    "text": "I’ve had a few opportunities to do some shiny apps recently, and an old itch resurfaced, and so what I tend to do in those situations is make a package 📦, so let me introduce the react package. it’s on CRAN already, so you can get it the usual ways.\nPerhaps you are here because you believe this has something to do with React, and in that case I’m sorry to disappoint. However, please stay, I won’t use much of your time 🐇.\nTake this code for a simple shiny server function:\n\nserver &lt;- function(input, output) {\n\n  dataInput &lt;- reactive({\n    getSymbols(input$symb, src = \"yahoo\",\n               from = input$dates[1],\n               to = input$dates[2],\n               auto.assign = FALSE)\n  })\n\n  output$plot &lt;- renderPlot({\n    chartSeries(dataInput(), theme = chartTheme(\"white\"),\n                type = \"line\", log.scale = input$log, TA = NULL)\n  })\n\n}\n\nIt defines the dataInput reactive, and then uses it in the renderPlot(expr=) context by calling the function, i.e. dataInput() . The issue that I have with this is that one cannot distinguish easily between a call to a reactive expression, and a simple function call, e.g. a geom_point() call.\nThe react package is there to help with this insignificant problem. Given the same reactive, with this 📦 you can instead invoke it with one of these forms: react$dataInput , react[dataInput] or react[dataInput()] so that the server code becomes for example:\n\nserver &lt;- function(input, output) {\n\n  dataInput &lt;- reactive({\n    getSymbols(input$symb, src = \"yahoo\",\n               from = input$dates[1],\n               to = input$dates[2],\n               auto.assign = FALSE)\n  })\n\n  output$plot &lt;- renderPlot({\n    chartSeries(react$dataInput, theme = chartTheme(\"white\"),\n                type = \"line\", log.scale = input$log, TA = NULL)\n  })\n\n}\n\nWhat I like about this is that it makes inputs and reactive look more alike, and also makes it easier to search for reactive calls in your ide, etc …\nThe dev version also make react an identity function, so that you can have a 4th alternative: react(dataInput()) and here the idea is that you’d also wrap inputs, e.g. react(input$symb) for improved discoverability. This will, unless I realize it’s dumb 😵‍💫 be released in the spring 🌱 version of react\n\n\n\nPreviously\n\n\n\n\n\nFeb 4, 2024\nsnitch\nThe experimental snitch 📦 spies on functions and packages. The name and logo are inspired from the Harry Potter world.\n\n\n\n\n\nFeb 2, 2024\ntada::verse() poetry\nThe tada::verse() function writes poetry️ 🦋 about your R package 📦.\n\n\n\n\n\nJan 31, 2024\nJanuary 2024\n📆 wrapping up january 2024 at tada⬢science, this was a busy month 🎉"
+    "text": "I’ve had a few opportunities to do some shiny apps recently, and an old itch resurfaced, and so what I tend to do in those situations is make a package 📦, so let me introduce the react package. it’s on CRAN already, so you can get it the usual ways.\nPerhaps you are here because you believe this has something to do with React, and in that case I’m sorry to disappoint. However, please stay, I won’t use much of your time 🐇.\nTake this code for a simple shiny server function:\n\nserver &lt;- function(input, output) {\n\n  dataInput &lt;- reactive({\n    getSymbols(input$symb, src = \"yahoo\",\n               from = input$dates[1],\n               to = input$dates[2],\n               auto.assign = FALSE)\n  })\n\n  output$plot &lt;- renderPlot({\n    chartSeries(dataInput(), theme = chartTheme(\"white\"),\n                type = \"line\", log.scale = input$log, TA = NULL)\n  })\n\n}\n\nIt defines the dataInput reactive, and then uses it in the renderPlot(expr=) context by calling the function, i.e. dataInput() . The issue that I have with this is that one cannot distinguish easily between a call to a reactive expression, and a simple function call, e.g. a geom_point() call.\nThe react package is there to help with this insignificant problem. Given the same reactive, with this 📦 you can instead invoke it with one of these forms: react$dataInput , react[dataInput] or react[dataInput()] so that the server code becomes for example:\n\nserver &lt;- function(input, output) {\n\n  dataInput &lt;- reactive({\n    getSymbols(input$symb, src = \"yahoo\",\n               from = input$dates[1],\n               to = input$dates[2],\n               auto.assign = FALSE)\n  })\n\n  output$plot &lt;- renderPlot({\n    chartSeries(react$dataInput, theme = chartTheme(\"white\"),\n                type = \"line\", log.scale = input$log, TA = NULL)\n  })\n\n}\n\nWhat I like about this is that it makes inputs and reactive look more alike, and also makes it easier to search for reactive calls in your ide, etc …\nThe dev version also make react an identity function, so that you can have a 4th alternative: react(dataInput()) and here the idea is that you’d also wrap inputs, e.g. react(input$symb) for improved discoverability. This will, unless I realize it’s dumb 😵‍💫 be released in the spring 🌱 version of react\n\n\n\nIn this article\n\n\n\nreact\nCall reactive expressions as react$foo, so that they are easy to spot.\nRReleased\n\n\n\nPreviously\n\n\n\n\n\nFeb 4, 2024\nsnitch\nThe experimental snitch 📦 spies on functions and packages. The name and logo are inspired from the Harry Potter world.\n\n\n\n\n\nFeb 2, 2024\ntada::verse() poetry\nThe tada::verse() function writes poetry️ 🦋 about your R package 📦.\n\n\n\n\n\nJan 31, 2024\nJanuary 2024\n📆 wrapping up january 2024 at tada⬢science, this was a busy month 🎉"
   },
   {
     "objectID": "posts/2026-12-11-welcome-rene/index.html",
@@ -361,7 +746,7 @@
     "href": "posts/2026-12-11-welcome-rene/index.html#welcome-aboard-rené",
     "title": "Welcome to the team, René",
     "section": "🥳 Welcome aboard, René",
-    "text": "🥳 Welcome aboard, René\nRené was born today and already has a job 🙄. Be kind: they will get a little better every day, and any miss will be fixed 🌱. So, René: welcome to tada⬢science. We are very glad you are here. 💗\nRené will not be alone for long. Colette, our technical editor and chronicler, will join soon enough. Where René questions the code, Colette questions the thinking. But that is a story for another day. 🤫\nIf you see @rene-tada on one of your pull requests, say hello.\nMeet René · The rene command line\nRené was curious about this very article, too. Read their review.\n\n\n\nPreviously\n\n\n\n\n\nMar 2, 2024\nFebruary 2024\n📆 february 2024 tada⬢ science wrap up 🎉\n\n\n\n\n\nFeb 26, 2024\n🔗 link\nlink is a simple R 📦 that makes it easier to include links to packages pkgdown pages\n\n\n\n\n\nFeb 17, 2024\n🥩 raw strings 🧶"
+    "text": "🥳 Welcome aboard, René\nRené was born today and already has a job 🙄. Be kind: they will get a little better every day, and any miss will be fixed 🌱. So, René: welcome to tada⬢science. We are very glad you are here. 💗\nRené will not be alone for long. Colette, our technical editor and chronicler, will join soon enough. Where René questions the code, Colette questions the thinking. But that is a story for another day. 🤫\nIf you see @rene-tada on one of your pull requests, say hello.\nMeet René · The rene command line\nRené was curious about this very article, too. Read their review.\n\n\n\nIn this article\n\nr\n\nrene\nA command line for an independent AI reviewer of pull requests.\nPythonIn development\n\n\n\nPreviously\n\n\n\n\n\nMar 2, 2024\nFebruary 2024\n📆 february 2024 tada⬢ science wrap up 🎉\n\n\n\n\n\nFeb 26, 2024\n🔗 link\nlink is a simple R 📦 that makes it easier to include links to packages pkgdown pages\n\n\n\n\n\nFeb 17, 2024\n🥩 raw strings 🧶"
   },
   {
     "objectID": "posts/2026-12-14-finding-your-rhythm-with-r/index.html",
@@ -410,7 +795,7 @@
     "href": "posts/2026-12-14-finding-your-rhythm-with-r/index.html#it-is-a-ggplot",
     "title": "Finding your rhythm with R",
     "section": "It is a ggplot",
-    "text": "It is a ggplot\nSo change it with +:\n\nplot(december, extent = \"activity\") +\n  theme_rhythm(accent = \"#315CB2\")\n\n\n\n\n\n\n\n\nrhythm is brand new and not on CRAN yet. It also draws quarters and years. I vibe wrote it using Claude Code, which explains some of the dark ribbons too.\nTry it on your own month, and tell me what is missing.\n\n\n\nPreviously\n\n\n\n\n\nDec 11, 2026\nWelcome to the team, René\nMeet tada.science’s independent AI reviewer, and what they got up to on their very first day.\n\n\n\n\n\nMar 2, 2024\nFebruary 2024\n📆 february 2024 tada⬢ science wrap up 🎉\n\n\n\n\n\nFeb 26, 2024\n🔗 link\nlink is a simple R 📦 that makes it easier to include links to packages pkgdown pages"
+    "text": "It is a ggplot\nSo change it with +:\n\nplot(december, extent = \"activity\") +\n  theme_rhythm(accent = \"#315CB2\")\n\n\n\n\n\n\n\n\nrhythm is brand new and not on CRAN yet. It also draws quarters and years. I vibe wrote it using Claude Code, which explains some of the dark ribbons too.\nTry it on your own month, and tell me what is missing.\n\n\n\nIn this article\n\n\n\nrhythm\nDraw when things happened, over a day, a week, a month, a quarter or a year.\nRIn development\n\n\n\nPreviously\n\n\n\n\n\nDec 11, 2026\nWelcome to the team, René\nMeet tada.science’s independent AI reviewer, and what they got up to on their very first day.\n\n\n\n\n\nMar 2, 2024\nFebruary 2024\n📆 february 2024 tada⬢ science wrap up 🎉\n\n\n\n\n\nFeb 26, 2024\n🔗 link\nlink is a simple R 📦 that makes it easier to include links to packages pkgdown pages"
   },
   {
     "objectID": "posts/2024-01-31-january-2024/index.html",
@@ -501,7 +886,7 @@
     "href": "posts/2026-12-17-a-conflicted-feature-for-jupyter/index.html#try-it",
     "title": "A conflicted feature for Jupyter",
     "section": "Try it",
-    "text": "Try it\nYou don’t have to wait 🎅 for xeus-r 1.0.0 to try this. With pixi, on macOS or Linux, the preview builds everything in one folder, and opens the notebook of the screenshots:\ngit clone https://github.com/r-jupyter/jupyterlab-r-conflicted\ncd jupyterlab-r-conflicted\npixi run preview\nThe design, and what we don’t know yet, are in the roadmap. Tell us there if you would do it differently, or if there is another package you would like to see in a notebook this way. Or if you’re just … conflicted.\n\n\n\nPreviously\n\n\n\n\n\nDec 14, 2026\nFinding your rhythm with R\nrhythm is a new R package that draws when things happened. A day, a week and a month of my own activity.\n\n\n\n\n\nDec 11, 2026\nWelcome to the team, René\nMeet tada.science’s independent AI reviewer, and what they got up to on their very first day.\n\n\n\n\n\nMar 2, 2024\nFebruary 2024\n📆 february 2024 tada⬢ science wrap up 🎉"
+    "text": "Try it\nYou don’t have to wait 🎅 for xeus-r 1.0.0 to try this. With pixi, on macOS or Linux, the preview builds everything in one folder, and opens the notebook of the screenshots:\ngit clone https://github.com/r-jupyter/jupyterlab-r-conflicted\ncd jupyterlab-r-conflicted\npixi run preview\nThe design, and what we don’t know yet, are in the roadmap. Tell us there if you would do it differently, or if there is another package you would like to see in a notebook this way. Or if you’re just … conflicted.\n\n\n\nIn this article\n\n\n\nConflicts\nAn experiment to see and resolve the conflicts of the conflicted package in a notebook.\nR, TypeScriptIn development\n\n\n\nPreviously\n\n\n\n\n\nDec 14, 2026\nFinding your rhythm with R\nrhythm is a new R package that draws when things happened. A day, a week and a month of my own activity.\n\n\n\n\n\nDec 11, 2026\nWelcome to the team, René\nMeet tada.science’s independent AI reviewer, and what they got up to on their very first day.\n\n\n\n\n\nMar 2, 2024\nFebruary 2024\n📆 february 2024 tada⬢ science wrap up 🎉"
   },
   {
     "objectID": "posts.html",
