@@ -3,6 +3,7 @@ project:
   # Quarto does not see the images of cards drawn by assets/software.lua.
   resources:
     - assets/images/software/*
+  post-render: assets/fingerprint.lua
 
 website:
   # Plain text: it ends up in browser tabs, search results and shared links.

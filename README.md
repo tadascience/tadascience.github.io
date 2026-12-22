@@ -40,6 +40,7 @@ Computational outputs are cached using Quarto's freeze mechanism.
 | `posts/` | Blog articles |
 | `software/` | Software pages, listed in `software/_software.yml` |
 | `styles.css` | Custom styling |
+| `assets/fingerprint.lua` | After a render, adds a version to the address of `styles.css`, so that browsers do not mix new pages with old styles |
 | `assets/images/team/` | Copies of the avatars in [tadascience/team](https://github.com/tadascience/team) |
 | `_extensions/` | Quarto extensions |
 | `_freeze/` | Frozen computational outputs |
