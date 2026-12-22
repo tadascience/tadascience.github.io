@@ -1,0 +1,37 @@
+---
+title: "jupyter"
+description: "Attach the r-jupyter packages, and check which features work in your notebook."
+software:
+  language: R
+  status: In development
+  logo: jupyter.svg
+  repository: r-jupyter/jupyter
+  documentation: https://r-jupyter.github.io/jupyter/
+  people: [Romain François]
+---
+
+jupyter does for the r-jupyter packages what tidyverse does for its own.
+`library(jupyter)` attaches [hera](../hera/index.qmd),
+[tables and HTML](../jupyter.display/index.qmd),
+[errors](../jupyter.errors/index.qmd),
+[notifications](../jupyter.notifications/index.qmd) and the
+[status bar](../jupyter.statusbar/index.qmd).
+
+Other features are yours to ask for:
+
+```r
+jupyter::setup("conflicted")
+```
+
+![](setup.png){.tada-screenshot fig-alt="The output of jupyter::setup() with conflicted in a notebook: errors, notifications and the status bar are ticked as core features, and conflicts as an additional one"}
+
+Most features need two pieces, an R package where the kernel runs and an
+extension where JupyterLab runs, and a missing extension fails quietly. So
+`library(jupyter)` says what works in your notebook, and `jupyter_sitrep()`
+goes through each feature, and says how to install what is missing.
+
+## Try it
+
+jupyter is not released yet: it needs xeus-r 1.0.0, which is not out either.
+[r-jupyter/preview](https://github.com/r-jupyter/preview) installs what is
+merged so far, together, with a notebook to try it.

@@ -1,0 +1,46 @@
+---
+title: "hera"
+description: "Extend the kernel from R: rich representations, display data and comms."
+software:
+  language: R
+  status: In development
+  logo: hera.svg
+  repository: r-jupyter/hera
+  documentation: https://r-jupyter.github.io/hera/
+  people: [Romain François]
+---
+
+hera is how R packages and notebooks talk to [xeus-r](../xeus-r/index.qmd):
+they give R objects rich representations, publish display data, and
+communicate with the frontend through comms.
+
+```r
+library(hera)
+
+# Shown in the cell's output, or printed outside a notebook
+display(head(mtcars))
+
+# Plots of this cell only are 4 inches wide
+cell_options(jupyter.plot_width = 4)
+```
+
+![](peacock.png){.tada-screenshot fig-alt="A notebook cell that calls peacock(), and under it a peacock with nine feathers spread out"}
+
+- The kernel works without hera, and hera's functions degrade gracefully
+  outside a kernel, so packages can depend on it.
+- A package represents its own classes with methods of `mime_types()` and
+  `mime_bundle()`:
+  [A peacock in your notebook](https://r-jupyter.github.io/hera/articles/representations.html)
+  goes through the example above.
+- `local_mock_kernel()` stands in for the kernel, to test notebook code.
+
+## Try it
+
+hera is not released yet: it needs xeus-r 1.0.0, which is not out either.
+[r-jupyter/preview](https://github.com/r-jupyter/preview) installs what is
+merged so far, together, with a notebook to try it.
+
+::: {.callout-warning}
+Don't install hera in the R library of an older xeus-r. Those kernels come
+with their own package named hera, and this one would replace it.
+:::

@@ -1,0 +1,33 @@
+---
+title: "link"
+description: "Turn the functions and packages named in a document into links."
+software:
+  language: R
+  status: Released
+  logo: link.png
+  category: link
+  repository: tadascience/link
+  documentation: https://link.tada.science/
+  people: [Romain François]
+---
+
+Name a function or a package in a Quarto or R Markdown document, and link turns
+it into a link to its documentation. One chunk is enough:
+
+````markdown
+```{{r, echo = FALSE}}
+link::auto()
+```
+````
+
+Then `<pkg>::<fun>()` and `{<pkg>}` become links in your text, with a tooltip.
+`link::auto(type = "plain")` leaves the tooltip out, and
+`keep_pkg_prefix = FALSE` drops the `<pkg>::` from what readers see.
+
+## Install
+
+link is on CRAN:
+
+```r
+pak::pak("link")
+```

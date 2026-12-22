@@ -1,0 +1,37 @@
+---
+title: "Errors"
+description: "R errors as panels, with their message and backtrace side by side."
+software:
+  language: R, TypeScript
+  status: In development
+  logo: jupyter.errors.svg
+  repository: [r-jupyter/jupyter.errors, r-jupyter/jupyterlab-r-errors]
+  people: [Romain François]
+---
+
+The error that ends a cell shows as a panel: the message and its causes on the
+left, the backtrace on the right. The kernel gives its structure, and the
+jupyterlab-r-errors extension shows it.
+
+![](errors.png){.tada-screenshot fig-alt="Two errors in a notebook, as red panels: the message and its cause on the left, the backtrace on the right"}
+
+The jupyter.errors package does the same from R, for the last error, once its
+output is gone, and for the errors that your code catches:
+
+```r
+library(jupyter.errors)
+
+last_error()
+
+for (file in files) {
+  tryCatch(process(file), error = show_error)
+}
+```
+
+Frontends without the extension show text, as R does outside a kernel.
+
+## Try it
+
+jupyter.errors is not released yet: it needs xeus-r 1.0.0, which is not out either.
+[r-jupyter/preview](https://github.com/r-jupyter/preview) installs what is
+merged so far, together, with a notebook to try it.

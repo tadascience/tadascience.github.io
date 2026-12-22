@@ -1,0 +1,35 @@
+---
+title: "Progress"
+description: "The progress of R code, as a thin bar on the cell that runs it."
+software:
+  language: R, TypeScript
+  status: In development
+  logo: jupyter.progress.svg
+  repository: [r-jupyter/jupyter.progress, r-jupyter/jupyterlab-r-progress]
+  documentation: https://r-jupyter.github.io/jupyter.progress/
+  people: [Romain François]
+---
+
+The bar runs along the bottom edge of the cell, like the loading indicator of
+a browser. Nothing goes to the output or the notebook, and it is gone when the
+code ends.
+
+```r
+jupyter::setup("progress")
+
+purrr::walk(1:100, \(i) Sys.sleep(0.1), .progress = TRUE)
+```
+
+Progress can also show as a [notification](../jupyter.notifications/index.qmd),
+which stays in sight when the cell doesn't, and in the
+[status bar](../jupyter.statusbar/index.qmd). Here, a cell asks for all three:
+
+![](progress.png){.tada-screenshot fig-alt="A bar along the bottom edge of the running cell, a notification that says Running R code (68%), and the same in the status bar"}
+
+Code that reports its progress, with progressr or cli, doesn't need to know
+about Jupyter: jupyter.progress is a
+[progressr](https://progressr.futureverse.org) handler.
+
+## Status
+
+jupyter.progress is not released yet: it needs xeus-r 1.0.0, which is not out either.

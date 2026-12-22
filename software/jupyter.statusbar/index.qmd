@@ -1,0 +1,41 @@
+---
+title: "Status bar"
+description: "Items in the status bar of JupyterLab, updated from R."
+software:
+  language: R, TypeScript
+  status: In development
+  logo: jupyter.statusbar.svg
+  repository: [r-jupyter/jupyter.statusbar, r-jupyter/jupyterlab-r-statusbar]
+  documentation: https://r-jupyter.github.io/jupyter.statusbar/
+  people: [Romain François]
+---
+
+The state of a simulation, the data that is loaded, a job in the background:
+items in the status bar update while code runs, and leave nothing in the
+notebook.
+
+```r
+library(jupyter.statusbar)
+
+item <- status_item("Starting", align = "right")
+for (i in seq_len(100)) {
+  Sys.sleep(0.05)
+  item$update(sprintf("Computing: %d%%", i))
+}
+item$remove()
+```
+
+![](statusbar.png){.tada-screenshot fig-alt="JupyterLab while a cell runs: its status bar, at the bottom, says Simulating: 40%"}
+
+In a function, `local_status_item()` removes the item when the function exits,
+even when it fails or is interrupted.
+
+Items travel over a
+[protocol](https://github.com/r-jupyter/jupyterlab-r-statusbar/blob/main/PROTOCOL.md)
+that doesn't depend on R, so other kernels can use it too.
+
+## Try it
+
+jupyter.statusbar is not released yet: it needs xeus-r 1.0.0, which is not out either.
+[r-jupyter/preview](https://github.com/r-jupyter/preview) installs what is
+merged so far, together, with a notebook to try it.

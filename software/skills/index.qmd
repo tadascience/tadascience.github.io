@@ -1,0 +1,32 @@
+---
+title: "skills"
+description: "Skills for AI coding agents, as folders of plain Markdown."
+software:
+  language: Markdown
+  status: In development
+  repository: tadascience/skills
+  people: [Romain François]
+---
+
+A skill is a folder of instructions that Claude Code, Codex and other coding
+agents can follow. These are the ones we share:
+
+- [github-profile](https://github.com/tadascience/skills/blob/main/skills/github-profile/SKILL.md)
+  researches, writes and maintains a GitHub identity: profile, pinned
+  repositories, and the repositories they lead to.
+- [github-membership](https://github.com/tadascience/skills/blob/main/skills/github-membership/SKILL.md)
+  audits the members of an organisation and their permissions.
+
+A skill that belongs to a tool lives with it, such as
+[ask-rene](https://github.com/tadascience/rene/tree/main/skills/ask-rene) with
+[rene](../rene/index.qmd).
+
+## Install
+
+Clone the repository, and link the skills you want into the directory of your
+agent:
+
+```sh
+git clone https://github.com/tadascience/skills && cd skills
+ln -s "$PWD/skills/github-profile" ~/.claude/skills/github-profile
+```

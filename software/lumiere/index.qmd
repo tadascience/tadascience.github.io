@@ -1,0 +1,38 @@
+---
+title: "lumiere"
+description: "Shed light on your cinematic universe, from your Letterboxd diary."
+software:
+  language: R
+  status: In development
+  repository: tadascience/lumiere
+  people: [Romain François]
+---
+
+What do you watch, and why do you like what you like? lumiere reads your
+[Letterboxd](https://letterboxd.com) diary and reviews into tidy tibbles, to
+explore with the packages you know.
+
+```r
+library(lumiere)
+library(dplyr)
+
+# Your full history, from your own export
+diary <- read_letterboxd_export("letterboxd-your_name.zip")
+
+# Or the latest entries of a public profile
+read_letterboxd("cunkoncinema") |>
+  filter(rating == 1) |>
+  select(title, year, review)
+```
+
+Reading the diary is what works today. Details about films, from TMDB, and
+descriptive statistics are planned.
+
+## Install
+
+```r
+pak::pak("tadascience/lumiere")
+```
+
+lumiere is in early development and not on CRAN. It is not affiliated with, or
+endorsed by, Letterboxd or TMDB. Reviews belong to their authors.

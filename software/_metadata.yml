@@ -1,0 +1,10 @@
+page-layout: article
+# The cards, and the header and articles of a project: assets/software.lua.
+filters:
+  - ../assets/software.lua
+format:
+  html:
+    template-partials:
+      - ../assets/software/title-block.html
+avatars:
+  "Romain François": /assets/images/romain.jpeg

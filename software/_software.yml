@@ -1,0 +1,35 @@
+# The cards of the /software/ page, by group and in order, drawn by
+# assets/software.lua. Each name is a page, software/<name>/index.qmd, whose
+# front matter has the title and description of the project and, under
+# `software`:
+#
+#   language
+#   status         Released, In development or Design stage
+#   repository     on GitHub: one, or a list
+#   documentation  the address of its website, if any
+#   logo           a file of assets/images/software/. Without one, a hexagon
+#                  with the first letter of the title
+#   people         who is behind it
+#   contributors   true to credit them too, with a link to their list
+#   category       articles with this category are about the project
+#   posts          other articles about it, by folder name
+#   articles       those published elsewhere, with a title, url, source, date,
+#                  description and image
+groups:
+  jupyter:
+    - xeus-r
+    - hera
+    - jupyter
+    - jupyter.display
+    - jupyter.errors
+    - jupyter.notifications
+    - jupyter.statusbar
+    - jupyter.progress
+    - jupyter.htmlwidgets
+    - jupyter.widgets
+    - jupyter.conflicted
+    - jupyter.run
+  cpp: [shi, tada.shi]
+  shiny: [shinywood, trailer, react]
+  packages: [rhythm, iconographe, lumiere, link, valentine]
+  agents: [rene, colette, skills]

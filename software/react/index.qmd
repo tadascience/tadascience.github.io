@@ -1,0 +1,38 @@
+---
+title: "react"
+description: "Call reactive expressions as react$foo, so that they are easy to spot."
+software:
+  language: R
+  status: Released
+  logo: react.png
+  category: react
+  repository: tadascience/react
+  documentation: https://react.tada.science/
+  people: [Romain François]
+---
+
+In a Shiny server, `input$n` is easy to spot, but a call to a reactive
+expression looks like any other call. With react, it doesn't:
+
+```r
+server <- function(input, output) {
+  dataInput <- reactive({
+    getSymbols(input$symb, src = "yahoo", auto.assign = FALSE)
+  })
+
+  output$plot <- renderPlot({
+    chartSeries(react$dataInput)
+  })
+}
+```
+
+`react[dataInput]` and `react[dataInput()]` do the same, depending on your
+taste.
+
+## Install
+
+react is on CRAN:
+
+```r
+pak::pak("react")
+```

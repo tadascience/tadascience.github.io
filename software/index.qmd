@@ -1,0 +1,59 @@
+---
+title: "Software"
+description: "What we build, in the open: from the foundations of R to the odd poem about a package."
+page-layout: full
+toc: false
+body-classes: tada-software
+---
+
+::: {.tada-section}
+
+## R in Jupyter. {#jupyter}
+
+R as a first-class citizen in Jupyter, in the
+[r-jupyter](https://github.com/r-jupyter) organisation: R packages, and the
+JupyterLab extensions that go with them. The features need the next release
+of xeus-r, which is not out yet.
+
+::: {.software-cards group="jupyter"}
+:::
+
+:::
+
+::: {.tada-section}
+
+## R and C++.
+
+::: {.software-cards group="cpp"}
+:::
+
+:::
+
+::: {.tada-section}
+
+## Shiny.
+
+::: {.software-cards group="shiny"}
+:::
+
+:::
+
+::: {.tada-section}
+
+## Packages for R users.
+
+::: {.software-cards group="packages"}
+:::
+
+:::
+
+::: {.tada-section}
+
+## Working with AI agents.
+
+The tools behind [the team](https://github.com/tadascience/team).
+
+::: {.software-cards group="agents"}
+:::
+
+:::

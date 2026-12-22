@@ -1,0 +1,24 @@
+---
+title: "Clickable code"
+description: "Run the code that messages and errors suggest, with a click."
+software:
+  language: R, TypeScript
+  status: Design stage
+  logo: jupyter.run.svg
+  repository: [r-jupyter/jupyter.run, r-jupyter/jupyterlab-r-run]
+  people: [Romain François]
+---
+
+R messages often suggest code to run, such as `rlang::last_trace()` after an
+error. cli can make it a link, which RStudio and Positron run in the console.
+In Jupyter, nothing handles these links yet.
+
+jupyter.run would, for every package that uses cli's `{.run}` links:
+
+- a click runs the code in the notebook's R session;
+- R knows which links the session made, so that a saved or shared notebook
+  can't pass its own links for them.
+
+There is no code yet. What a click may run, and how trust is asked and
+remembered, are still open: the design is in
+[r-jupyter/roadmap#16](https://github.com/r-jupyter/roadmap/issues/16).

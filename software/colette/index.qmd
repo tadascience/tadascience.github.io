@@ -1,0 +1,39 @@
+---
+title: "colette"
+description: "Keep a development journal, with help from an AI editor."
+software:
+  language: R
+  status: In development
+  logo: colette.svg
+  repository: tadascience/colette
+  people: [Romain François]
+---
+
+colette is an R package with a Shiny application for a journal kept as Markdown
+files in a Git repository. It collects your GitHub activity, draws it with
+[rhythm](../rhythm/index.qmd), helps you write a page per day and a review per
+month, and publishes them.
+
+Colette is also who helps you write: an AI editor who can interview you about
+your day, and suggest a draft.
+
+- **You decide what goes in.** A draft is never saved for you, and one that
+  changes your own words is refused.
+- **AI is optional.** Collecting, drawing and publishing use none.
+- **Your files are the source of truth**: Markdown, CSV and PNG, and no
+  database.
+
+[Our journal](https://tada.science/journal/) is made with it.
+
+## Install
+
+```r
+pak::pak("tadascience/colette")
+library(colette)
+
+create_journal("~/journal", github = "ada", repos = c("ada/engine", "lab/*"), name = "Ada Lovelace")
+run_app("~/journal")
+```
+
+colette is early work, made for our journal first, and meant to be useful for
+yours.

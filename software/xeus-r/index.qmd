@@ -1,0 +1,50 @@
+---
+title: "xeus-r"
+description: "The Jupyter kernel for R, a Project Jupyter effort."
+image: https://blog.jupyter.org/posts/2024/meet-xeus-r-a-future-proof-jupyter-kernel-for-r/cover-1200x630.png
+software:
+  language: C++
+  status: Released
+  logo: xeus-r.svg
+  category: xeus-r
+  repository: jupyter-xeus/xeus-r
+  documentation: https://xeus-r.readthedocs.io/
+  people: [Romain François]
+  contributors: true
+  articles:
+    - title: "Meet Xeus-R: a future-proof Jupyter kernel for R"
+      url: https://blog.jupyter.org/posts/2024/meet-xeus-r-a-future-proof-jupyter-kernel-for-r/
+      source: Jupyter Blog
+      date: 2024-01-22
+      description: "The first release: why build a new kernel for R on xeus, and what it could do from the start."
+      image: https://blog.jupyter.org/posts/2024/meet-xeus-r-a-future-proof-jupyter-kernel-for-r/cover-1200x630.png
+---
+
+xeus-r runs the R code of Jupyter notebooks. It is built on
+[xeus](https://github.com/jupyter-xeus/xeus), a C++ implementation of the
+Jupyter protocol: xeus takes care of the protocol, and xeus-r of R.
+
+- Results, plots, completion and contextual help, in JupyterLab and other
+  Jupyter frontends.
+- R in the browser, without a server: xeus-r also compiles to WebAssembly, for
+  [JupyterLite](https://jupyter-xeus.github.io/xeus-r/).
+- Packages can extend it from R, with
+  [hera](../hera/index.qmd). The other features of
+  [R in Jupyter](../index.qmd#jupyter) build on both.
+
+xeus-r is part of Project Jupyter, in the
+[jupyter-xeus](https://github.com/jupyter-xeus) organisation. Romain François
+led its first release, in work funded by [QuantStack](https://quantstack.net/).
+
+## Install
+
+xeus-r is on conda-forge, for Linux, macOS and Windows:
+
+```bash
+mamba create -n xeus-r -c conda-forge xeus-r jupyterlab
+mamba activate xeus-r
+jupyter lab
+```
+
+Or [try it in your browser](https://jupyter-xeus.github.io/xeus-r/), with
+nothing to install.

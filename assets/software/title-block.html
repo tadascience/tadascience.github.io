@@ -1,0 +1,15 @@
+<header id="title-block-header" class="quarto-title-block default tada-software-header">
+  $-- The header of /software/ and of the pages of projects: for a project, its
+  $-- logo, language, status, links and people (see assets/software.lua).
+  $if(software-page)$
+  <nav class="tada-breadcrumb" aria-label="Breadcrumb"><a href="../">Software</a></nav>
+  $endif$
+  <div class="tada-software-title">
+    $if(software-logo)$$software-logo$$endif$
+    <div>
+      <h1 class="title">$title$</h1>
+      $if(description)$<div class="description">$description$</div>$endif$
+    </div>
+  </div>
+  $if(software-page)$$software-facts$$endif$
+</header>

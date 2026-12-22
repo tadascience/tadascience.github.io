@@ -1,0 +1,42 @@
+---
+title: "rhythm"
+description: "Draw when things happened, over a day, a week, a month, a quarter or a year."
+image: ../../posts/2026-12-14-finding-your-rhythm-with-r/month.png
+software:
+  language: R
+  status: In development
+  logo: rhythm.svg
+  category: rhythm
+  repository: tadascience/rhythm
+  documentation: https://tada.science/rhythm/
+  people: [Romain François]
+---
+
+rhythm draws a row per activity, a dot for each moment it was active, and a
+ribbon where it went on. The darker the ribbon, the more happened.
+
+It is descriptive, not prescriptive: it has no scores, no goals and no opinion
+on what a good rhythm is.
+
+![](../../posts/2026-12-14-finding-your-rhythm-with-r/month.png){fig-alt="A rhythm graph of activity on GitHub in December 2026, with a row per repository and a dot per active day."}
+
+All it needs is a data frame with a `time` and an `activity`.
+`github_activity()` makes one from what somebody did on GitHub:
+
+```r
+library(rhythm)
+
+activity <- github_activity("octocat", "this month")
+plot(rhythm(activity, "this month"))
+```
+
+Graphs are ggplot2 graphs, so themes and scales work as usual. The daily graphs
+of [our journal](https://tada.science/journal/) are made with it.
+
+## Install
+
+```r
+pak::pak("tadascience/rhythm")
+```
+
+rhythm is not on CRAN yet.

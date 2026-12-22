@@ -1,0 +1,40 @@
+---
+title: "Conflicts"
+description: "An experiment to see and resolve the conflicts of the conflicted package in a notebook."
+software:
+  language: R, TypeScript
+  status: In development
+  category: conflicted
+  logo: jupyter.conflicted.svg
+  repository: [r-jupyter/jupyter.conflicted, r-jupyter/jupyterlab-r-conflicted]
+  documentation: https://r-jupyter.github.io/jupyter.conflicted/
+  people: [Romain François]
+---
+
+When dplyr and stats both have a `filter()`,
+[conflicted](https://conflicted.r-lib.org/) makes you choose. jupyter.conflicted
+brings that choice to the notebook: conflicts show in a sidebar before you run
+into them, and you resolve them with a click.
+
+```r
+library(jupyter.conflicted)
+library(dplyr)
+library(conflicted)
+```
+
+- **Declare** writes `conflicted::conflicts_prefer(dplyr::filter)` in the
+  notebook, so that it runs again from the top.
+- **Session** prefers it in the kernel only, until it restarts.
+- When a cell fails because a function is ambiguous, the choice shows in its
+  output, in place of the error.
+
+![](choice.png){.tada-screenshot fig-alt="JupyterLab with the conflicts of filter, lag and select in the left sidebar, and under a cell that calls filter(), buttons to use dplyr or stats"}
+
+This is an experiment. Its design and open questions are in
+[r-jupyter/roadmap#19](https://github.com/r-jupyter/roadmap/issues/19).
+
+## Try it
+
+jupyter.conflicted is not released yet: it needs xeus-r 1.0.0, which is not out either.
+[Its own preview](https://github.com/r-jupyter/jupyterlab-r-conflicted#try-it-the-preview)
+installs everything it needs, with a notebook to try it.
