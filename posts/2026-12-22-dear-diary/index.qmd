@@ -1,5 +1,5 @@
 ---
-title: "Dear diary, I merged a pull request"
+title: "Welcome to the team, Colette"
 description: "colette is a new R package to keep a development journal: it reads what you did on GitHub, asks you why, and suggests a draft."
 author:
   - name: Romain François
