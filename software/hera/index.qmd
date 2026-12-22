@@ -3,11 +3,18 @@ title: "hera"
 description: "Extend the kernel from R: rich representations, display data and comms."
 software:
   language: R
-  status: In development
+  status: Released
   logo: hera.svg
   repository: r-jupyter/hera
   documentation: https://r-jupyter.github.io/hera/
   people: [Romain François]
+  articles:
+    - title: "hera 1.0.0: extend Jupyter from R"
+      url: https://r-jupyter.github.io/blog/posts/2026-12-22-hera-1.0.0/
+      source: r-jupyter
+      date: 2026-12-22
+      description: "Show your objects your way, react to errors, and reach JupyterLab beyond the cell: a tour of what an R package can do in a notebook."
+      image: https://r-jupyter.github.io/blog/posts/2026-12-22-hera-1.0.0/actions-light.png
 ---
 
 hera is how R packages and notebooks talk to [xeus-r](../xeus-r/index.qmd):
@@ -34,11 +41,15 @@ cell_options(jupyter.plot_width = 4)
   goes through the example above.
 - `local_mock_kernel()` stands in for the kernel, to test notebook code.
 
-## Try it
+## Install
 
-hera is not released yet: it needs xeus-r 1.0.0, which is not out either.
-[r-jupyter/preview](https://github.com/r-jupyter/preview) installs what is
-merged so far, together, with a notebook to try it.
+hera needs xeus-r 1.0.0 or later, whose conda-forge package installs it too:
+
+```bash
+mamba create -n xeus-r -c conda-forge xeus-r jupyterlab
+```
+
+hera is not on CRAN yet.
 
 ::: {.callout-warning}
 Don't install hera in the R library of an older xeus-r. Those kernels come

@@ -12,8 +12,8 @@ body-classes: tada-software
 
 R as a first-class citizen in Jupyter, in the
 [r-jupyter](https://github.com/r-jupyter) organisation: R packages, and the
-JupyterLab extensions that go with them. The features need the next release
-of xeus-r, which is not out yet.
+JupyterLab extensions that go with them. xeus-r and hera
+are released, and the features that build on them come next.
 
 ::: {.software-cards group="jupyter"}
 :::

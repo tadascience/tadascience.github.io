@@ -31,6 +31,6 @@ is reloaded shows the widget live again while the kernel runs.
 
 ## Try it
 
-jupyter.htmlwidgets is not released yet: it needs xeus-r 1.0.0, which is not out either.
+jupyter.htmlwidgets is not released yet. It needs xeus-r 1.0.0 or later.
 [Its own preview](https://github.com/r-jupyter/jupyterlab-r-htmlwidget#try-it-the-preview)
 installs everything it needs, with a notebook to try it.

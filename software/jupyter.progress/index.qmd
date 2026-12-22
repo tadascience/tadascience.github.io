@@ -32,4 +32,4 @@ about Jupyter: jupyter.progress is a
 
 ## Status
 
-jupyter.progress is not released yet: it needs xeus-r 1.0.0, which is not out either.
+jupyter.progress is not released yet. It needs xeus-r 1.0.0 or later.
