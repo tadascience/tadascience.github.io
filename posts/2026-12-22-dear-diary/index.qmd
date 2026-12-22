@@ -65,7 +65,7 @@ Our journal says "Romain merged...", since it belongs to tada.science. In a pers
 
 The journal is a Git repository of Markdown files, and publishing is a commit and a push. The page says that I edited it only if I tick the box. A public journal can also be a website, as [ours](https://tada.science/journal/) is.
 
-<!-- Add a link to today's entry once it is published: https://tada.science/journal/2026/12/2026-12-22.html (check the address). -->
+Here is [the page of 22 December](https://tada.science/journal/2026/12/2026-12-22.html), as published.
 
 ## Why Shiny
 
