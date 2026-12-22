@@ -13,6 +13,8 @@ The error that ends a cell shows as a panel: the message and its causes on the
 left, the backtrace on the right. The kernel gives its structure, and the
 jupyterlab-r-errors extension shows it.
 
+![](errors.png){.tada-screenshot fig-alt="Two errors in a notebook, as red panels: the message and its cause on the left, the backtrace on the right"}
+
 The jupyter.errors package does the same from R, for the last error, once its
 output is gone, and for the errors that your code catches:
 

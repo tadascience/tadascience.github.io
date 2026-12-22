@@ -20,8 +20,10 @@ jupyter does for the r-jupyter packages what tidyverse does for its own.
 Other features are yours to ask for:
 
 ```r
-jupyter::setup("conflicted", progress = "notifications")
+jupyter::setup("conflicted")
 ```
+
+![](setup.png){.tada-screenshot fig-alt="The output of jupyter::setup() with conflicted in a notebook: errors, notifications and the status bar are ticked as core features, and conflicts as an additional one"}
 
 Most features need two pieces, an R package where the kernel runs and an
 extension where JupyterLab runs, and a missing extension fails quietly. So

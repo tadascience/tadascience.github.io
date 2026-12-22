@@ -23,18 +23,22 @@ n$update(progress = 0.5)
 n$update("Models fitted", type = "success")
 ```
 
+![](types.png){.tada-screenshot fig-alt="Six notifications over a notebook in JupyterLab, for information, success, a warning, an error and with emoji"}
+
 A notification can also ask you to choose, with buttons that run R functions
 between cells:
 
 ```r
 notify_warning(
-  "Which filter() would you like to use?",
+  "Which data set should the analysis use?",
   actions = list(
-    "Prefer dplyr" = function() conflicted::conflicts_prefer(dplyr::filter),
-    "Prefer stats" = function() conflicted::conflicts_prefer(stats::filter)
+    "Sample" = function() options(analysis.data = "sample"),
+    "Full" = function() options(analysis.data = "full")
   )
 )
 ```
+
+![](actions.png){.tada-screenshot fig-alt="A warning notification in JupyterLab that asks which data set the analysis should use, with the buttons Sample and Full"}
 
 ## Try it
 

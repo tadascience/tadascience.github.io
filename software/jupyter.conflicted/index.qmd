@@ -28,6 +28,8 @@ library(conflicted)
 - When a cell fails because a function is ambiguous, the choice shows in its
   output, in place of the error.
 
+![](choice.png){.tada-screenshot fig-alt="JupyterLab with the conflicts of filter, lag and select in the left sidebar, and under a cell that calls filter(), buttons to use dplyr or stats"}
+
 This is an experiment. Its design and open questions are in
 [r-jupyter/roadmap#19](https://github.com/r-jupyter/roadmap/issues/19).
 

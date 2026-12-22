@@ -21,8 +21,10 @@ head(mtcars)
 htmltools::tags$p("Hello ", htmltools::tags$b("world"))
 ```
 
+![](panel.png){.tada-screenshot fig-alt="JupyterLab with a data frame of penguins as a table, and a panel on the right with the settings of tables and tags"}
+
 - JupyterLab needs no extension for it. An optional one shows the choices
-  below in a panel.
+  below in a panel, on the right here.
 - You choose what shows richly, by class or by group:
   `display_disable("matrix")`, `display_enable(group = "tables")`.
 - The plain text stays what `print()` writes, so consoles don't change.

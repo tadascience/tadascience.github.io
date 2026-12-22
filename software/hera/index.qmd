@@ -24,12 +24,14 @@ display(head(mtcars))
 cell_options(jupyter.plot_width = 4)
 ```
 
+![](peacock.png){.tada-screenshot fig-alt="A notebook cell that calls peacock(), and under it a peacock with nine feathers spread out"}
+
 - The kernel works without hera, and hera's functions degrade gracefully
   outside a kernel, so packages can depend on it.
 - A package represents its own classes with methods of `mime_types()` and
   `mime_bundle()`:
   [A peacock in your notebook](https://r-jupyter.github.io/hera/articles/representations.html)
-  goes through an example.
+  goes through the example above.
 - `local_mock_kernel()` stands in for the kernel, to test notebook code.
 
 ## Try it

@@ -25,6 +25,8 @@ for (i in seq_len(100)) {
 item$remove()
 ```
 
+![](statusbar.png){.tada-screenshot fig-alt="JupyterLab while a cell runs: its status bar, at the bottom, says Simulating: 40%"}
+
 In a function, `local_status_item()` removes the item when the function exits,
 even when it fails or is interrupted.
 

@@ -20,12 +20,15 @@ jupyter::setup("progress")
 purrr::walk(1:100, \(i) Sys.sleep(0.1), .progress = TRUE)
 ```
 
-- Code that reports its progress, with progressr or cli, doesn't need to know
-  about Jupyter: jupyter.progress is a
-  [progressr](https://progressr.futureverse.org) handler.
-- Progress can also show as a [notification](../jupyter.notifications/index.qmd),
-  which stays in sight when the cell doesn't, or in the
-  [status bar](../jupyter.statusbar/index.qmd).
+Progress can also show as a [notification](../jupyter.notifications/index.qmd),
+which stays in sight when the cell doesn't, and in the
+[status bar](../jupyter.statusbar/index.qmd). Here, a cell asks for all three:
+
+![](progress.png){.tada-screenshot fig-alt="A bar along the bottom edge of the running cell, a notification that says Running R code (68%), and the same in the status bar"}
+
+Code that reports its progress, with progressr or cli, doesn't need to know
+about Jupyter: jupyter.progress is a
+[progressr](https://progressr.futureverse.org) handler.
 
 ## Status
 

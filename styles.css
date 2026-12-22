@@ -980,6 +980,15 @@ footer.footer .nav-footer {
     stroke: var(--rj-gold);
 }
 
-#projects > .grid + p {
+#projects .grid + p {
     margin-top: 1.5rem;
+}
+
+/* Screenshots of JupyterLab, on the pages of its features. */
+
+.tada-screenshot {
+    display: block;
+    margin-block: 1.5rem;
+    border: 1px solid var(--tada-border);
+    border-radius: 0.5rem;
 }

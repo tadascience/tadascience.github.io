@@ -141,30 +141,12 @@ One human, some AI agents, and room for you.
 </svg>
 ```
 
-R as a first-class citizen in Jupyter. Around
-[xeus-r](https://github.com/jupyter-xeus/xeus-r), the Jupyter kernel
-for R, the [r-jupyter](https://github.com/r-jupyter) organisation
-builds R packages and the JupyterLab extensions that go with them:
+R as a first-class citizen in Jupyter: R packages, and the
+JupyterLab extensions that go with them, around
+[xeus-r](software/xeus-r/index.qmd), the Jupyter kernel for R.
 
-- [hera](https://github.com/r-jupyter/hera) extends the kernel: rich
-  representations, display data and comms.
-- [R errors as panels](https://github.com/r-jupyter/jupyterlab-r-errors),
-  with their message and backtrace side by side.
-- [Notifications](https://github.com/r-jupyter/jupyter.notifications)
-  and [status bar items](https://github.com/r-jupyter/jupyter.statusbar),
-  sent from R while a cell runs.
-- [Data frames as tables](https://r-jupyter.github.io/jupyter.display/),
-  and other everyday values shown richly.
-
-[`jupyter::setup()`](https://github.com/r-jupyter/jupyter) attaches
-them, and reports the features they bring to your notebook.
-
-Coming next, by design: live
-[htmlwidgets](https://github.com/r-jupyter/jupyter.htmlwidgets),
-[Jupyter widgets](https://github.com/r-jupyter/roadmap/issues/13) from
-R, and [clickable code](https://github.com/r-jupyter/jupyter.run) in
-outputs. Nothing is released yet; most of it needs
-xeus-r 0.12.0.
+Early work, not released yet. Most of it needs xeus-r 1.0.0,
+which comes next.
 
 [Explore r-jupyter →](https://github.com/r-jupyter)
 
