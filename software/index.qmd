@@ -8,7 +8,7 @@ body-classes: tada-software
 
 ::: {.tada-section}
 
-## R in Jupyter.
+## R in Jupyter. {#jupyter}
 
 R as a first-class citizen in Jupyter, in the
 [r-jupyter](https://github.com/r-jupyter) organisation: R packages, and the

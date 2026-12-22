@@ -61,7 +61,8 @@ A project can have its own page, `software/<name>/index.qmd`: its entry is
 then only `page: <name>`, and the front matter of the page has the rest.
 
 Articles and software link to each other when an article has the `category`
-of the project among its categories.
+of the project among its categories. Articles published on other sites are
+listed in the front matter of the page, under `articles`.
 
 ## Publication
 

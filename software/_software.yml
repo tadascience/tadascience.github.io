@@ -10,14 +10,14 @@
 #   logo       a file of assets/images/software/. Without one, a hexagon with
 #              the first letter of the name
 #   category   the category of the articles about it, if any
+#
+# A page can also have, under `software`: repository, documentation, people,
+# contributors (true to credit them too, with a link to their list), and
+# articles, those published elsewhere, with a title, url, source, date,
+# description and image.
 groups:
   jupyter:
-    - name: xeus-r
-      description: The Jupyter kernel for R, a Project Jupyter effort that the rest builds on.
-      language: C++
-      status: Released
-      logo: xeus-r.svg
-      url: https://github.com/jupyter-xeus/xeus-r
+    - page: xeus-r
     - name: hera
       description: "Extend the kernel from R: rich representations, display data and comms."
       language: R

@@ -107,14 +107,21 @@ local months = { "Jan", "Feb", "Mar", "Apr", "May", "Jun",
 
 -- The articles about a project, the latest first, as the cards of Previously
 -- (assets/article.lua).
-local function articles(category, up)
+-- `elsewhere` has those published on other sites, which say where.
+local function articles(category, elsewhere, up)
   local posts = path.join({ root, "posts" })
   local found = {}
   for _, name in ipairs(pandoc.system.list_directory(posts)) do
     local meta = front_matter(path.join({ posts, name, "index.qmd" }))
-    if meta and meta.date and not meta.draft and has_category(meta, category) then
-      table.insert(found, { name = name, date = str(meta.date), meta = meta })
+    if meta and meta.date and not meta.draft and category and has_category(meta, category) then
+      table.insert(found, { name = name, date = str(meta.date), meta = meta, href = up .. "posts/" .. name .. "/" })
     end
+  end
+  for _, meta in ipairs(elsewhere or {}) do
+    for _, key in ipairs({ "title", "url", "source", "date" }) do
+      if not meta[key] then error("An article published elsewhere has no " .. key) end
+    end
+    table.insert(found, { name = str(meta.title), date = str(meta.date), meta = meta, href = str(meta.url) })
   end
   if #found == 0 then return nil end
   table.sort(found, function(a, b)
@@ -126,7 +133,8 @@ local function articles(category, up)
   for _, article in ipairs(found) do
     local y, m, d = article.date:match("^(%d+)-(%d+)-(%d+)")
     local shown = y and (months[tonumber(m)] .. " " .. tonumber(d) .. ", " .. y) or article.date
-    local href = up .. "posts/" .. article.name .. "/"
+    local href, source = article.href, field(article.meta, "source")
+    if source then shown = shown .. " · " .. source end
     local image = ""
     local src = field(article.meta, "image")
     if src then
@@ -175,6 +183,10 @@ local function project_page(doc, name)
       (avatar and '<img src="' .. escape(str(avatar)) .. '" alt="">' or "") ..
       escape(str(person)) .. "</span>")
   end
+  if field(meta, "contributors") == "true" and repository then
+    table.insert(people, '<a href="https://github.com/' .. escape(repository) ..
+      '/graphs/contributors">contributors</a>')
+  end
   if #people > 0 then
     table.insert(line, '<span class="tada-article-authors">by ' .. table.concat(people, " and ") .. "</span>")
   end
@@ -184,7 +196,9 @@ local function project_page(doc, name)
   doc.meta["software-logo"] = raw(logo(item, up))
   doc.meta["software-facts"] = raw('<div class="tada-software-facts">' .. table.concat(line, "\n") .. "</div>")
 
-  local list = item.category and articles(item.category, up)
+  -- As written on the page: Quarto has processed doc.meta.
+  local elsewhere = front_matter(quarto.doc.input_file).software.articles
+  local list = articles(item.category, elsewhere, up)
   if list then doc.blocks:insert(section("Articles about " .. item.name, list)) end
 end
 
