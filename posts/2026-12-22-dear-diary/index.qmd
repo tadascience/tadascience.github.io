@@ -33,7 +33,7 @@ This is today's page, from the first question to publication.
 
 ## What happened
 
-![](overview.png){fig-alt="The colette app on 22 December 2026. On the left, a graph of the day: one line per repository, from 06:00 to 22:00, darker where more happened. Under it: 103 PRs opened, 103 PRs merged, 3 PRs closed unmerged, 4 issues opened, 14 issues closed and 142 commits, in 23 repositories. On the right, Colette offers three or four questions about what GitHub does not say, with a button to start the interview."}
+![](overview.png){.lightbox group="colette" fig-alt="The colette app on 22 December 2026. On the left, a graph of the day: one line per repository, from 06:00 to 22:00, darker where more happened. Under it: 103 PRs opened, 103 PRs merged, 3 PRs closed unmerged, 4 issues opened, 14 issues closed and 142 commits, in 23 repositories. On the right, Colette offers three or four questions about what GitHub does not say, with a button to start the interview."}
 
 The app opens on today. It reads GitHub, only the repositories that I listed, and draws the day by repository and hour with [rhythm](../2026-12-14-finding-your-rhythm-with-r/index.qmd). There is no AI in this part: collecting, counting and drawing are jobs for code.
 
@@ -41,7 +41,7 @@ The app opens on today. It reads GitHub, only the repositories that I listed, an
 
 On the right, Colette offers an interview: three questions, sometimes a fourth, one at a time.
 
-![](question.png){width="560" fig-align="center" fig-alt="Question 2 of 3. Colette asks: You made R 4.6 the minimum version for xeus-r, hera and the r-jupyter packages, just as hera reaches 1.0.0. What made you prefer that to supporting older versions of R, given the users it leaves out? The answer being typed: We have all the necessary packages available on conda forge, and that allowed removing some conditional compilation. Under it, the first question, about three explorations of Shiny that were closed without merging, and its answer, which can still be changed."}
+![](question.png){.lightbox group="colette" width="560" fig-align="center" fig-alt="Question 2 of 3. Colette asks: You made R 4.6 the minimum version for xeus-r, hera and the r-jupyter packages, just as hera reaches 1.0.0. What made you prefer that to supporting older versions of R, given the users it leaves out? The answer being typed: We have all the necessary packages available on conda forge, and that allowed removing some conditional compilation. Under it, the first question, about three explorations of Shiny that were closed without merging, and its answer, which can still be changed."}
 
 They have read the activity of the day and earlier entries about the same work, so they do not ask what I did. They ask why, what I decided against, what was hard. I can skip a question, and that closes the subject.
 
@@ -51,7 +51,7 @@ The pull requests of the day say that xeus-r, hera and most of the r-jupyter pac
 
 After the last answer, Colette writes the summary of the day. The rest of the page, with its counts, links and lists, is made by code.
 
-![](draft.png){fig-alt="The colette app, at the Write step, marked Not saved. On the left, the Markdown of the page for 22 December 2026; on the right, its preview. The summary has three paragraphs, about progress in JupyterLab and hera 1.0.0, about R 4.6 as the minimum version, and about jupyter.htmlwidgets, each with a quotation of Romain. Then comes the section of the first repository, with its counts and its list of pull requests."}
+![](draft.png){.lightbox group="colette" fig-alt="The colette app, at the Write step, marked Not saved. On the left, the Markdown of the page for 22 December 2026; on the right, its preview. The summary has three paragraphs, about progress in JupyterLab and hera 1.0.0, about R 4.6 as the minimum version, and about jupyter.htmlwidgets, each with a quotation of Romain. Then comes the section of the first repository, with its counts and its list of pull requests."}
 
 My answer about R 4.6 is in there, as a quotation.
 
@@ -61,7 +61,7 @@ Our journal says "Romain merged...", since it belongs to tada.science. In a pers
 
 ## Publish
 
-![](publish.png){width="560" fig-align="center" fig-alt="A dialog: Publish tada.science journal. To tadascience/journal: 22 December 2026, and the activity counts and graphs. Under Edited by Romain, and the page will say so, the box for 22 December 2026 is ticked. Two buttons: Cancel and Publish."}
+![](publish.png){.lightbox group="colette" width="560" fig-align="center" fig-alt="A dialog: Publish tada.science journal. To tadascience/journal: 22 December 2026, and the activity counts and graphs. Under Edited by Romain, and the page will say so, the box for 22 December 2026 is ticked. Two buttons: Cancel and Publish."}
 
 The journal is a Git repository of Markdown files, and publishing is a commit and a push. The page says that I edited it only if I tick the box. A public journal can also be a website, as [ours](https://tada.science/journal/) is.
 
