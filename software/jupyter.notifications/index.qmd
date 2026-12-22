@@ -4,6 +4,7 @@ description: "Notifications in JupyterLab, sent from R while a cell runs."
 software:
   language: R, TypeScript
   status: In development
+  logo: jupyter.notifications.svg
   repository: [r-jupyter/jupyter.notifications, r-jupyter/jupyterlab-r-notifications]
   documentation: https://r-jupyter.github.io/jupyter.notifications/
   people: [Romain François]

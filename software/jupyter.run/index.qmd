@@ -4,6 +4,7 @@ description: "Run the code that messages and errors suggest, with a click."
 software:
   language: R, TypeScript
   status: Design stage
+  logo: jupyter.run.svg
   repository: [r-jupyter/jupyter.run, r-jupyter/jupyterlab-r-run]
   people: [Romain François]
 ---

@@ -4,6 +4,7 @@ description: "Data frames, matrices and htmltools tags, shown richly."
 software:
   language: R
   status: In development
+  logo: jupyter.display.svg
   repository: [r-jupyter/jupyter.display, r-jupyter/jupyterlab-r-display]
   documentation: https://r-jupyter.github.io/jupyter.display/
   people: [Romain François]

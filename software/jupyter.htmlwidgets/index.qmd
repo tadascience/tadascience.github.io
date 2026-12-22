@@ -4,6 +4,7 @@ description: "Live htmlwidgets, such as leaflet maps, that talk with R without a
 software:
   language: R, TypeScript
   status: In development
+  logo: jupyter.htmlwidgets.svg
   repository: [r-jupyter/jupyter.htmlwidgets, r-jupyter/jupyterlab-r-htmlwidget]
   people: [Romain François]
 ---

@@ -4,6 +4,7 @@ description: "Sliders, buttons, dropdowns and the other controls of ipywidgets, 
 software:
   language: R
   status: In development
+  logo: jupyter.widgets.svg
   repository: r-jupyter/jupyter.widgets
   people: [Romain François]
 ---

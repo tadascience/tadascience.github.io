@@ -4,6 +4,7 @@ description: "R errors as panels, with their message and backtrace side by side.
 software:
   language: R, TypeScript
   status: In development
+  logo: jupyter.errors.svg
   repository: [r-jupyter/jupyter.errors, r-jupyter/jupyterlab-r-errors]
   people: [Romain François]
 ---

@@ -4,6 +4,7 @@ description: "Attach the r-jupyter packages, and check which features work in yo
 software:
   language: R
   status: In development
+  logo: jupyter.svg
   repository: r-jupyter/jupyter
   documentation: https://r-jupyter.github.io/jupyter/
   people: [Romain François]

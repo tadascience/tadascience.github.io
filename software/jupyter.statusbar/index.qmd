@@ -4,6 +4,7 @@ description: "Items in the status bar of JupyterLab, updated from R."
 software:
   language: R, TypeScript
   status: In development
+  logo: jupyter.statusbar.svg
   repository: [r-jupyter/jupyter.statusbar, r-jupyter/jupyterlab-r-statusbar]
   documentation: https://r-jupyter.github.io/jupyter.statusbar/
   people: [Romain François]
