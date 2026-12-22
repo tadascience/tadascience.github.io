@@ -61,10 +61,7 @@ Our journal says "Romain merged...", since it belongs to tada.science. In a pers
 
 ## Publish
 
-<!-- SCREENSHOT 4, publish.png: the publication dialog, before "Publish" is clicked. -->
-::: {.callout-note appearance="minimal"}
-📷 `publish.png`: what is about to be published, and whether I edited it.
-:::
+![](publish.png){width="560" fig-align="center" fig-alt="A dialog: Publish tada.science journal. To tadascience/journal: 22 December 2026, and the activity counts and graphs. Under Edited by Romain, and the page will say so, the box for 22 December 2026 is ticked. Two buttons: Cancel and Publish."}
 
 The journal is a Git repository of Markdown files, and publishing is a commit and a push. The page says that I edited it only if I tick the box. A public journal can also be a website, as [ours](https://tada.science/journal/) is.
 
