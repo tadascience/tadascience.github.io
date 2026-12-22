@@ -36,6 +36,8 @@ interact(
 )
 ```
 
+![](interact.png){.tada-screenshot fig-alt="interact() in a notebook: a slider, a dropdown and a text box, and under them the histogram that they control"}
+
 ## Try it
 
 jupyter.widgets is not released yet: it needs xeus-r 1.0.0, which is not out either.

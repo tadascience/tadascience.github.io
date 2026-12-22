@@ -24,6 +24,8 @@ on_input(m, "bounds", function(value) str(value))
 update_widget(m, leaflet() |> addTiles() |> setView(2.35, 48.85, 5))
 ```
 
+![](map.png){.tada-screenshot fig-alt="A cell of a notebook in JupyterLab, with a live leaflet map of Montpellier as its output"}
+
 The proxies of widget packages, such as `leafletProxy()`, work too. A page that
 is reloaded shows the widget live again while the kernel runs.
 
