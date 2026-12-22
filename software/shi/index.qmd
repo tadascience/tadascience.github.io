@@ -1,0 +1,53 @@
+---
+title: "shi"
+description: "A C++20 foundation for R interoperability."
+software:
+  language: C++
+  status: In development
+  category: shi
+  repository: tadascience/shi
+  people: [Romain François]
+---
+
+shi lets C++ functions work on R's data with the standard library: views of R
+vectors that algorithms and ranges apply to, and types that keep the semantics
+of R's `NA`.
+
+```cpp
+#include <tada/shi/all>
+#include <numeric>
+#include <ranges>
+
+using namespace tada::shi;
+
+numeric total(doubles_view x)
+{
+    return std::accumulate(x.begin(), x.end(), numeric{0.0});
+}
+
+auto scaled(doubles_view x, double k)
+{
+    return x | std::views::transform([k](numeric v) { return v * k; });
+}
+```
+
+- **Views, not copies.** A `doubles_view` borrows an R vector, and does not
+  materialize ALTREP vectors.
+- **`NA` is explicit.** Comparisons return a three-valued `logical`, which does
+  not convert to `bool`: your code decides what `NA` means.
+- **Lazy results.** `scaled()` returns a range, which becomes a new R vector.
+- **Routines registered from their signatures**, with C++ exceptions turned
+  into R errors.
+
+## Use it in a package
+
+The [tada.shi](https://github.com/tadascience/tada.shi) package distributes the
+headers. Add `LinkingTo: tada.shi` to `DESCRIPTION`, and `CXX_STD = CXX20` to
+`src/Makevars`.
+
+```r
+pak::pak("tadascience/tada.shi")
+```
+
+shi is early work, not released yet. Data frames, matrices, attributes and
+environments come next.

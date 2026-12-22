@@ -6,7 +6,9 @@ date-format: "MMM D, YYYY"
 avatars:
   "Romain François": /assets/images/romain.jpeg
 # The header of articles: assets/title-block.html and assets/article.lua.
+# The cards of the software they are about: assets/software.lua.
 filters:
+  - ../assets/software.lua
   - ../assets/article.lua
 format:
   html:

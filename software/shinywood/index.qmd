@@ -1,0 +1,47 @@
+---
+title: "shinywood"
+description: "Film demos of Shiny apps from a script."
+image: ../../posts/2026-12-17-filming-shiny-apps-with-shinywood/reactivity.jpg
+software:
+  language: R
+  status: In development
+  logo: shinywood.svg
+  category: shinywood
+  repository: tadascience/shinywood
+  documentation: https://tada.science/shinywood/
+  people: [Romain François]
+---
+
+A demo video is out of date as soon as the app changes. With shinywood, the
+video is an R script: a scenario of clicks, typing and captions, played in the
+real app, in a Chrome without a window. When the app changes, run it again.
+
+```r
+library(shinywood)
+
+app <- system.file("examples-shiny", "03_reactivity", package = "shiny")
+
+movie(app, "reactivity.mp4") |>
+  say("The page follows what you choose", seconds = 2) |>
+  click("dataset") |>
+  click("[data-value=cars]") |>
+  pause(1) |>
+  expect_text("summary", "dist") |>
+  film()
+```
+
+- Steps wait for Shiny, and the wait is not filmed.
+- Steps such as `expect_text()` check what the app shows. If one fails, so does
+  the script: no video is better than a wrong one.
+- It is also a
+  [GitHub action](https://tada.science/shinywood/articles/github-actions.html),
+  to film when a website is built.
+
+## Install
+
+```r
+pak::pak("tadascience/shinywood")
+```
+
+It needs Chrome, and the av package or `ffmpeg`. shinywood is experimental and
+not on CRAN: the names of functions may change.

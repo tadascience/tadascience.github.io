@@ -42,7 +42,7 @@ and expanding ecosystems.
 
 ::: {.tada-actions}
 [Work with tada](about.qmd#contact){.tada-button}
-[Explore our work](#projects){.tada-link}
+[Explore our work](software/index.qmd){.tada-link}
 :::
 
 :::
@@ -169,11 +169,13 @@ abstractions.
 Early work, not released yet. Next: data frames, matrices,
 attributes and environments.
 
-[Explore shi →](https://github.com/tadascience/shi)
+[Explore shi →](software/shi/index.qmd)
 
 :::
 
 :::
+
+[All our software →](software/index.qmd){.tada-link}
 
 :::
 

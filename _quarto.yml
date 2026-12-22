@@ -1,5 +1,8 @@
 project:
   type: website
+  # Quarto does not see the images of cards drawn by assets/software.lua.
+  resources:
+    - assets/images/software/*
 
 website:
   # Plain text: it ends up in browser tabs, search results and shared links.
@@ -14,8 +17,8 @@ website:
     background: "#ffffff"
     foreground: "#444444"
     right:
-      - text: Projects
-        href: index.qmd#projects
+      - text: Software
+        href: software/index.qmd
       - text: Blog
         href: posts.qmd
       - text: Journal

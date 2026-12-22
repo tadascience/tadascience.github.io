@@ -1,0 +1,142 @@
+# The software of the /software/ page, in order, drawn by assets/software.lua.
+#
+# An entry with `page` has its own page, software/<page>/index.qmd, whose front
+# matter gives its fields. The others give them here, with the `url` their card
+# leads to. Fields:
+#
+#   name, description
+#   language
+#   status     Released, In development or Design stage
+#   logo       a file of assets/images/software/. Without one, a hexagon with
+#              the first letter of the name
+#   category   the category of the articles about it, if any
+groups:
+  jupyter:
+    - name: xeus-r
+      description: The Jupyter kernel for R, a Project Jupyter effort that the rest builds on.
+      language: C++
+      status: Released
+      logo: xeus-r.svg
+      url: https://github.com/jupyter-xeus/xeus-r
+    - name: hera
+      description: "Extend the kernel from R: rich representations, display data and comms."
+      language: R
+      status: In development
+      logo: hera.png
+      url: https://github.com/r-jupyter/hera
+    - name: jupyter
+      description: Attach the r-jupyter packages, and check which features work in your notebook.
+      language: R
+      status: In development
+      url: https://github.com/r-jupyter/jupyter
+    - name: Tables and HTML
+      description: Data frames, matrices and htmltools tags, shown richly.
+      language: R
+      status: In development
+      url: https://r-jupyter.github.io/jupyter.display/
+    - name: Errors
+      description: R errors as panels, with their message and backtrace side by side.
+      language: R, TypeScript
+      status: In development
+      url: https://github.com/r-jupyter/jupyter.errors
+    - name: Notifications
+      description: Notifications in JupyterLab, sent from R while a cell runs.
+      language: R, TypeScript
+      status: In development
+      url: https://github.com/r-jupyter/jupyter.notifications
+    - name: Status bar
+      description: Items in the status bar of JupyterLab, updated from R.
+      language: R, TypeScript
+      status: In development
+      url: https://github.com/r-jupyter/jupyter.statusbar
+    - name: Progress
+      description: The progress of R code, as a thin bar on the cell that runs it.
+      language: R, TypeScript
+      status: In development
+      url: https://github.com/r-jupyter/jupyter.progress
+    - name: htmlwidgets
+      description: Live htmlwidgets, such as leaflet maps, that talk with R without a Shiny server.
+      language: R, TypeScript
+      status: In development
+      url: https://github.com/r-jupyter/jupyter.htmlwidgets
+    - name: Jupyter widgets
+      description: Sliders, buttons, dropdowns and the other controls of ipywidgets, from R.
+      language: R
+      status: In development
+      url: https://github.com/r-jupyter/jupyter.widgets
+    - name: Conflicts
+      description: An experiment to see and resolve the conflicts of the conflicted package in a notebook.
+      language: R, TypeScript
+      status: In development
+      category: conflicted
+      url: https://github.com/r-jupyter/jupyter.conflicted
+    - name: Clickable code
+      description: Run the code that messages and errors suggest, with a click.
+      language: R, TypeScript
+      status: Design stage
+      url: https://github.com/r-jupyter/jupyter.run
+  cpp:
+    - page: shi
+    - name: tada.shi
+      description: The headers of shi as an R package, for the LinkingTo of yours.
+      language: R, C++
+      status: In development
+      url: https://github.com/tadascience/tada.shi
+  shiny:
+    - page: shinywood
+    - name: trailer
+      description: Guided tours of Shiny apps, written with pipes.
+      language: R
+      status: In development
+      url: https://github.com/tadascience/trailer
+    - name: react
+      description: Call reactive expressions as react$foo, so that they are easy to spot.
+      language: R
+      status: Released
+      logo: react.png
+      category: react
+      url: https://react.tada.science/
+  packages:
+    - page: rhythm
+    - name: iconographe
+      description: Find, preview and credit Unsplash photographs for blogs and documents.
+      language: R
+      status: In development
+      logo: iconographe.svg
+      url: https://tada.science/iconographe/
+    - name: lumiere
+      description: Shed light on your cinematic universe, from your Letterboxd diary.
+      language: R
+      status: In development
+      url: https://github.com/tadascience/lumiere
+    - name: link
+      description: Turn the functions and packages named in a document into links.
+      language: R
+      status: Released
+      logo: link.png
+      category: link
+      url: https://link.tada.science/
+    - name: valentine
+      description: Spread the love for R packages, with poetry.
+      language: R
+      status: Released
+      logo: valentine.png
+      category: valentine
+      url: http://valentine.tada.science/
+  agents:
+    - name: rene
+      description: A command line for an independent AI reviewer of pull requests.
+      language: Python
+      status: In development
+      url: https://github.com/tadascience/rene
+    - name: colette
+      description: Keep a development journal, with help from an AI editor.
+      language: R
+      status: In development
+      logo: colette.svg
+      url: https://github.com/tadascience/colette
+    - name: skills
+      description: Skills for AI coding agents, as folders of plain Markdown.
+      language: Markdown
+      status: In development
+      url: https://github.com/tadascience/skills

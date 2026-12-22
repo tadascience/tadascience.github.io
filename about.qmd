@@ -125,7 +125,7 @@ data science, consulting and open-source research and development.
 There is always something new to explore, something to
 improve, and something to build together.
 
-[Explore our work](index.qmd#projects) ·
+[Explore our work](software/index.qmd) ·
 [Read the blog](posts.qmd) ·
 [Let's talk](#contact)
 
