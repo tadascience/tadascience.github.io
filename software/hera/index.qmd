@@ -14,7 +14,7 @@ software:
       source: r-jupyter
       date: 2026-12-22
       description: "Show your objects your way, react to errors, and reach JupyterLab beyond the cell: a tour of what an R package can do in a notebook."
-      image: https://r-jupyter.github.io/blog/posts/2026-12-22-hera-1.0.0/actions-light.png
+      image: "https://images.unsplash.com/photo-1785103023528-b6020bcccfef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY1ODMyfDB8MXxzZWFyY2h8OXx8cGVhY29ja3xlbnwwfHx8fDE3OTc5NTY0ODR8MA&ixlib=rb-4.1.0&q=80&w=1080"
 ---
 
 hera is how R packages and notebooks talk to [xeus-r](../xeus-r/index.qmd):
