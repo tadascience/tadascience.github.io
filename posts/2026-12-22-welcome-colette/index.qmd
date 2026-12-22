@@ -28,7 +28,7 @@ When [René joined the team](../2026-12-11-welcome-rene/index.qmd), I said that 
 
 For example, on 21 December I opened 33 issues for the [r-jupyter website](https://r-jupyter.github.io). GitHub remembers all of them, but not why the site is organised by feature rather than by package. [Our journal](https://tada.science/journal/2026/12/2026-12-21.html) does: "The packages typically work together with their jupyter lab extension". It knows because Colette asked.
 
-[colette](https://github.com/tadascience/colette) is also an R package with a Shiny app to keep a development journal, one page per day and one per month. At the end of the day, you might not remember all the things you worked on, so Colette collects the evidence on GitHub, processes it through ellmer, asks you a few questions, and drafts a journal entry.
+[colette](https://github.com/tadascience/colette) is also an R package with a Shiny app to keep a development journal, one page per day and one per month. At the end of the day, you might not remember all the things you worked on, so Colette collects the evidence on GitHub, reads it with the AI model you chose, asks you a few questions, and drafts a journal entry.
 
 Let's have a look at today.
 
