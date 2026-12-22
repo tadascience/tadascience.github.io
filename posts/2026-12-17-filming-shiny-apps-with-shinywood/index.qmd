@@ -20,7 +20,7 @@ photo:
 ![](https://images.unsplash.com/photo-1594663805807-29a7cc1847c0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY1ODMyfDB8MXxhbGx8fHx8fHx8fHwxNzk3NTMzMDMwfA&ixlib=rb-4.1.0&q=80&w=1080){fig-alt="The Hollywood sign on its hill, under a pink and orange sunset"}
 
 ::: photo-credit
-Photo by [Venti Views](https://unsplash.com/@ventiviews?utm_source=iconographe&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=iconographe&utm_medium=referral) [Found with [`iconographe::unsplash_search("hollywood")`](https://github.com/tadascience/iconographe)]{.photo-found}
+Photo by [Venti Views](https://unsplash.com/@ventiviews?utm_source=iconographe&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=iconographe&utm_medium=referral) [🔍 [`iconographe::unsplash_search("hollywood")`](https://github.com/tadascience/iconographe)]{.photo-found}
 :::
 
 <a href="https://tada.science/shinywood/"><img src="logo.svg" alt="The shinywood logo: a clapperboard with a bar chart and a mouse pointer, in a pink hexagon." align="right" height="140" style="margin: 10px"/></a>
