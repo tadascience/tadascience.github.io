@@ -1,6 +1,6 @@
 ---
 title: "Welcome to the team, Colette"
-description: "colette is a new R package to keep a development journal: it reads what you did on GitHub, asks you why, and suggests a draft."
+description: "Meet Colette, our AI technical editor. They read what you did on GitHub, ask you why, and draft a page of your journal."
 author:
   - name: Romain François
     affiliation: tada⬢science
@@ -23,13 +23,13 @@ Photo by [MIKE STOLL](https://unsplash.com/@bmpskier?utm_source=iconographe&utm_
 
 <a href="https://github.com/tadascience/colette"><img src="logo.svg" alt="The colette logo: Colette, a robot, in a mint hexagon." align="right" height="140" style="margin: 10px"/></a>
 
-On 21 December, I opened 33 issues for the [r-jupyter website](https://r-jupyter.github.io). GitHub remembers all of them. It does not remember why the site is organised by feature rather than by package.
+Please welcome **Colette**, the technical editor of tada[⬢]{style="color: #e99ab9"}science. Colette is an AI, they use they/them pronouns, and they are named after the [French writer](https://en.wikipedia.org/wiki/Colette) who made ordinary life worth reading. [Their motto](https://github.com/tadascience/team/tree/main/colette): *Notice, ask, write it down.*
 
-[My journal](https://tada.science/journal/) does: "The packages typically work together with their jupyter lab extension". I did not sit down to write that. Colette asked.
+When [René joined the team](../2026-12-11-welcome-rene/index.qmd), I said that Colette would follow. René questions the code, Colette questions the thinking.
 
-When [René joined the team](../2026-12-11-welcome-rene/index.qmd), I said that Colette would follow: René questions the code, Colette questions the thinking. Colette is an AI editor, and [colette](https://github.com/tadascience/colette) is the R package they work in: a Shiny app to keep a development journal, one page per day and one per month.
+For example, on 21 December I opened 33 issues for the [r-jupyter website](https://r-jupyter.github.io). GitHub remembers all of them, but not why the site is organised by feature rather than by package. [Our journal](https://tada.science/journal/2026/12/2026-12-21.html) does: "The packages typically work together with their jupyter lab extension". It knows because Colette asked.
 
-This is today's page, from the first question to publication.
+Colette works in [colette](https://github.com/tadascience/colette), an R package with a Shiny app to keep a development journal, one page per day and one per month. This is today's page, from the first question to publication.
 
 ## What happened
 
