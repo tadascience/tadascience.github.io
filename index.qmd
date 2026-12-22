@@ -124,6 +124,23 @@ One human, some AI agents, and room for you.
 
 [R in Jupyter]{.tada-project-title}
 
+```{=html}
+<!-- The packages of r-jupyter, around hera. Each leads to its page. -->
+<svg class="tada-hexes" viewBox="-15 -15 2170 1565" role="group" aria-label="The packages of r-jupyter">
+  <a href="software/jupyter.display/" aria-label="Tables and HTML"><g transform="translate(0 0)"><image href="assets/images/software/jupyter.display.svg" width="520" height="600"/><polygon points="260,0 520,150 520,450 260,600 0,450 0,150" fill="none"/></g><title>Tables and HTML</title></a>
+  <a href="software/jupyter.errors/" aria-label="Errors"><g transform="translate(540 0)"><image href="assets/images/software/jupyter.errors.svg" width="520" height="600"/><polygon points="260,0 520,150 520,450 260,600 0,450 0,150" fill="none"/></g><title>Errors</title></a>
+  <a href="software/jupyter.notifications/" aria-label="Notifications"><g transform="translate(1080 0)"><image href="assets/images/software/jupyter.notifications.svg" width="520" height="600"/><polygon points="260,0 520,150 520,450 260,600 0,450 0,150" fill="none"/></g><title>Notifications</title></a>
+  <a href="software/jupyter.statusbar/" aria-label="Status bar"><g transform="translate(1620 0)"><image href="assets/images/software/jupyter.statusbar.svg" width="520" height="600"/><polygon points="260,0 520,150 520,450 260,600 0,450 0,150" fill="none"/></g><title>Status bar</title></a>
+  <a href="software/jupyter/" aria-label="jupyter"><g transform="translate(270 468)"><image href="assets/images/software/jupyter.svg" width="520" height="600"/><polygon points="260,0 520,150 520,450 260,600 0,450 0,150" fill="none"/></g><title>jupyter</title></a>
+  <a href="software/hera/" aria-label="hera"><g transform="translate(810 468)"><image href="assets/images/software/hera.svg" width="520" height="600"/><polygon points="260,0 520,150 520,450 260,600 0,450 0,150" fill="none"/></g><title>hera</title></a>
+  <a href="software/jupyter.widgets/" aria-label="Jupyter widgets"><g transform="translate(1350 468)"><image href="assets/images/software/jupyter.widgets.svg" width="520" height="600"/><polygon points="260,0 520,150 520,450 260,600 0,450 0,150" fill="none"/></g><title>Jupyter widgets</title></a>
+  <a href="software/jupyter.progress/" aria-label="Progress"><g transform="translate(0 935)"><image href="assets/images/software/jupyter.progress.svg" width="520" height="600"/><polygon points="260,0 520,150 520,450 260,600 0,450 0,150" fill="none"/></g><title>Progress</title></a>
+  <a href="software/jupyter.htmlwidgets/" aria-label="htmlwidgets"><g transform="translate(540 935)"><image href="assets/images/software/jupyter.htmlwidgets.svg" width="520" height="600"/><polygon points="260,0 520,150 520,450 260,600 0,450 0,150" fill="none"/></g><title>htmlwidgets</title></a>
+  <a href="software/jupyter.conflicted/" aria-label="Conflicts"><g transform="translate(1080 935)"><image href="assets/images/software/jupyter.conflicted.svg" width="520" height="600"/><polygon points="260,0 520,150 520,450 260,600 0,450 0,150" fill="none"/></g><title>Conflicts</title></a>
+  <a href="software/jupyter.run/" aria-label="Clickable code"><g transform="translate(1620 935)"><image href="assets/images/software/jupyter.run.svg" width="520" height="600"/><polygon points="260,0 520,150 520,450 260,600 0,450 0,150" fill="none"/></g><title>Clickable code</title></a>
+</svg>
+```
+
 R as a first-class citizen in Jupyter. Around
 [xeus-r](https://github.com/jupyter-xeus/xeus-r), the Jupyter kernel
 for R, the [r-jupyter](https://github.com/r-jupyter) organisation

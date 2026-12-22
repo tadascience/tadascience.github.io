@@ -953,3 +953,33 @@ footer.footer .nav-footer {
         height: 4.62rem;
     }
 }
+
+/* The packages of r-jupyter on the home page, as a honeycomb around hera. */
+
+.tada-hexes {
+    display: block;
+    width: 100%;
+    max-width: 30rem;
+    height: auto;
+    margin: 0.5rem auto 1.5rem;
+}
+
+.tada-hexes a {
+    outline: none;
+}
+
+.tada-hexes polygon {
+    pointer-events: all;
+    stroke: transparent;
+    stroke-width: 22;
+    stroke-linejoin: round;
+}
+
+.tada-hexes a:hover polygon,
+.tada-hexes a:focus-visible polygon {
+    stroke: var(--rj-gold);
+}
+
+#projects > .grid + p {
+    margin-top: 1.5rem;
+}

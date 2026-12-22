@@ -4,7 +4,7 @@ description: "Extend the kernel from R: rich representations, display data and c
 software:
   language: R
   status: In development
-  logo: hera.png
+  logo: hera.svg
   repository: r-jupyter/hera
   documentation: https://r-jupyter.github.io/hera/
   people: [Romain François]
