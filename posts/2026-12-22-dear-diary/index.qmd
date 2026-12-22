@@ -41,14 +41,11 @@ The app opens on today. It reads GitHub, only the repositories that I listed, an
 
 On the right, Colette offers an interview: three questions, sometimes a fourth, one at a time.
 
-<!-- SCREENSHOT 2, question.png: a question, with an answer typed and not sent. -->
-::: {.callout-note appearance="minimal"}
-📷 `question.png`: one of today's questions, and my answer.
-:::
+![](question.png){width="560" fig-align="center" fig-alt="Question 2 of 3. Colette asks: You made R 4.6 the minimum version for xeus-r, hera and the r-jupyter packages, just as hera reaches 1.0.0. What made you prefer that to supporting older versions of R, given the users it leaves out? The answer being typed: We have all the necessary packages available on conda forge, and that allowed removing some conditional compilation. Under it, the first question, about three explorations of Shiny that were closed without merging, and its answer, which can still be changed."}
 
 They have read the activity of the day and earlier entries about the same work, so they do not ask what I did. They ask why, what I decided against, what was hard. I can skip a question, and that closes the subject.
 
-<!-- After the interview: one or two sentences about a question of today that was worth asking, or that missed. -->
+The pull requests of the day say that these packages now need R 4.6. They do not say what I weighed against it, and "given the users it leaves out" is a fair point to be asked about.
 
 ## A draft, not a page
 
