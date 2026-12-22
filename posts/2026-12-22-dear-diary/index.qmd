@@ -33,10 +33,7 @@ This is today's page, from the first question to publication.
 
 ## What happened
 
-<!-- SCREENSHOT 1, overview.png: the overview, before "Start the interview" is clicked. -->
-::: {.callout-note appearance="minimal"}
-📷 `overview.png`: the day on the left, the offer of an interview on the right.
-:::
+![](overview.png){fig-alt="The colette app on 22 December 2026. On the left, a graph of the day: one line per repository, from 06:00 to 22:00, darker where more happened. Under it: 103 PRs opened, 103 PRs merged, 3 PRs closed unmerged, 4 issues opened, 14 issues closed and 142 commits, in 23 repositories. On the right, Colette offers three or four questions about what GitHub does not say, with a button to start the interview."}
 
 The app opens on today. It reads GitHub, only the repositories that I listed, and draws the day by repository and hour with [rhythm](../2026-12-14-finding-your-rhythm-with-r/index.qmd). There is no AI in this part: collecting, counting and drawing are jobs for code.
 
