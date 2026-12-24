@@ -13,9 +13,9 @@ software:
   contributors: true
   articles:
     - title: "xeus-r 1.0.0: your cells run in R's own console"
-      url: https://r-jupyter.github.io/blog/posts/2026-12-22-xeus-r-1.0.0/
+      url: https://r-jupyter.github.io/blog/posts/2026-12-24-xeus-r-1.0.0/
       source: r-jupyter
-      date: 2026-12-22
+      date: 2026-12-24
       description: "We rebuilt the R kernel for Jupyter on R's own read-eval-print loop. What that changes in a notebook, and why it makes a better foundation."
       image: "https://images.unsplash.com/photo-1762604305625-c6a6147be9d6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY1ODMyfDB8MXxzZWFyY2h8OXx8emV1c3xlbnwwfHx8fDE3OTc5NTY1NTh8MA&ixlib=rb-4.1.0&q=80&w=1080"
     - title: "Meet Xeus-R: a future-proof Jupyter kernel for R"
