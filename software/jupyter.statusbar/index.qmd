@@ -6,7 +6,7 @@ software:
   status: In development
   logo: jupyter.statusbar.svg
   repository: [r-jupyter/jupyter.statusbar, r-jupyter/jupyterlab-r-statusbar]
-  documentation: https://r-jupyter.github.io/jupyter.statusbar/
+  documentation: https://paon.science/jupyter.statusbar/
   people: [Romain François]
 ---
 
@@ -36,6 +36,6 @@ that doesn't depend on R, so other kernels can use it too.
 
 ## Try it
 
-jupyter.statusbar is not released yet: it needs xeus-r 1.0.0, which is not out either.
+jupyter.statusbar is not released yet. It needs xeus-r 1.0.0 or later.
 [r-jupyter/preview](https://github.com/r-jupyter/preview) installs what is
 merged so far, together, with a notebook to try it.

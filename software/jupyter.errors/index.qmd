@@ -32,6 +32,6 @@ Frontends without the extension show text, as R does outside a kernel.
 
 ## Try it
 
-jupyter.errors is not released yet: it needs xeus-r 1.0.0, which is not out either.
+jupyter.errors is not released yet. It needs xeus-r 1.0.0 or later.
 [r-jupyter/preview](https://github.com/r-jupyter/preview) installs what is
 merged so far, together, with a notebook to try it.

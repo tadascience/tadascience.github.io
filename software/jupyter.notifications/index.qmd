@@ -6,7 +6,7 @@ software:
   status: In development
   logo: jupyter.notifications.svg
   repository: [r-jupyter/jupyter.notifications, r-jupyter/jupyterlab-r-notifications]
-  documentation: https://r-jupyter.github.io/jupyter.notifications/
+  documentation: https://paon.science/jupyter.notifications/
   people: [Romain François]
 ---
 
@@ -42,6 +42,6 @@ notify_warning(
 
 ## Try it
 
-jupyter.notifications is not released yet: it needs xeus-r 1.0.0, which is not out either.
+jupyter.notifications is not released yet. It needs xeus-r 1.0.0 or later.
 [r-jupyter/preview](https://github.com/r-jupyter/preview) installs what is
 merged so far, together, with a notebook to try it.

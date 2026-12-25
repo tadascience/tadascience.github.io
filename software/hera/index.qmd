@@ -3,11 +3,18 @@ title: "hera"
 description: "Extend the kernel from R: rich representations, display data and comms."
 software:
   language: R
-  status: In development
+  status: Released
   logo: hera.svg
   repository: r-jupyter/hera
-  documentation: https://r-jupyter.github.io/hera/
+  documentation: https://paon.science/hera/
   people: [Romain François]
+  articles:
+    - title: "hera 1.0.0: extend Jupyter from R"
+      url: https://paon.science/blog/posts/2026-12-24-hera-1.0.0/
+      source: r-jupyter
+      date: 2026-12-24
+      description: "Show your objects your way, react to errors, and reach JupyterLab beyond the cell: a tour of what an R package can do in a notebook."
+      image: "https://images.unsplash.com/photo-1785103023528-b6020bcccfef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY1ODMyfDB8MXxzZWFyY2h8OXx8cGVhY29ja3xlbnwwfHx8fDE3OTc5NTY0ODR8MA&ixlib=rb-4.1.0&q=80&w=1080"
 ---
 
 hera is how R packages and notebooks talk to [xeus-r](../xeus-r/index.qmd):
@@ -30,15 +37,19 @@ cell_options(jupyter.plot_width = 4)
   outside a kernel, so packages can depend on it.
 - A package represents its own classes with methods of `mime_types()` and
   `mime_bundle()`:
-  [A peacock in your notebook](https://r-jupyter.github.io/hera/articles/representations.html)
+  [A peacock in your notebook](https://paon.science/hera/articles/representations.html)
   goes through the example above.
 - `local_mock_kernel()` stands in for the kernel, to test notebook code.
 
-## Try it
+## Install
 
-hera is not released yet: it needs xeus-r 1.0.0, which is not out either.
-[r-jupyter/preview](https://github.com/r-jupyter/preview) installs what is
-merged so far, together, with a notebook to try it.
+hera needs xeus-r 1.0.0 or later, whose conda-forge package installs it too:
+
+```bash
+mamba create -n xeus-r -c conda-forge xeus-r jupyterlab
+```
+
+hera is not on CRAN yet.
 
 ::: {.callout-warning}
 Don't install hera in the R library of an older xeus-r. Those kernels come

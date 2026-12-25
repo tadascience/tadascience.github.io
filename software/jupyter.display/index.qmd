@@ -6,7 +6,7 @@ software:
   status: In development
   logo: jupyter.display.svg
   repository: [r-jupyter/jupyter.display, r-jupyter/jupyterlab-r-display]
-  documentation: https://r-jupyter.github.io/jupyter.display/
+  documentation: https://paon.science/jupyter.display/
   people: [Romain François]
 ---
 
@@ -31,6 +31,6 @@ htmltools::tags$p("Hello ", htmltools::tags$b("world"))
 
 ## Try it
 
-jupyter.display is not released yet: it needs xeus-r 1.0.0, which is not out either.
+jupyter.display is not released yet. It needs xeus-r 1.0.0 or later.
 [r-jupyter/preview](https://github.com/r-jupyter/preview) installs what is
 merged so far, together, with a notebook to try it.
