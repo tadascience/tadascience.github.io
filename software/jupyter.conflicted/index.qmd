@@ -7,7 +7,7 @@ software:
   category: conflicted
   logo: jupyter.conflicted.svg
   repository: [r-jupyter/jupyter.conflicted, r-jupyter/jupyterlab-r-conflicted]
-  documentation: https://r-jupyter.github.io/jupyter.conflicted/
+  documentation: https://paon.science/jupyter.conflicted/
   people: [Romain François]
 ---
 

@@ -6,7 +6,7 @@ software:
   status: In development
   logo: jupyter.display.svg
   repository: [r-jupyter/jupyter.display, r-jupyter/jupyterlab-r-display]
-  documentation: https://r-jupyter.github.io/jupyter.display/
+  documentation: https://paon.science/jupyter.display/
   people: [Romain François]
 ---
 

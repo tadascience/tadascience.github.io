@@ -6,7 +6,7 @@ software:
   status: In development
   logo: jupyter.progress.svg
   repository: [r-jupyter/jupyter.progress, r-jupyter/jupyterlab-r-progress]
-  documentation: https://r-jupyter.github.io/jupyter.progress/
+  documentation: https://paon.science/jupyter.progress/
   people: [Romain François]
 ---
 

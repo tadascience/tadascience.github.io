@@ -6,7 +6,7 @@ software:
   status: In development
   logo: jupyter.statusbar.svg
   repository: [r-jupyter/jupyter.statusbar, r-jupyter/jupyterlab-r-statusbar]
-  documentation: https://r-jupyter.github.io/jupyter.statusbar/
+  documentation: https://paon.science/jupyter.statusbar/
   people: [Romain François]
 ---
 

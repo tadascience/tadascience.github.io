@@ -6,11 +6,11 @@ software:
   status: Released
   logo: hera.svg
   repository: r-jupyter/hera
-  documentation: https://r-jupyter.github.io/hera/
+  documentation: https://paon.science/hera/
   people: [Romain François]
   articles:
     - title: "hera 1.0.0: extend Jupyter from R"
-      url: https://r-jupyter.github.io/blog/posts/2026-12-24-hera-1.0.0/
+      url: https://paon.science/blog/posts/2026-12-24-hera-1.0.0/
       source: r-jupyter
       date: 2026-12-24
       description: "Show your objects your way, react to errors, and reach JupyterLab beyond the cell: a tour of what an R package can do in a notebook."
@@ -37,7 +37,7 @@ cell_options(jupyter.plot_width = 4)
   outside a kernel, so packages can depend on it.
 - A package represents its own classes with methods of `mime_types()` and
   `mime_bundle()`:
-  [A peacock in your notebook](https://r-jupyter.github.io/hera/articles/representations.html)
+  [A peacock in your notebook](https://paon.science/hera/articles/representations.html)
   goes through the example above.
 - `local_mock_kernel()` stands in for the kernel, to test notebook code.
 

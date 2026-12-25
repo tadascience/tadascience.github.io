@@ -6,7 +6,7 @@ software:
   status: In development
   logo: jupyter.notifications.svg
   repository: [r-jupyter/jupyter.notifications, r-jupyter/jupyterlab-r-notifications]
-  documentation: https://r-jupyter.github.io/jupyter.notifications/
+  documentation: https://paon.science/jupyter.notifications/
   people: [Romain François]
 ---
 
