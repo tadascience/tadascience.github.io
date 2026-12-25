@@ -28,7 +28,7 @@ So I tried. The result is a feature called `"conflicted"`, for R notebooks that 
 
 ## What it might look like
 
-First, we set up JupyterLab with some R capabilities, including the `"conflicted"` capability shipped by [`jupyter.conflicted`](https://r-jupyter.github.io/jupyter.conflicted/): the R side of the experiment. [`jupyter`](https://r-jupyter.github.io/jupyter/) is not released yet either: it has to wait for `xeus-r 1.0.0`, which should come around Christmas 🎄.
+First, we set up JupyterLab with some R capabilities, including the `"conflicted"` capability shipped by [`jupyter.conflicted`](https://paon.science/jupyter.conflicted/): the R side of the experiment. [`jupyter`](https://paon.science/jupyter/) is not released yet either: it has to wait for `xeus-r 1.0.0`, which should come around Christmas 🎄.
 
 ![](setup.png){fig-alt="The output of the cell jupyter::setup(conflicted): the peacock feather of r-jupyter, the core features Errors, Notifications and Status bar, and Conflicts as an additional one, from jupyter.conflicted, each with a check mark."}
 
@@ -44,7 +44,7 @@ If you call `filter()` anyway, conflicted stops you, as it should. In a console,
 
 ![`filter()` was chosen from the card, and `lag()` from the sidebar. Only `select()` is left, from MASS.](resolved.png){fig-alt="The sidebar lists select as the only conflict left, and filter and lag as resolved, from dplyr. The notebook has two new cells that call conflicts_prefer(), and the card now has a button: Run the cell again."}
 
-conflicted still decides what a conflict is, and how it is resolved. We only show it somewhere else. [The package's website](https://r-jupyter.github.io/jupyter.conflicted/articles/conflicts.html) has the full tour.
+conflicted still decides what a conflict is, and how it is resolved. We only show it somewhere else. [The package's website](https://paon.science/jupyter.conflicted/articles/conflicts.html) has the full tour.
 
 ## Conflicted about it
 
@@ -57,7 +57,7 @@ conflicted still decides what a conflict is, and how it is resolved. We only sho
 
 The other goal was to build a feature that is not part of the core packages, on top of them, and see what was missing. Two things were, and they are useful whatever happens to this one.
 
-**Reacting to uncaught errors.** To show the card, a package has to know that a cell is about to fail. R has `globalCallingHandlers()` for this, but a package can't call it while a cell runs, because the kernel's own handlers are already on the stack. Our first version used the `error` option instead, which belongs to the user. Now the kernel lets [any package register a handler](https://github.com/jupyter-xeus/xeus-r/pull/359), through [hera](https://r-jupyter.github.io/hera/reference/on_uncaught_error.html) 🦚.
+**Reacting to uncaught errors.** To show the card, a package has to know that a cell is about to fail. R has `globalCallingHandlers()` for this, but a package can't call it while a cell runs, because the kernel's own handlers are already on the stack. Our first version used the `error` option instead, which belongs to the user. Now the kernel lets [any package register a handler](https://github.com/jupyter-xeus/xeus-r/pull/359), through [hera](https://paon.science/hera/reference/on_uncaught_error.html) 🦚.
 
 ``` r
 hera::on_uncaught_error(function(condition) {
@@ -69,7 +69,7 @@ hera::on_uncaught_error(function(condition) {
 
 What the handler displays shows before the error. Neither the kernel nor hera knows anything about conflicted.
 
-**Notifications that ask.** [jupyter.notifications](https://r-jupyter.github.io/jupyter.notifications/articles/tour.html#asking-the-user-to-choose) could already say something while your code runs. Now it can also ask, with a function for each answer:
+**Notifications that ask.** [jupyter.notifications](https://paon.science/jupyter.notifications/articles/tour.html#asking-the-user-to-choose) could already say something while your code runs. Now it can also ask, with a function for each answer:
 
 ![The question, as a notification, and the code that asks it.](notification.png){fig-alt="A cell calls notify_warning() with the question Which data set should the analysis use? and two actions, Sample and Full, each with a function that sets an option. At the bottom right, the notification asks the question, with the buttons Sample and Full."}
 
