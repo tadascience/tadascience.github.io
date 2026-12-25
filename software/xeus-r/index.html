@@ -83,7 +83,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-11cb527edfe330e9802e0d4e89bbef16.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-0657686a6ed2c65cff877a82f8eb51d9.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -205,6 +205,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
 <p>xeus-r runs the R code of Jupyter notebooks. It is built on <a href="https://github.com/jupyter-xeus/xeus">xeus</a>, a C++ implementation of the Jupyter protocol: xeus takes care of the protocol, and xeus-r of R.</p>
 <ul>
+<li>Cells run in R’s own console loop, so errors, warnings and <code>traceback()</code> are R’s.</li>
 <li>Results, plots, completion and contextual help, in JupyterLab and other Jupyter frontends.</li>
 <li>R in the browser, without a server: xeus-r also compiles to WebAssembly, for <a href="https://jupyter-xeus.github.io/xeus-r/">JupyterLite</a>.</li>
 <li>Packages can extend it from R, with <a href="../../software/hera/index.html">hera</a>. The other features of <a href="../../software/index.html#jupyter">R in Jupyter</a> build on both.</li>
@@ -222,6 +223,14 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <section class="tada-previously">
 <h2 class="anchored">Articles about xeus-r</h2>
 <div class="grid"><div class="g-col-12 g-col-md-4">
+<a class="tada-card" href="https://paon.science/blog/posts/2026-12-24-xeus-r-1.0.0/">
+<img src="https://images.unsplash.com/photo-1762604305625-c6a6147be9d6?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMTY1ODMyfDB8MXxzZWFyY2h8OXx8emV1c3xlbnwwfHx8fDE3OTc5NTY1NTh8MA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" alt="" loading="lazy">
+<div class="tada-card-body">
+<div class="tada-card-date">Dec 24, 2026 · r-jupyter</div>
+<div class="tada-card-title">xeus-r 1.0.0: your cells run in R's own console</div>
+<p>We rebuilt the R kernel for Jupyter on R's own read-eval-print loop. What that changes in a notebook, and why it makes a better foundation.</p>
+</div></a></div>
+<div class="g-col-12 g-col-md-4">
 <a class="tada-card" href="https://blog.jupyter.org/posts/2024/meet-xeus-r-a-future-proof-jupyter-kernel-for-r/">
 <img src="https://blog.jupyter.org/posts/2024/meet-xeus-r-a-future-proof-jupyter-kernel-for-r/cover-1200x630.png" alt="" loading="lazy">
 <div class="tada-card-body">

@@ -84,7 +84,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-11cb527edfe330e9802e0d4e89bbef16.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-0657686a6ed2c65cff877a82f8eb51d9.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -235,7 +235,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <p>So I tried. The result is a feature called <code>"conflicted"</code>, for R notebooks that use the <a href="https://github.com/jupyter-xeus/xeus-r">xeus-r</a> kernel. It is an experiment. I don’t claim that this is the right experience, and it might never be released.</p>
 <section id="what-it-might-look-like" class="level2">
 <h2 class="anchored" data-anchor-id="what-it-might-look-like">What it might look like</h2>
-<p>First, we set up JupyterLab with some R capabilities, including the <code>"conflicted"</code> capability shipped by <a href="https://r-jupyter.github.io/jupyter.conflicted/"><code>jupyter.conflicted</code></a>: the R side of the experiment. <a href="https://r-jupyter.github.io/jupyter/"><code>jupyter</code></a> is not released yet either: it has to wait for <code>xeus-r 1.0.0</code>, which should come around Christmas 🎄.</p>
+<p>First, we set up JupyterLab with some R capabilities, including the <code>"conflicted"</code> capability shipped by <a href="https://paon.science/jupyter.conflicted/"><code>jupyter.conflicted</code></a>: the R side of the experiment. <a href="https://paon.science/jupyter/"><code>jupyter</code></a> is not released yet either: it has to wait for <code>xeus-r 1.0.0</code>, which should come around Christmas 🎄.</p>
 <p><img src="setup.png" class="img-fluid" alt="The output of the cell jupyter::setup(conflicted): the peacock feather of r-jupyter, the core features Errors, Notifications and Status bar, and Conflicts as an additional one, from jupyter.conflicted, each with a check mark."></p>
 <p>From there, after loading <code>dplyr</code> and <code>conflicted</code>, the conflicts show in a sidebar, before any of them is an error:</p>
 <div class="quarto-figure quarto-figure-center">
@@ -258,7 +258,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <figcaption><code>filter()</code> was chosen from the card, and <code>lag()</code> from the sidebar. Only <code>select()</code> is left, from MASS.</figcaption>
 </figure>
 </div>
-<p>conflicted still decides what a conflict is, and how it is resolved. We only show it somewhere else. <a href="https://r-jupyter.github.io/jupyter.conflicted/articles/conflicts.html">The package’s website</a> has the full tour.</p>
+<p>conflicted still decides what a conflict is, and how it is resolved. We only show it somewhere else. <a href="https://paon.science/jupyter.conflicted/articles/conflicts.html">The package’s website</a> has the full tour.</p>
 </section>
 <section id="conflicted-about-it" class="level2">
 <h2 class="anchored" data-anchor-id="conflicted-about-it">Conflicted about it</h2>
@@ -272,14 +272,14 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <section id="not-conflicted-about-these" class="level2">
 <h2 class="anchored" data-anchor-id="not-conflicted-about-these">Not conflicted about these</h2>
 <p>The other goal was to build a feature that is not part of the core packages, on top of them, and see what was missing. Two things were, and they are useful whatever happens to this one.</p>
-<p><strong>Reacting to uncaught errors.</strong> To show the card, a package has to know that a cell is about to fail. R has <code>globalCallingHandlers()</code> for this, but a package can’t call it while a cell runs, because the kernel’s own handlers are already on the stack. Our first version used the <code>error</code> option instead, which belongs to the user. Now the kernel lets <a href="https://github.com/jupyter-xeus/xeus-r/pull/359">any package register a handler</a>, through <a href="https://r-jupyter.github.io/hera/reference/on_uncaught_error.html">hera</a> 🦚.</p>
+<p><strong>Reacting to uncaught errors.</strong> To show the card, a package has to know that a cell is about to fail. R has <code>globalCallingHandlers()</code> for this, but a package can’t call it while a cell runs, because the kernel’s own handlers are already on the stack. Our first version used the <code>error</code> option instead, which belongs to the user. Now the kernel lets <a href="https://github.com/jupyter-xeus/xeus-r/pull/359">any package register a handler</a>, through <a href="https://paon.science/hera/reference/on_uncaught_error.html">hera</a> 🦚.</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>hera<span class="sc">::</span><span class="fu">on_uncaught_error</span>(<span class="cf">function</span>(condition) {</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>  <span class="cf">if</span> (<span class="fu">inherits</span>(condition, <span class="st">"my_package_error"</span>)) {</span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>    <span class="co"># do something</span></span>
 <span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>  }</span>
 <span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>})</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>What the handler displays shows before the error. Neither the kernel nor hera knows anything about conflicted.</p>
-<p><strong>Notifications that ask.</strong> <a href="https://r-jupyter.github.io/jupyter.notifications/articles/tour.html#asking-the-user-to-choose">jupyter.notifications</a> could already say something while your code runs. Now it can also ask, with a function for each answer:</p>
+<p><strong>Notifications that ask.</strong> <a href="https://paon.science/jupyter.notifications/articles/tour.html#asking-the-user-to-choose">jupyter.notifications</a> could already say something while your code runs. Now it can also ask, with a function for each answer:</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="notification.png" class="img-fluid figure-img" alt="A cell calls notify_warning() with the question Which data set should the analysis use? and two actions, Sample and Full, each with a function that sets an option. At the bottom right, the notification asks the question, with the buttons Sample and Full."></p>
