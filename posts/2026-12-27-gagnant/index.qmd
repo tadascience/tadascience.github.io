@@ -1,6 +1,6 @@
 ---
 title: "Mistral gagnant"
-description: "ellmer chats with your documents and recordings. gagnant reads them first, and gives you the text, the pages, the speakers and the times."
+description: "gagnant is an R package for the Mistral AI API. It reads documents and listens to recordings, and gives you the text as data: the pages, the speakers and the times."
 author:
   - name: Romain François
     affiliation: tada⬢science
@@ -41,11 +41,17 @@ That is what `ocr()` and `transcribe()` are for.
 ``` r
 library(gagnant)
 
-doc <- ocr("sclater-1888.pdf")
+dir.create("penguins")
+curl::curl_download(
+  "https://archive.org/download/biostor-288220/biostor-288220.pdf",
+  "penguins/sclater-1888.pdf"
+)
+
+doc <- ocr("penguins/sclater-1888.pdf")
 pages <- ocr_pages(doc)
 ```
 
-This is [a paper about the emperor penguin](https://archive.org/details/biostor-288220), from 1888. The file is a scan: pictures of pages. `pages` is a tibble with one row per page, and its text as markdown.
+This is [a paper about the emperor penguin](https://archive.org/details/biostor-288220), from 1888. It is a scan. The Internet Archive added a text layer to this one, but many scans come without. `pages` is a tibble with one row per page, and its text as markdown.
 
 From there, it is just R. No model is needed to find which pages mention a ship:
 
@@ -53,7 +59,17 @@ From there, it is just R. No model is needed to find which pages mention a ship:
 pages$page[grepl("Terror", pages$markdown)]
 ```
 
-And when we do want a model, ellmer takes over, with any provider, because all it needs is text:
+And when we do want a model, we can ask about the document:
+
+``` r
+doc |> chat_complete("How heavy was the largest emperor penguin? Cite the page.")
+```
+
+The model is told where each page starts, so that it can say where its answer comes from. Don't take its word for it: you have the pages, so you can look.
+
+I did, for [another article](https://tada.science/gagnant/articles/extract.html): 20 numbers about penguins, taken from four papers by a model, each with the sentence it comes from. R looked for each sentence in the pages. 8 numbers passed, and were right. Of the 12 others, 4 had no support in the papers at all. They looked just like the rest.
+
+This asks one of Mistral's models. To get others involved, `ocr_markdown(doc, page_markers = TRUE)` is the same text as a string, ready for an ellmer chat:
 
 ``` r
 chat <- ellmer::chat_anthropic()
@@ -63,11 +79,20 @@ chat$chat(
 )
 ```
 
-The markers tell the model where each page starts, so that it can say where its answer comes from. Don't take its word for it: you have the pages, so you can look.
-
-I did, for [another article](https://tada.science/gagnant/articles/extract.html): 20 numbers about penguins, taken from four papers by a model, each with the sentence it comes from. R looked for each sentence in the pages. 8 numbers passed, and were right. Of the 12 others, 4 had no support in the papers at all. They looked just like the rest.
-
 ## Listen
+
+First, a recording, and a few seconds of each voice, cut from it with [av](https://docs.ropensci.org/av/):
+
+``` r
+curl::curl_download(
+  "https://op3.dev/e/serve.podhome.fm/episode/99cfd30f-e40c-426a-3557-08dc4ea63bb0/6391810588763313432ca5764a-df85-4841-800d-20c3bc3a187f.mp3",
+  "episode.mp3"
+)
+av::av_audio_convert("episode.mp3", "eric.mp3", start_time = 91.1, total_time = 11.7)
+av::av_audio_convert("episode.mp3", "mike.mp3", start_time = 432.7, total_time = 13.8)
+```
+
+This is [episode 232 of R Weekly Highlights](https://serve.podhome.fm/episodepage/r-weekly-highlights/232), with thanks to Eric Nantz for letting me use it. Then:
 
 ``` r
 talk <- transcribe(
@@ -80,7 +105,7 @@ talk <- transcribe(
 segments <- transcription_segments(talk)
 ```
 
-This is [episode 232 of R Weekly Highlights](https://serve.podhome.fm/episodepage/r-weekly-highlights/232), with thanks to Eric Nantz for letting me use it. 34 minutes of audio took less than a minute, and about 13 cents. `segments` is a tibble too:
+34 minutes of audio took less than a minute, and about 13 cents. `segments` is a tibble too:
 
 | start | speaker | text |
 |-----:|---------|----------------------------------|
@@ -89,38 +114,41 @@ This is [episode 232 of R Weekly Highlights](https://serve.podhome.fm/episodepag
 
 So we know what was said, and also:
 
-- **Who.** `speaker_references` are a few seconds of each voice, so that you get names rather than `speaker_1`. I compared with the transcript that comes with the podcast: they disagree on who is speaking for 13 seconds of the whole episode. (A voice is personal data. Ask before you send one.)
+- **Who.** With `speaker_references`, you get names rather than `speaker_1`. I compared with the transcript that comes with the podcast: they disagree on who is speaking for 13 seconds of the whole episode. (A voice is personal data. Ask before you send one.)
 - **How to spell it.** `context_bias` are names that a model is not likely to spell right. Without the last two, Eric builds Shiny apps with "the golden framework" and "BS live". With them, it is golem and bslib.
 
-Then again, it is just text, and ellmer can take it from there:
+Then again, it is just text, and we can ask about it:
 
 ``` r
 transcript <- paste0(segments$speaker, ": ", segments$text, collapse = "\n")
 
-chat <- ellmer::chat_anthropic()
-chat$chat("Which R packages do they recommend, and who does?", transcript)
+chat_complete("Which R packages do they recommend, and who does?", user = transcript)
 ```
 
 [The full story](https://tada.science/gagnant/articles/podcast.html) has what went wrong, such as the time a model listed the R packages of the episode, and 11 of the 12 were "R".
 
 ## Let the model choose
 
-With a folder of documents, you may not know which one to read. `tool_ocr()` is an R function that lists the documents of a folder and reads them, and ellmer knows what to do with functions:
+With a folder of documents, you may not know which one to read. `tool_ocr()` lets the model list the documents of a folder, and read the ones it needs:
 
 ``` r
-chat$register_tool(ellmer::tool(
-  gagnant::tool_ocr("reports"),
-  name = "read_document",
-  description = "Read a document. Without a path, list the documents.",
-  arguments = list(
-    path = ellmer::type_string("Path of the document", required = FALSE),
-    pages = ellmer::type_array(ellmer::type_integer(), required = FALSE)
-  )
-))
-chat$chat("Which report mentions Lyon?")
+plos <- "https://journals.plos.org/plosone/article/file?type=printable&id=10.1371/journal.pone."
+curl::curl_download(paste0(plos, "0090081"), "penguins/gorman-2014.pdf")
+curl::curl_download(paste0(plos, "0164025"), "penguins/dunn-2016.pdf")
+curl::curl_download(paste0(plos, "0026642"), "penguins/polito-2011.pdf")
+
+reader <- tool_ocr("penguins")
+
+reply <- chat_complete("How heavy was the largest emperor penguin?", tools = reader)
+while (nrow(chat_tool_calls(reply)) > 0) {
+  reply <- reply |>
+    chat_tool_results(reader) |>
+    chat_complete(tools = reader)
+}
+chat_text(reply)
 ```
 
-ellmer runs the tool as soon as the model asks, and each document it reads is sent to Mistral. Only put in the folder what both may see.
+The model only asks. `chat_tool_calls()` shows what it wants to read, and nothing is read before `chat_tool_results()`. Still, only put in the folder what the model may see. The tool [works in an ellmer chat](https://tada.science/gagnant/reference/tool_ocr.html) too.
 
 ## Which one, then?
 
