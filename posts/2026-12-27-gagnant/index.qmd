@@ -48,26 +48,48 @@ curl::curl_download(
 )
 
 doc <- ocr("penguins/sclater-1888.pdf")
-pages <- ocr_pages(doc)
+doc
+#> <gagnant_ocr> sclater-1888.pdf
+#> 10 pages, 4 figures, 16,240 characters [mistral-ocr-latest]
+#> Mr. P. L. Sclater on the Emperor Penguin. 325 Prof. Newton, was reviewed by …
 ```
 
-This is [a paper about the emperor penguin](https://archive.org/details/biostor-288220), from 1888. It is a scan. The Internet Archive added a text layer to this one, but many scans come without. `pages` is a tibble with one row per page, and its text as markdown.
+This is [a paper about the emperor penguin](https://archive.org/details/biostor-288220), from 1888. It is a scan. The Internet Archive added a text layer to this one, but many scans come without.
+
+`ocr_pages()` gives a tibble with one row per page, and its text as markdown:
+
+``` r
+pages <- ocr_pages(doc)
+pages[c("page", "markdown")]
+#> # A tibble: 10 × 2
+#>     page markdown
+#>    <int> <chr>
+#>  1     1 "Mr. P. L. Sclater on the Emperor Penguin.\n\n325\n\nProf. Newton, was …
+#>  2     2 "326\n\nMr. P. L. Sclater on the Emperor Penguin.\n\n1774–75, during his …
+#>  3     3 "Mr. P. L. Sclater on the Emperor Penguin.\n\n327\n\n# APTENODYTES …
+#>  4     4 "328\n\nMr. P. L. Sclater on the Emperor Penguin.\n\nothers are said …
+#> # ℹ 6 more rows
+```
 
 From there, it is just R. No model is needed to find which pages mention a ship:
 
 ``` r
 pages$page[grepl("Terror", pages$markdown)]
+#> [1] 2 3 5 7
 ```
 
 And when we do want a model, we can ask about the document:
 
 ``` r
 doc |> chat_complete("How heavy was the largest emperor penguin? Cite the page.")
+#> <gagnant_chat> mistral-small-latest, 4,749 tokens
+#> The largest emperor penguin weighed 78 pounds. This information is found on page 5
+#> of the document.
 ```
 
-The model is told where each page starts, so that it can say where its answer comes from. Don't take its word for it: you have the pages, so you can look.
+The model is told where each page starts, so that it can say where its answer comes from. Don't take its word for it: you have the pages, so you can look. Here it is right, and it was not that easy: page 5 ends with "weighed seventy-eight", then a footnote, and "pounds" is on page 6.
 
-I did, for [another article](https://tada.science/gagnant/articles/extract.html): 20 numbers about penguins, taken from four papers by a model, each with the sentence it comes from. R looked for each sentence in the pages. 8 numbers passed, and were right. Of the 12 others, 4 had no support in the papers at all. They looked just like the rest.
+I looked at more of them for [another article](https://tada.science/gagnant/articles/extract.html): 20 numbers about penguins, taken from four papers by a model, each with the sentence it comes from. R looked for each sentence in the pages. 8 numbers passed, and were right. Of the 12 others, 4 had no support in the papers at all. They looked just like the rest.
 
 This asks one of Mistral's models. To get others involved, `ocr_markdown(doc, page_markers = TRUE)` is the same text as a string, ready for an ellmer chat:
 
@@ -92,7 +114,11 @@ av::av_audio_convert("episode.mp3", "eric.mp3", start_time = 91.1, total_time = 
 av::av_audio_convert("episode.mp3", "mike.mp3", start_time = 432.7, total_time = 13.8)
 ```
 
-This is [episode 232 of R Weekly Highlights](https://serve.podhome.fm/episodepage/r-weekly-highlights/232), with thanks to Eric Nantz for letting me use it. Then:
+This is [episode 232 of R Weekly Highlights](https://serve.podhome.fm/episodepage/r-weekly-highlights/232), with thanks to Eric Nantz for letting me use it. Play the episode:
+
+<audio controls preload="none" src="https://op3.dev/e/serve.podhome.fm/episode/99cfd30f-e40c-426a-3557-08dc4ea63bb0/6391810588763313432ca5764a-df85-4841-800d-20c3bc3a187f.mp3" aria-label="R Weekly Highlights, episode 232" style="width: 100%"></audio>
+
+Or have it transcribed:
 
 ``` r
 talk <- transcribe(
@@ -123,32 +149,31 @@ Then again, it is just text, and we can ask about it:
 transcript <- paste0(segments$speaker, ": ", segments$text, collapse = "\n")
 
 chat_complete("Which R packages do they recommend, and who does?", user = transcript)
+#> <gagnant_chat> mistral-small-latest, 8,473 tokens
+#> [...]
+#> ### **1. `btw` Package**
+#>    - **Recommended by:** Mike Thomas
+#>    - **Purpose:** Enhances agentic coding by allowing AI coding assistants
+#>      (like Claude Code) to access up-to-date information about the R packages
+#>      installed in your environment. [...]
+#>
+#> ### **2. `Targets` Package**
+#>    - **Mentioned by:** Eric Nantz (as an example of a package maintained by a
+#>      notable contributor)
+#>    - **Purpose:** A pipeline toolkit for R that helps manage complex workflows
+#>      and dependencies in data analysis projects.
+#> [...]
 ```
+
+The answer is longer, I cut it. It has the right people, and it can tell a recommendation from a mention. But nobody says in the episode that targets is a pipeline toolkit. That is true, and it comes from somewhere else: another reason to keep the transcript close.
 
 [The full story](https://tada.science/gagnant/articles/podcast.html) has what went wrong, such as the time a model listed the R packages of the episode, and 11 of the 12 were "R".
 
-## Let the model choose
+## Let the model choose?
 
-With a folder of documents, you may not know which one to read. `tool_ocr()` lets the model list the documents of a folder, and read the ones it needs:
+With a folder of documents, `tool_ocr()` lets the model list them, and read the ones it needs. It does not always choose well. I gave it the four papers about penguins, asked how heavy the largest emperor penguin was, and told it to answer from the documents. It asked for `penguins_handbook.pdf`, which does not exist. Then it looked at the list, opened a paper about three other species, and gave up.
 
-``` r
-plos <- "https://journals.plos.org/plosone/article/file?type=printable&id=10.1371/journal.pone."
-curl::curl_download(paste0(plos, "0090081"), "penguins/gorman-2014.pdf")
-curl::curl_download(paste0(plos, "0164025"), "penguins/dunn-2016.pdf")
-curl::curl_download(paste0(plos, "0026642"), "penguins/polito-2011.pdf")
-
-reader <- tool_ocr("penguins")
-
-reply <- chat_complete("How heavy was the largest emperor penguin?", tools = reader)
-while (nrow(chat_tool_calls(reply)) > 0) {
-  reply <- reply |>
-    chat_tool_results(reader) |>
-    chat_complete(tools = reader)
-}
-chat_text(reply)
-```
-
-The model only asks. `chat_tool_calls()` shows what it wants to read, and nothing is read before `chat_tool_results()`. Still, only put in the folder what the model may see. The tool [works in an ellmer chat](https://tada.science/gagnant/reference/tool_ocr.html) too.
+When you know which document has the answer, give it that one. When you don't, [this article](https://tada.science/gagnant/articles/ask-documents.html) compares `tool_ocr()` with giving all the documents at once, and with letting Mistral search them.
 
 ## Which one, then?
 
