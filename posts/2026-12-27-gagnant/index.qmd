@@ -171,7 +171,9 @@ The answer is longer, I cut it. It has the right people, and it can tell a recom
 
 ## Let the model choose?
 
-With a folder of documents, `tool_ocr()` lets the model list them, and read the ones it needs. It does not always choose well. I gave it the four papers about penguins, asked how heavy the largest emperor penguin was, and told it to answer from the documents. It asked for `penguins_handbook.pdf`, which does not exist. Then it looked at the list, opened a paper about three other species, and gave up.
+With a folder of documents, `tool_ocr()` lets the model list them, and read the ones it needs. It does not always choose well. I gave it the four papers about penguins, asked how heavy the largest emperor penguin was, and told it to answer from the documents. It asked for `emperor_penguin_facts.pdf`, which does not exist. Then it looked at the list, and read the four papers in order. The answer was in the last one: 78 pounds.
+
+That is right, but it is not choosing. It only sees the names of the files, and `sclater-1888.pdf` does not say much about penguins. An earlier version of the tool did not suggest to read another document, and the model gave up after the first. [There is more to do](https://github.com/tadascience/gagnant/issues/106).
 
 When you know which document has the answer, give it that one. When you don't, [this article](https://tada.science/gagnant/articles/ask-documents.html) compares `tool_ocr()` with giving all the documents at once, and with letting Mistral search them.
 
