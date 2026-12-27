@@ -74,7 +74,8 @@ talk <- transcribe(
   "episode.mp3",
   model = "voxtral-mini-transcribe-3-1",
   speaker_references = c("Eric Nantz" = "eric.mp3", "Mike Thomas" = "mike.mp3"),
-  context_bias = c("Rousseeuw Prize", "Martin Maechler", "bslib", "golem") # and ten more
+  # and ten more names
+  context_bias = c("Rousseeuw Prize", "Martin Maechler", "bslib", "golem")
 )
 segments <- transcription_segments(talk)
 ```
@@ -82,7 +83,7 @@ segments <- transcription_segments(talk)
 This is [episode 232 of R Weekly Highlights](https://serve.podhome.fm/episodepage/r-weekly-highlights/232), with thanks to Eric Nantz for letting me use it. 34 minutes of audio took less than a minute, and about 13 cents. `segments` is a tibble too:
 
 | start | speaker | text |
-|---:|---|---|
+|-----:|---------|----------------------------------|
 | 1683.5 | Mike Thomas | And I guess the last one that I will talk about here in her blog post is the use of the btw R package. |
 | 1692.2 | Mike Thomas | I don't know if we say by the way or btw. |
 
