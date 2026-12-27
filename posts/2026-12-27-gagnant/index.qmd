@@ -1,0 +1,199 @@
+---
+title: "Mistral gagnant"
+description: "gagnant is an R package for the Mistral AI API. It reads documents and listens to recordings, and gives you the text as data: the pages, the speakers and the times."
+author:
+  - name: Romain François
+    affiliation: tada⬢science
+    affiliation-url: https://tada.science
+date: 2026-12-27
+categories: [R, package, gagnant, ellmer, AI]
+image: "https://images.unsplash.com/photo-1505672678657-cc7037095e60?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY1ODMyfDB8MXxzZWFyY2h8Mnx8dmVudHxlbnwwfHx8fDE3OTgzNjAxMzJ8MA&ixlib=rb-4.1.0&q=80&w=1080"
+image-alt: "A lone tree on a misty green moor, bent to the right by the wind, with a smaller tree in the fog behind it"
+photo:
+  url: "https://unsplash.com/photos/trees-with-wind-photo-WtwSsqwYlA0?utm_source=iconographe&utm_medium=referral"
+  author: "Khamkéo"
+---
+
+![](https://images.unsplash.com/photo-1505672678657-cc7037095e60?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY1ODMyfDB8MXxzZWFyY2h8Mnx8dmVudHxlbnwwfHx8fDE3OTgzNjAxMzJ8MA&ixlib=rb-4.1.0&q=80&w=1080){fig-alt="A lone tree on a misty green moor, bent to the right by the wind, with a smaller tree in the fog behind it"}
+
+::: photo-credit
+Photo by [Khamkéo](https://unsplash.com/@mahkeo?utm_source=iconographe&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=iconographe&utm_medium=referral) [🔍 [`iconographe::unsplash_search("vent")`](https://github.com/tadascience/iconographe)]{.photo-found}
+:::
+
+<a href="https://github.com/tadascience/gagnant"><img src="logo.svg" alt="The gagnant logo." align="right" height="140" style="margin: 10px"/></a>
+
+The *mistral* is a wind that blows through the south of France. A *mistral gagnant* was [a sweet made in Marseille](https://fr.wikipedia.org/wiki/Mistral_gagnant_(confiserie)), where it blows, with a chance to win another one. Then it was [a song by Renaud](https://fr.wikipedia.org/wiki/Mistral_gagnant_(chanson)). [Mistral AI](https://mistral.ai) makes models. So an R package for their API had to be called [gagnant](https://tada.science/gagnant/).
+
+It is an unofficial client. But [ellmer](https://ellmer.tidyverse.org) already has `chat_mistral()`, along with about every other provider, and it is very good at what it does. Why another package?
+
+Because chatting is not all that Mistral does. It also has models that read documents, and models that listen.
+
+## Doesn't ellmer do that?
+
+In part, yes. `ellmer::content_pdf_file()` gives a PDF to a model that can read one, and with `chat$file_upload()`, Gemini can listen to a recording. If you have one question about one document, do that, and you can stop reading here.
+
+What you get back is an answer. What I often want is the thing in the middle: the text, as data. With the pages of a document, or the speakers and the times of a recording, I can save it, search it, give it to any model, and check what the model says about it.
+
+That is what `ocr()` and `transcribe()` are for.
+
+## Read
+
+``` r
+library(gagnant)
+
+dir.create("penguins")
+curl::curl_download(
+  "https://archive.org/download/biostor-288220/biostor-288220.pdf",
+  "penguins/sclater-1888.pdf"
+)
+
+doc <- ocr("penguins/sclater-1888.pdf")
+doc
+#> <gagnant_ocr> sclater-1888.pdf
+#> 10 pages, 4 figures, 16,240 characters [mistral-ocr-latest]
+#> Mr. P. L. Sclater on the Emperor Penguin. 325 Prof. Newton, was reviewed by …
+```
+
+This is [a paper about the emperor penguin](https://archive.org/details/biostor-288220), from 1888. It is a scan. The Internet Archive added a text layer to this one, but many scans come without.
+
+`ocr_pages()` gives a tibble with one row per page, and its text as markdown:
+
+``` r
+pages <- ocr_pages(doc)
+pages[c("page", "markdown")]
+#> # A tibble: 10 × 2
+#>     page markdown
+#>    <int> <chr>
+#>  1     1 "Mr. P. L. Sclater on the Emperor Penguin.\n\n325\n\nProf. Newton, was …
+#>  2     2 "326\n\nMr. P. L. Sclater on the Emperor Penguin.\n\n1774–75, during his …
+#>  3     3 "Mr. P. L. Sclater on the Emperor Penguin.\n\n327\n\n# APTENODYTES …
+#>  4     4 "328\n\nMr. P. L. Sclater on the Emperor Penguin.\n\nothers are said …
+#> # ℹ 6 more rows
+```
+
+From there, it is just R. No model is needed to find which pages mention a ship:
+
+``` r
+pages$page[grepl("Terror", pages$markdown)]
+#> [1] 2 3 5 7
+```
+
+And when we do want a model, we can ask about the document:
+
+``` r
+doc |> chat_complete("How heavy was the largest emperor penguin? Cite the page.")
+#> <gagnant_chat> mistral-small-latest, 4,749 tokens
+#> The largest emperor penguin weighed 78 pounds. This information is found on page 5
+#> of the document.
+```
+
+The model is told where each page starts, so that it can say where its answer comes from. Don't take its word for it: you have the pages, so you can look. Here it is right, and it was not that easy: page 5 ends with "weighed seventy-eight", then a footnote, and "pounds" is on page 6.
+
+I looked at more of them for [another article](https://tada.science/gagnant/articles/extract.html): 20 numbers about penguins, taken from four papers by a model, each with the sentence it comes from. R looked for each sentence in the pages. 8 numbers passed, and were right. Of the 12 others, 4 had no support in the papers at all. They looked just like the rest.
+
+This asks one of Mistral's models. To get others involved, `ocr_markdown(doc, page_markers = TRUE)` is the same text as a string, ready for an ellmer chat:
+
+``` r
+chat <- ellmer::chat_anthropic()
+chat$chat(
+  "How heavy was the largest emperor penguin? Cite the page.",
+  ocr_markdown(doc, page_markers = TRUE)
+)
+```
+
+## Listen
+
+First, a recording, and a few seconds of each voice, cut from it with [av](https://docs.ropensci.org/av/):
+
+``` r
+curl::curl_download(
+  "https://op3.dev/e/serve.podhome.fm/episode/99cfd30f-e40c-426a-3557-08dc4ea63bb0/6391810588763313432ca5764a-df85-4841-800d-20c3bc3a187f.mp3",
+  "episode.mp3"
+)
+av::av_audio_convert("episode.mp3", "eric.mp3", start_time = 91.1, total_time = 11.7)
+av::av_audio_convert("episode.mp3", "mike.mp3", start_time = 432.7, total_time = 13.8)
+```
+
+This is [episode 232 of R Weekly Highlights](https://serve.podhome.fm/episodepage/r-weekly-highlights/232), with thanks to Eric Nantz for letting me use it. Play the episode:
+
+<audio controls preload="none" src="https://op3.dev/e/serve.podhome.fm/episode/99cfd30f-e40c-426a-3557-08dc4ea63bb0/6391810588763313432ca5764a-df85-4841-800d-20c3bc3a187f.mp3" aria-label="R Weekly Highlights, episode 232" style="width: 100%"></audio>
+
+Or have it transcribed:
+
+``` r
+talk <- transcribe(
+  "episode.mp3",
+  model = "voxtral-mini-transcribe-3-1",
+  speaker_references = c("Eric Nantz" = "eric.mp3", "Mike Thomas" = "mike.mp3"),
+  # and ten more names
+  context_bias = c("Rousseeuw Prize", "Martin Maechler", "bslib", "golem")
+)
+segments <- transcription_segments(talk)
+```
+
+34 minutes of audio took less than a minute, and about 13 cents. `segments` is a tibble too:
+
+| start | speaker | text |
+|-----:|---------|----------------------------------|
+| 1683.5 | Mike Thomas | And I guess the last one that I will talk about here in her blog post is the use of the btw R package. |
+| 1692.2 | Mike Thomas | I don't know if we say by the way or btw. |
+
+So we know what was said, and also:
+
+- **Who.** With `speaker_references`, you get names rather than `speaker_1`. I compared with the transcript that comes with the podcast: they disagree on who is speaking for 13 seconds of the whole episode. (A voice is personal data. Ask before you send one.)
+- **How to spell it.** `context_bias` are names that a model is not likely to spell right. Without the last two, Eric builds Shiny apps with "the golden framework" and "BS live". With them, it is golem and bslib.
+
+Then again, it is just text, and we can ask about it:
+
+``` r
+transcript <- paste0(segments$speaker, ": ", segments$text, collapse = "\n")
+
+chat_complete("Which R packages do they recommend, and who does?", user = transcript)
+#> <gagnant_chat> mistral-small-latest, 8,473 tokens
+#> [...]
+#> ### **1. `btw` Package**
+#>    - **Recommended by:** Mike Thomas
+#>    - **Purpose:** Enhances agentic coding by allowing AI coding assistants
+#>      (like Claude Code) to access up-to-date information about the R packages
+#>      installed in your environment. [...]
+#>
+#> ### **2. `Targets` Package**
+#>    - **Mentioned by:** Eric Nantz (as an example of a package maintained by a
+#>      notable contributor)
+#>    - **Purpose:** A pipeline toolkit for R that helps manage complex workflows
+#>      and dependencies in data analysis projects.
+#> [...]
+```
+
+The answer is longer, I cut it. It has the right people, and it can tell a recommendation from a mention. But nobody says in the episode that targets is a pipeline toolkit. That is true, and it comes from somewhere else: another reason to keep the transcript close.
+
+[The full story](https://tada.science/gagnant/articles/podcast.html) has what went wrong, such as the time a model listed the R packages of the episode, and 11 of the 12 were "R".
+
+## Let the model choose?
+
+With a folder of documents, `tool_ocr()` lets the model list them, and read the ones it needs. It does not always choose well. I gave it the four papers about penguins, asked how heavy the largest emperor penguin was, and told it to answer from the documents. It asked for `emperor_penguin_facts.pdf`, which does not exist. Then it looked at the list, and read the four papers in order. The answer was in the last one: 78 pounds.
+
+That is right, but it is not choosing. It only sees the names of the files, and `sclater-1888.pdf` does not say much about penguins. An earlier version of the tool did not suggest to read another document, and the model gave up after the first. [There is more to do](https://github.com/tadascience/gagnant/issues/106).
+
+When you know which document has the answer, give it that one. When you don't, [this article](https://tada.science/gagnant/articles/ask-documents.html) compares `tool_ocr()` with giving all the documents at once, and with letting Mistral search them.
+
+## Which one, then?
+
+Both. gagnant does not depend on ellmer, and it is not trying to replace it.
+
+- **ellmer** for the conversation: many providers, tools that run by themselves, chats in parallel.
+- **gagnant** for what comes before it: documents and recordings, turned into data.
+
+gagnant has a `chat_complete()` of its own, for when Mistral is all you need, and [more of the API](https://tada.science/gagnant/articles/coverage.html): embeddings, batches for half the price, a voice to read text aloud.
+
+## Before you unwrap it
+
+- **It is unofficial**, not affiliated with Mistral AI, and not on CRAN yet.
+- **Your files go to Mistral.** `ocr()` deletes the file it uploaded once it has been read. [Where your data goes](https://tada.science/gagnant/articles/your-data.html) has the details, and how to stay in the European Union.
+- **OCR and transcription make mistakes too.** Nothing in "the golden framework" says that it is not what was said.
+
+``` r
+pak::pak("tadascience/gagnant")
+```
+
+You need an API key from Mistral, in the `MISTRAL_API_KEY` environment variable. Then unwrap a PDF, and see if you won.
