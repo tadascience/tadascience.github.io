@@ -3,10 +3,18 @@ title: "Errors"
 description: "R errors as panels, with their message and backtrace side by side."
 software:
   language: R, TypeScript
-  status: In development
+  status: Released
   logo: jupyter.errors.svg
   repository: [r-jupyter/jupyter.errors, r-jupyter/jupyterlab-r-errors]
+  documentation: https://paon.science/jupyter.errors/
   people: [Romain François]
+  articles:
+    - title: "R errors as panels: jupyterlab-r-errors and jupyter.errors 0.1.0"
+      url: https://paon.science/blog/posts/2026-12-28-jupyter-errors-0.1.0/
+      source: r-jupyter
+      date: 2026-12-28
+      description: "In JupyterLab, an R error shows what went wrong, what caused it, and the calls that led there, and you can bring the last one back."
+      image: "https://images.unsplash.com/photo-1513082325166-c105b20374bb?ixid=M3wxMTY1ODMyfDB8MXxzZWFyY2h8Mjl8fGVycm9yfGVufDB8fHx8MTc5ODMwMDAxNHww&ixlib=rb-4.1.0&q=80&w=1080&fm=jpg&fit=max"
 ---
 
 The error that ends a cell shows as a panel: the message and its causes on the
@@ -30,8 +38,15 @@ for (file in files) {
 
 Frontends without the extension show text, as R does outside a kernel.
 
-## Try it
+## Install
 
-jupyter.errors is not released yet. It needs xeus-r 1.0.0 or later.
-[r-jupyter/preview](https://github.com/r-jupyter/preview) installs what is
-merged so far, together, with a notebook to try it.
+jupyter.errors and its JupyterLab extension are on conda-forge. They need xeus-r
+1.0.0 or later:
+
+```bash
+mamba create -n xeus-r -c conda-forge xeus-r jupyterlab \
+  r-jupyter.errors jupyterlab-r-errors
+```
+
+Or [try it in your browser](https://paon.science/notebooks/1.0.0/lab/index.html?path=errors.ipynb),
+with nothing to install.
