@@ -3,11 +3,18 @@ title: "Tables and HTML"
 description: "Data frames, matrices and htmltools tags, shown richly."
 software:
   language: R
-  status: In development
+  status: Released
   logo: jupyter.display.svg
   repository: [r-jupyter/jupyter.display, r-jupyter/jupyterlab-r-display]
   documentation: https://paon.science/jupyter.display/
   people: [Romain François]
+  articles:
+    - title: "jupyter.display 0.1.0: your data frames as tables"
+      url: https://paon.science/blog/posts/2026-12-28-jupyter-display-0.1.0/
+      source: r-jupyter
+      date: 2026-12-28
+      description: "Data frames, tibbles, matrices, HTML and gt tables show as what they are in a Jupyter notebook, and you choose how."
+      image: "https://images.unsplash.com/photo-1774514580740-abec6ebeddaa?ixid=M3wxMTY1ODMyfDB8MXxzZWFyY2h8Nnx8ZGlzcGxheXxlbnwwfDB8fHwxNzk4Mjc3ODA4fDA&ixlib=rb-4.1.0&q=80&w=1080&fm=jpg&fit=max"
 ---
 
 With jupyter.display, data frames, tibbles and matrices show as tables in
@@ -29,8 +36,17 @@ htmltools::tags$p("Hello ", htmltools::tags$b("world"))
   `display_disable("matrix")`, `display_enable(group = "tables")`.
 - The plain text stays what `print()` writes, so consoles don't change.
 
-## Try it
+## Install
 
-jupyter.display is not released yet. It needs xeus-r 1.0.0 or later.
-[r-jupyter/preview](https://github.com/r-jupyter/preview) installs what is
-merged so far, together, with a notebook to try it.
+jupyter.display is on conda-forge. It needs xeus-r 1.0.0 or later:
+
+```bash
+mamba create -n xeus-r -c conda-forge xeus-r jupyterlab r-jupyter.display
+```
+
+Or [try it in your browser](https://paon.science/notebooks/1.0.0/lab/index.html?path=tables.ipynb),
+with nothing to install.
+
+The optional extension, with the panel, is not on conda-forge yet.
+[r-jupyter/preview](https://github.com/r-jupyter/preview) installs it, with what is
+merged so far in the other packages.
