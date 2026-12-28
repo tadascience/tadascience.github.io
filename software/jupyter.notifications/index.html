@@ -180,7 +180,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#try-it" id="toc-try-it" class="nav-link active" data-scroll-target="#try-it">Try it</a></li>
+  <li><a href="#install" id="toc-install" class="nav-link active" data-scroll-target="#install">Install</a></li>
   </ul>
 </nav>
     </div>
@@ -198,7 +198,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       <div class="description">Notifications in JupyterLab, sent from R while a cell runs.</div>
     </div>
   </div>
-  <div class="tada-software-facts"><span>R, TypeScript</span><span class="tada-status tada-status-in-development">In development</span>
+  <div class="tada-software-facts"><span>R, TypeScript</span><span class="tada-status tada-status-released">Released</span>
 <a href="https://paon.science/jupyter.notifications/">Documentation</a>
 <a href="https://github.com/r-jupyter/jupyter.notifications"><i class="bi bi-github" aria-hidden="true"></i> r-jupyter/jupyter.notifications</a>
 <a href="https://github.com/r-jupyter/jupyterlab-r-notifications"><i class="bi bi-github" aria-hidden="true"></i> r-jupyter/jupyterlab-r-notifications</a>
@@ -224,11 +224,25 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a>  )</span>
 <span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p><img src="actions.png" class="tada-screenshot img-fluid" alt="A warning notification in JupyterLab that asks which data set the analysis should use, with the buttons Sample and Full"></p>
-<section id="try-it" class="level2">
-<h2 class="anchored" data-anchor-id="try-it">Try it</h2>
-<p>jupyter.notifications is not released yet. It needs xeus-r 1.0.0 or later. <a href="https://github.com/r-jupyter/preview">r-jupyter/preview</a> installs what is merged so far, together, with a notebook to try it.</p>
+<section id="install" class="level2">
+<h2 class="anchored" data-anchor-id="install">Install</h2>
+<p>jupyter.notifications and its JupyterLab extension are on conda-forge. They need xeus-r 1.0.0 or later:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="ex">mamba</span> create <span class="at">-n</span> xeus-r <span class="at">-c</span> conda-forge xeus-r jupyterlab <span class="dt">\</span></span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>  r-jupyter.notifications jupyterlab-r-notifications</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Or <a href="https://paon.science/notebooks/1.0.0/lab/index.html?path=notifications.ipynb">try it in your browser</a>, with nothing to install.</p>
 
 
+<section class="tada-previously">
+<h2 class="anchored">Articles about Notifications</h2>
+<div class="grid"><div class="g-col-12 g-col-md-4">
+<a class="tada-card" href="https://paon.science/blog/posts/2026-12-28-jupyter-notifications-0.1.0/">
+<img src="https://images.unsplash.com/photo-1577563908411-5077b6dc7624?ixid=M3wxMTY1ODMyfDB8MXxzZWFyY2h8OHx8bm90aWZpY2F0aW9ufGVufDB8fHx8MTc5ODM1NjI2NHww&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080&amp;fm=jpg&amp;fit=max" alt="" loading="lazy">
+<div class="tada-card-body">
+<div class="tada-card-date">Dec 28, 2026 · r-jupyter</div>
+<div class="tada-card-title">Notifications from R: jupyter.notifications and jupyterlab-r-notifications 0.1.0</div>
+<p>R code can tell you how it is going while a cell runs, and ask you a question, with JupyterLab's own notifications.</p>
+</div></a></div></div>
+</section>
 </section>
 
 </main> <!-- /main -->

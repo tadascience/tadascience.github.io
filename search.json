@@ -539,11 +539,11 @@
     "text": "The state of a simulation, the data that is loaded, a job in the background: items in the status bar update while code runs, and leave nothing in the notebook.\nIn a function, local_status_item() removes the item when the function exits, even when it fails or is interrupted.\nItems travel over a protocol that doesn’t depend on R, so other kernels can use it too."
   },
   {
-    "objectID": "software/jupyter.statusbar/index.html#try-it",
-    "href": "software/jupyter.statusbar/index.html#try-it",
+    "objectID": "software/jupyter.statusbar/index.html#install",
+    "href": "software/jupyter.statusbar/index.html#install",
     "title": "Status bar",
-    "section": "Try it",
-    "text": "Try it\njupyter.statusbar is not released yet. It needs xeus-r 1.0.0 or later. r-jupyter/preview installs what is merged so far, together, with a notebook to try it."
+    "section": "Install",
+    "text": "Install\njupyter.statusbar and its JupyterLab extension are on conda-forge. They need xeus-r 1.0.0 or later:\nmamba create -n xeus-r -c conda-forge xeus-r jupyterlab \\\n  r-jupyter.statusbar jupyterlab-r-statusbar\nOr try it in your browser, with nothing to install.\n\n\n\nArticles about Status bar\n\n\n\n\nDec 28, 2026 · r-jupyter\nR in the status bar: jupyter.statusbar and jupyterlab-r-statusbar 0.1.0\nR code can show what it is doing in JupyterLab's status bar, and keep it up to date while a cell runs."
   },
   {
     "objectID": "software/jupyter.progress/index.html",
@@ -676,14 +676,14 @@
     "href": "software/index.html",
     "title": "Software",
     "section": "",
-    "text": "R as a first-class citizen in Jupyter, in the r-jupyter organisation: R packages, and the JupyterLab extensions that go with them. xeus-r and hera are released, and the features that build on them come next.\n\n\n\nxeus-r\nThe Jupyter kernel for R, a Project Jupyter effort.\nC++Released\n\n\n\n\nhera\nExtend the kernel from R: rich representations, display data and comms.\nRReleased\n\n\n\n\njupyter\nAttach the r-jupyter packages, and check which features work in your notebook.\nRIn development\n\n\n\n\nTables and HTML\nData frames, matrices and htmltools tags, shown richly.\nRReleased\n\n\n\n\nErrors\nR errors as panels, with their message and backtrace side by side.\nR, TypeScriptIn development\n\n\n\n\nNotifications\nNotifications in JupyterLab, sent from R while a cell runs.\nR, TypeScriptIn development\n\n\n\n\nStatus bar\nItems in the status bar of JupyterLab, updated from R.\nR, TypeScriptIn development\n\n\n\n\nProgress\nThe progress of R code, as a thin bar on the cell that runs it.\nR, TypeScriptIn development\n\n\n\n\nhtmlwidgets\nLive htmlwidgets, such as leaflet maps, that talk with R without a Shiny server.\nR, TypeScriptIn development\n\n\n\n\nJupyter widgets\nSliders, buttons, dropdowns and the other controls of ipywidgets, from R.\nRIn development\n\n\n\n\nConflicts\nAn experiment to see and resolve the conflicts of the conflicted package in a notebook.\nR, TypeScriptIn development\n\n\n\n\nClickable code\nRun the code that messages and errors suggest, with a click.\nR, TypeScriptDesign stage"
+    "text": "R as a first-class citizen in Jupyter, in the r-jupyter organisation: R packages, and the JupyterLab extensions that go with them. xeus-r and hera are released, and the features that build on them come next.\n\n\n\nxeus-r\nThe Jupyter kernel for R, a Project Jupyter effort.\nC++Released\n\n\n\n\nhera\nExtend the kernel from R: rich representations, display data and comms.\nRReleased\n\n\n\n\njupyter\nAttach the r-jupyter packages, and check which features work in your notebook.\nRIn development\n\n\n\n\nTables and HTML\nData frames, matrices and htmltools tags, shown richly.\nRReleased\n\n\n\n\nErrors\nR errors as panels, with their message and backtrace side by side.\nR, TypeScriptIn development\n\n\n\n\nNotifications\nNotifications in JupyterLab, sent from R while a cell runs.\nR, TypeScriptReleased\n\n\n\n\nStatus bar\nItems in the status bar of JupyterLab, updated from R.\nR, TypeScriptReleased\n\n\n\n\nProgress\nThe progress of R code, as a thin bar on the cell that runs it.\nR, TypeScriptIn development\n\n\n\n\nhtmlwidgets\nLive htmlwidgets, such as leaflet maps, that talk with R without a Shiny server.\nR, TypeScriptIn development\n\n\n\n\nJupyter widgets\nSliders, buttons, dropdowns and the other controls of ipywidgets, from R.\nRIn development\n\n\n\n\nConflicts\nAn experiment to see and resolve the conflicts of the conflicted package in a notebook.\nR, TypeScriptIn development\n\n\n\n\nClickable code\nRun the code that messages and errors suggest, with a click.\nR, TypeScriptDesign stage"
   },
   {
     "objectID": "software/index.html#jupyter",
     "href": "software/index.html#jupyter",
     "title": "Software",
     "section": "",
-    "text": "R as a first-class citizen in Jupyter, in the r-jupyter organisation: R packages, and the JupyterLab extensions that go with them. xeus-r and hera are released, and the features that build on them come next.\n\n\n\nxeus-r\nThe Jupyter kernel for R, a Project Jupyter effort.\nC++Released\n\n\n\n\nhera\nExtend the kernel from R: rich representations, display data and comms.\nRReleased\n\n\n\n\njupyter\nAttach the r-jupyter packages, and check which features work in your notebook.\nRIn development\n\n\n\n\nTables and HTML\nData frames, matrices and htmltools tags, shown richly.\nRReleased\n\n\n\n\nErrors\nR errors as panels, with their message and backtrace side by side.\nR, TypeScriptIn development\n\n\n\n\nNotifications\nNotifications in JupyterLab, sent from R while a cell runs.\nR, TypeScriptIn development\n\n\n\n\nStatus bar\nItems in the status bar of JupyterLab, updated from R.\nR, TypeScriptIn development\n\n\n\n\nProgress\nThe progress of R code, as a thin bar on the cell that runs it.\nR, TypeScriptIn development\n\n\n\n\nhtmlwidgets\nLive htmlwidgets, such as leaflet maps, that talk with R without a Shiny server.\nR, TypeScriptIn development\n\n\n\n\nJupyter widgets\nSliders, buttons, dropdowns and the other controls of ipywidgets, from R.\nRIn development\n\n\n\n\nConflicts\nAn experiment to see and resolve the conflicts of the conflicted package in a notebook.\nR, TypeScriptIn development\n\n\n\n\nClickable code\nRun the code that messages and errors suggest, with a click.\nR, TypeScriptDesign stage"
+    "text": "R as a first-class citizen in Jupyter, in the r-jupyter organisation: R packages, and the JupyterLab extensions that go with them. xeus-r and hera are released, and the features that build on them come next.\n\n\n\nxeus-r\nThe Jupyter kernel for R, a Project Jupyter effort.\nC++Released\n\n\n\n\nhera\nExtend the kernel from R: rich representations, display data and comms.\nRReleased\n\n\n\n\njupyter\nAttach the r-jupyter packages, and check which features work in your notebook.\nRIn development\n\n\n\n\nTables and HTML\nData frames, matrices and htmltools tags, shown richly.\nRReleased\n\n\n\n\nErrors\nR errors as panels, with their message and backtrace side by side.\nR, TypeScriptIn development\n\n\n\n\nNotifications\nNotifications in JupyterLab, sent from R while a cell runs.\nR, TypeScriptReleased\n\n\n\n\nStatus bar\nItems in the status bar of JupyterLab, updated from R.\nR, TypeScriptReleased\n\n\n\n\nProgress\nThe progress of R code, as a thin bar on the cell that runs it.\nR, TypeScriptIn development\n\n\n\n\nhtmlwidgets\nLive htmlwidgets, such as leaflet maps, that talk with R without a Shiny server.\nR, TypeScriptIn development\n\n\n\n\nJupyter widgets\nSliders, buttons, dropdowns and the other controls of ipywidgets, from R.\nRIn development\n\n\n\n\nConflicts\nAn experiment to see and resolve the conflicts of the conflicted package in a notebook.\nR, TypeScriptIn development\n\n\n\n\nClickable code\nRun the code that messages and errors suggest, with a click.\nR, TypeScriptDesign stage"
   },
   {
     "objectID": "software/index.html#r-and-c.",
@@ -721,11 +721,11 @@
     "text": "Notifications from R show with JupyterLab’s own, while the cell is still running, and leave nothing in the notebook.\nA notification can also ask you to choose, with buttons that run R functions between cells:"
   },
   {
-    "objectID": "software/jupyter.notifications/index.html#try-it",
-    "href": "software/jupyter.notifications/index.html#try-it",
+    "objectID": "software/jupyter.notifications/index.html#install",
+    "href": "software/jupyter.notifications/index.html#install",
     "title": "Notifications",
-    "section": "Try it",
-    "text": "Try it\njupyter.notifications is not released yet. It needs xeus-r 1.0.0 or later. r-jupyter/preview installs what is merged so far, together, with a notebook to try it."
+    "section": "Install",
+    "text": "Install\njupyter.notifications and its JupyterLab extension are on conda-forge. They need xeus-r 1.0.0 or later:\nmamba create -n xeus-r -c conda-forge xeus-r jupyterlab \\\n  r-jupyter.notifications jupyterlab-r-notifications\nOr try it in your browser, with nothing to install.\n\n\n\nArticles about Notifications\n\n\n\n\nDec 28, 2026 · r-jupyter\nNotifications from R: jupyter.notifications and jupyterlab-r-notifications 0.1.0\nR code can tell you how it is going while a cell runs, and ask you a question, with JupyterLab's own notifications."
   },
   {
     "objectID": "about.html",

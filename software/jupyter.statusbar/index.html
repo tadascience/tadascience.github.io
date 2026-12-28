@@ -180,7 +180,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#try-it" id="toc-try-it" class="nav-link active" data-scroll-target="#try-it">Try it</a></li>
+  <li><a href="#install" id="toc-install" class="nav-link active" data-scroll-target="#install">Install</a></li>
   </ul>
 </nav>
     </div>
@@ -198,7 +198,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       <div class="description">Items in the status bar of JupyterLab, updated from R.</div>
     </div>
   </div>
-  <div class="tada-software-facts"><span>R, TypeScript</span><span class="tada-status tada-status-in-development">In development</span>
+  <div class="tada-software-facts"><span>R, TypeScript</span><span class="tada-status tada-status-released">Released</span>
 <a href="https://paon.science/jupyter.statusbar/">Documentation</a>
 <a href="https://github.com/r-jupyter/jupyter.statusbar"><i class="bi bi-github" aria-hidden="true"></i> r-jupyter/jupyter.statusbar</a>
 <a href="https://github.com/r-jupyter/jupyterlab-r-statusbar"><i class="bi bi-github" aria-hidden="true"></i> r-jupyter/jupyterlab-r-statusbar</a>
@@ -218,11 +218,25 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <p><img src="statusbar.png" class="tada-screenshot img-fluid" alt="JupyterLab while a cell runs: its status bar, at the bottom, says Simulating: 40%"></p>
 <p>In a function, <code>local_status_item()</code> removes the item when the function exits, even when it fails or is interrupted.</p>
 <p>Items travel over a <a href="https://github.com/r-jupyter/jupyterlab-r-statusbar/blob/main/PROTOCOL.md">protocol</a> that doesn’t depend on R, so other kernels can use it too.</p>
-<section id="try-it" class="level2">
-<h2 class="anchored" data-anchor-id="try-it">Try it</h2>
-<p>jupyter.statusbar is not released yet. It needs xeus-r 1.0.0 or later. <a href="https://github.com/r-jupyter/preview">r-jupyter/preview</a> installs what is merged so far, together, with a notebook to try it.</p>
+<section id="install" class="level2">
+<h2 class="anchored" data-anchor-id="install">Install</h2>
+<p>jupyter.statusbar and its JupyterLab extension are on conda-forge. They need xeus-r 1.0.0 or later:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="ex">mamba</span> create <span class="at">-n</span> xeus-r <span class="at">-c</span> conda-forge xeus-r jupyterlab <span class="dt">\</span></span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>  r-jupyter.statusbar jupyterlab-r-statusbar</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Or <a href="https://paon.science/notebooks/1.0.0/lab/index.html?path=statusbar.ipynb">try it in your browser</a>, with nothing to install.</p>
 
 
+<section class="tada-previously">
+<h2 class="anchored">Articles about Status bar</h2>
+<div class="grid"><div class="g-col-12 g-col-md-4">
+<a class="tada-card" href="https://paon.science/blog/posts/2026-12-28-jupyter-statusbar-0.1.0/">
+<img src="https://images.unsplash.com/photo-1597290282695-edc43d0e7129?ixid=M3wxMTY1ODMyfDB8MXxzZWFyY2h8Mnx8YmFyfGVufDB8fHx8MTc5ODM2MjE2NXww&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080&amp;fm=jpg&amp;fit=max" alt="" loading="lazy">
+<div class="tada-card-body">
+<div class="tada-card-date">Dec 28, 2026 · r-jupyter</div>
+<div class="tada-card-title">R in the status bar: jupyter.statusbar and jupyterlab-r-statusbar 0.1.0</div>
+<p>R code can show what it is doing in JupyterLab's status bar, and keep it up to date while a cell runs.</p>
+</div></a></div></div>
+</section>
 </section>
 
 </main> <!-- /main -->
