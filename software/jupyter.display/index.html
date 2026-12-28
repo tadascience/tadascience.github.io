@@ -83,7 +83,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-0657686a6ed2c65cff877a82f8eb51d9.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-11cb527edfe330e9802e0d4e89bbef16.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -180,7 +180,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#try-it" id="toc-try-it" class="nav-link active" data-scroll-target="#try-it">Try it</a></li>
+  <li><a href="#install" id="toc-install" class="nav-link active" data-scroll-target="#install">Install</a></li>
   </ul>
 </nav>
     </div>
@@ -198,7 +198,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       <div class="description">Data frames, matrices and htmltools tags, shown richly.</div>
     </div>
   </div>
-  <div class="tada-software-facts"><span>R</span><span class="tada-status tada-status-in-development">In development</span>
+  <div class="tada-software-facts"><span>R</span><span class="tada-status tada-status-released">Released</span>
 <a href="https://paon.science/jupyter.display/">Documentation</a>
 <a href="https://github.com/r-jupyter/jupyter.display"><i class="bi bi-github" aria-hidden="true"></i> r-jupyter/jupyter.display</a>
 <a href="https://github.com/r-jupyter/jupyterlab-r-display"><i class="bi bi-github" aria-hidden="true"></i> r-jupyter/jupyterlab-r-display</a>
@@ -217,11 +217,25 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <li>You choose what shows richly, by class or by group: <code>display_disable("matrix")</code>, <code>display_enable(group = "tables")</code>.</li>
 <li>The plain text stays what <code>print()</code> writes, so consoles don’t change.</li>
 </ul>
-<section id="try-it" class="level2">
-<h2 class="anchored" data-anchor-id="try-it">Try it</h2>
-<p>jupyter.display is not released yet. It needs xeus-r 1.0.0 or later. <a href="https://github.com/r-jupyter/preview">r-jupyter/preview</a> installs what is merged so far, together, with a notebook to try it.</p>
+<section id="install" class="level2">
+<h2 class="anchored" data-anchor-id="install">Install</h2>
+<p>jupyter.display is on conda-forge. It needs xeus-r 1.0.0 or later:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="ex">mamba</span> create <span class="at">-n</span> xeus-r <span class="at">-c</span> conda-forge xeus-r jupyterlab r-jupyter.display</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Or <a href="https://paon.science/notebooks/1.0.0/lab/index.html?path=tables.ipynb">try it in your browser</a>, with nothing to install.</p>
+<p>The optional extension, with the panel, is not on conda-forge yet. <a href="https://github.com/r-jupyter/preview">r-jupyter/preview</a> installs it, with what is merged so far in the other packages.</p>
 
 
+<section class="tada-previously">
+<h2 class="anchored">Articles about Tables and HTML</h2>
+<div class="grid"><div class="g-col-12 g-col-md-4">
+<a class="tada-card" href="https://paon.science/blog/posts/2026-12-28-jupyter-display-0.1.0/">
+<img src="https://images.unsplash.com/photo-1774514580740-abec6ebeddaa?ixid=M3wxMTY1ODMyfDB8MXxzZWFyY2h8Nnx8ZGlzcGxheXxlbnwwfDB8fHwxNzk4Mjc3ODA4fDA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080&amp;fm=jpg&amp;fit=max" alt="" loading="lazy">
+<div class="tada-card-body">
+<div class="tada-card-date">Dec 28, 2026 · r-jupyter</div>
+<div class="tada-card-title">jupyter.display 0.1.0: your data frames as tables</div>
+<p>Data frames, tibbles, matrices, HTML and gt tables show as what they are in a Jupyter notebook, and you choose how.</p>
+</div></a></div></div>
+</section>
 </section>
 
 </main> <!-- /main -->
