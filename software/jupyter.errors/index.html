@@ -180,7 +180,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#try-it" id="toc-try-it" class="nav-link active" data-scroll-target="#try-it">Try it</a></li>
+  <li><a href="#install" id="toc-install" class="nav-link active" data-scroll-target="#install">Install</a></li>
   </ul>
 </nav>
     </div>
@@ -198,7 +198,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       <div class="description">R errors as panels, with their message and backtrace side by side.</div>
     </div>
   </div>
-  <div class="tada-software-facts"><span>R, TypeScript</span><span class="tada-status tada-status-in-development">In development</span>
+  <div class="tada-software-facts"><span>R, TypeScript</span><span class="tada-status tada-status-released">Released</span>
+<a href="https://paon.science/jupyter.errors/">Documentation</a>
 <a href="https://github.com/r-jupyter/jupyter.errors"><i class="bi bi-github" aria-hidden="true"></i> r-jupyter/jupyter.errors</a>
 <a href="https://github.com/r-jupyter/jupyterlab-r-errors"><i class="bi bi-github" aria-hidden="true"></i> r-jupyter/jupyterlab-r-errors</a>
 <span class="tada-article-authors">by <span class="tada-article-author"><img src="../../assets/images/romain.jpeg" alt="">Romain François</span></span></div>
@@ -216,11 +217,25 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>  <span class="fu">tryCatch</span>(<span class="fu">process</span>(file), <span class="at">error =</span> show_error)</span>
 <span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a>}</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Frontends without the extension show text, as R does outside a kernel.</p>
-<section id="try-it" class="level2">
-<h2 class="anchored" data-anchor-id="try-it">Try it</h2>
-<p>jupyter.errors is not released yet. It needs xeus-r 1.0.0 or later. <a href="https://github.com/r-jupyter/preview">r-jupyter/preview</a> installs what is merged so far, together, with a notebook to try it.</p>
+<section id="install" class="level2">
+<h2 class="anchored" data-anchor-id="install">Install</h2>
+<p>jupyter.errors and its JupyterLab extension are on conda-forge. They need xeus-r 1.0.0 or later:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="ex">mamba</span> create <span class="at">-n</span> xeus-r <span class="at">-c</span> conda-forge xeus-r jupyterlab <span class="dt">\</span></span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>  r-jupyter.errors jupyterlab-r-errors</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Or <a href="https://paon.science/notebooks/1.0.0/lab/index.html?path=errors.ipynb">try it in your browser</a>, with nothing to install.</p>
 
 
+<section class="tada-previously">
+<h2 class="anchored">Articles about Errors</h2>
+<div class="grid"><div class="g-col-12 g-col-md-4">
+<a class="tada-card" href="https://paon.science/blog/posts/2026-12-28-jupyter-errors-0.1.0/">
+<img src="https://images.unsplash.com/photo-1513082325166-c105b20374bb?ixid=M3wxMTY1ODMyfDB8MXxzZWFyY2h8Mjl8fGVycm9yfGVufDB8fHx8MTc5ODMwMDAxNHww&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080&amp;fm=jpg&amp;fit=max" alt="" loading="lazy">
+<div class="tada-card-body">
+<div class="tada-card-date">Dec 28, 2026 · r-jupyter</div>
+<div class="tada-card-title">R errors as panels: jupyterlab-r-errors and jupyter.errors 0.1.0</div>
+<p>In JupyterLab, an R error shows what went wrong, what caused it, and the calls that led there, and you can bring the last one back.</p>
+</div></a></div></div>
+</section>
 </section>
 
 </main> <!-- /main -->
