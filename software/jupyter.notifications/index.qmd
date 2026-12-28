@@ -3,11 +3,18 @@ title: "Notifications"
 description: "Notifications in JupyterLab, sent from R while a cell runs."
 software:
   language: R, TypeScript
-  status: In development
+  status: Released
   logo: jupyter.notifications.svg
   repository: [r-jupyter/jupyter.notifications, r-jupyter/jupyterlab-r-notifications]
   documentation: https://paon.science/jupyter.notifications/
   people: [Romain François]
+  articles:
+    - title: "Notifications from R: jupyter.notifications and jupyterlab-r-notifications 0.1.0"
+      url: https://paon.science/blog/posts/2026-12-28-jupyter-notifications-0.1.0/
+      source: r-jupyter
+      date: 2026-12-28
+      description: "R code can tell you how it is going while a cell runs, and ask you a question, with JupyterLab's own notifications."
+      image: "https://images.unsplash.com/photo-1577563908411-5077b6dc7624?ixid=M3wxMTY1ODMyfDB8MXxzZWFyY2h8OHx8bm90aWZpY2F0aW9ufGVufDB8fHx8MTc5ODM1NjI2NHww&ixlib=rb-4.1.0&q=80&w=1080&fm=jpg&fit=max"
 ---
 
 Notifications from R show with JupyterLab's own, while the cell is still
@@ -40,8 +47,15 @@ notify_warning(
 
 ![](actions.png){.tada-screenshot fig-alt="A warning notification in JupyterLab that asks which data set the analysis should use, with the buttons Sample and Full"}
 
-## Try it
+## Install
 
-jupyter.notifications is not released yet. It needs xeus-r 1.0.0 or later.
-[r-jupyter/preview](https://github.com/r-jupyter/preview) installs what is
-merged so far, together, with a notebook to try it.
+jupyter.notifications and its JupyterLab extension are on conda-forge. They need xeus-r
+1.0.0 or later:
+
+```bash
+mamba create -n xeus-r -c conda-forge xeus-r jupyterlab \
+  r-jupyter.notifications jupyterlab-r-notifications
+```
+
+Or [try it in your browser](https://paon.science/notebooks/1.0.0/lab/index.html?path=notifications.ipynb),
+with nothing to install.
