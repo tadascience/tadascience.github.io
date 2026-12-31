@@ -2,6 +2,7 @@
   {
     "listing": "/index.html",
     "items": [
+      "/posts/2026-12-31-december-2026/index.html",
       "/posts/2026-12-22-welcome-colette/index.html",
       "/posts/2026-12-17-filming-shiny-apps-with-shinywood/index.html",
       "/posts/2026-12-17-a-conflicted-feature-for-jupyter/index.html",
@@ -22,6 +23,7 @@
   {
     "listing": "/posts.html",
     "items": [
+      "/posts/2026-12-31-december-2026/index.html",
       "/posts/2026-12-22-welcome-colette/index.html",
       "/posts/2026-12-17-filming-shiny-apps-with-shinywood/index.html",
       "/posts/2026-12-17-a-conflicted-feature-for-jupyter/index.html",

@@ -10,7 +10,105 @@
 <atom:link href="https://tada.science/posts.xml" rel="self" type="application/rss+xml"/>
 <description>The tada.science blog: R, software engineering and open source.</description>
 <generator>quarto-1.11.9</generator>
-<lastBuildDate>Tue, 22 Dec 2026 00:00:00 GMT</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 00:00:00 GMT</lastBuildDate>
+<item>
+  <title>December 2026</title>
+  <dc:creator>Romain François</dc:creator>
+  <link>https://tada.science/posts/2026-12-31-december-2026/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>The last wrapup on this blog was for <a href="../../posts/2024-03-02-february-2024/index.html">February 2024</a>, so “monthly” has been a generous word for it. But I now keep a <a href="https://tada.science/journal/2026/12/">journal</a>, one page per day, which makes looking back a lot easier.</p>
+<section id="r-in-jupyter" class="level2">
+<h2 class="anchored" data-anchor-id="r-in-jupyter">R in Jupyter</h2>
+<p>In early December, <a href="https://github.com/jupyter-xeus/xeus-r">xeus-r</a>, the Jupyter kernel for R, was heading for version 0.12.0. It was released on December 23 as <a href="https://paon.science/blog/posts/2026-12-24-xeus-r-1.0.0/">1.0.0</a>, because by then it was a different kernel: your cells now run in R’s own console, instead of an imitation of it.</p>
+<p>The other big change is what is no longer in the kernel. <a href="https://paon.science/hera/">hera</a> used to live in the xeus-r repository. It is now a package of its own, also at <a href="https://paon.science/blog/posts/2026-12-24-hera-1.0.0/">1.0.0</a>, with a simple rule: hera is for extending, and what stays in the kernel is bare bones.</p>
+<p>The features that came next follow the same rule, each in a package of its own. These are all at version 0.1.0, each with an article and a notebook to run:</p>
+<ul>
+<li><a href="https://paon.science/blog/posts/2026-12-28-jupyter-display-0.1.0/">jupyter.display</a> shows R objects richly, and lets you choose how.</li>
+<li><a href="https://paon.science/blog/posts/2026-12-28-jupyter-errors-0.1.0/">jupyter.errors</a> turns R errors into panels.</li>
+<li><a href="https://paon.science/blog/posts/2026-12-28-jupyter-notifications-0.1.0/">jupyter.notifications</a> sends JupyterLab notifications from R.</li>
+<li><a href="https://paon.science/blog/posts/2026-12-28-jupyter-statusbar-0.1.0/">jupyter.statusbar</a> writes in the status bar.</li>
+<li><a href="https://paon.science/blog/posts/2026-12-31-jupyter-progress-0.1.0/">jupyter.progress</a> shows the progress of your code, on the cell, in a notification or in the status bar.</li>
+</ul>
+<p>Why so many packages? Jupyter invites modularity. Each of these serves a purpose and can live at its own rhythm, eventually with its own group of maintainers. That last part is a hope, not a plan: if one of them speaks to you, <a href="https://github.com/r-jupyter">come and say hi</a>.</p>
+</section>
+<section id="a-peacock" class="level2">
+<h2 class="anchored" data-anchor-id="a-peacock">A peacock</h2>
+<p>All of this needed a name. I did not like “r-jupyter” much, because R is already in “jupyter”. So the website is now <a href="https://paon.science">paon.science</a>: <em>paon</em> is French for peacock, the bird of Hera 🦚.</p>
+</section>
+<section id="a-team" class="level2">
+<h2 class="anchored" data-anchor-id="a-team">A team</h2>
+<p>Early in the month, I was still applying code from ChatGPT by hand. On December 9 I began working directly with Claude and Codex, and two days later there was a <a href="https://github.com/tadascience/team">team</a> of AI agents, each with a role. You may have met <a href="../../posts/2026-12-11-welcome-rene/index.html">René</a>, who reviews code, and <a href="../../posts/2026-12-22-welcome-colette/index.html">Colette</a>, who asks me why I did things and drafts the journal.</p>
+<p>Agents make me more productive and ambitious, but I don’t want to lose control. That is one reason why Colette is a Shiny app: I know Shiny, so it is easier for me to stay in the loop. Things have shifted a bit since, and I am now much more interested in the vision than in the details of the coding. To decide that something is ready, I rely on testing and community outreach.</p>
+</section>
+<section id="also-in-december" class="level2">
+<h2 class="anchored" data-anchor-id="also-in-december">Also in December</h2>
+<ul>
+<li><a href="../../posts/2026-12-14-finding-your-rhythm-with-r/index.html">rhythm</a> draws when things happened.</li>
+<li><a href="../../posts/2026-12-17-filming-shiny-apps-with-shinywood/index.html">shinywood</a> films Shiny apps from a script.</li>
+<li><a href="https://tada.science/iconographe/">iconographe</a> finds photos for articles, and credits them. It comes from laziness: I don’t mind spending time now to save some later.</li>
+<li><a href="../../posts/2026-12-17-a-conflicted-feature-for-jupyter/index.html">conflicted in JupyterLab</a> was an experiment, and still is.</li>
+<li><a href="https://tada.science/gagnant/">gagnant</a> replaces my old mistral.ai package, with the goal of covering all that Mistral AI offers. It is not on CRAN yet.</li>
+</ul>
+<p>Here is the whole month, drawn by rhythm:</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="activity.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="https://tada.science/posts/2026-12-31-december-2026/activity.png" class="img-fluid quarto-figure quarto-figure-center figure-img" alt="Public GitHub activity in December 2026, with a row per repository and a dot per day. xeus-r is active for most of the month, and hera from the 10th. shi and tada.shi stop on the 12th, except for one day of shi on the 16th. The AI team is mostly active from the 11th to the 18th, and many r-jupyter repositories start on the 16th." width="560"></a></p>
+</figure>
+</div>
+</section>
+<section id="whats-next" class="level2">
+<h2 class="anchored" data-anchor-id="whats-next">What’s next</h2>
+<p><strong>Debugging.</strong> This is where the newest work is going. <a href="../../software/jupyter.variables/index.html">jupyter.variables</a> shows the variables of the session in a panel, and follows along when R stops at <code>browser()</code>. It is not released yet, and neither is <a href="../../software/jupyter.completion/index.html">jupyter.completion</a>, which completes your code, including while you are in <code>browser()</code>.</p>
+<p><a href="variables.png" class="lightbox" data-gallery="quarto-lightbox-gallery-2"><img src="https://tada.science/posts/2026-12-31-december-2026/variables.png" class="img-fluid" alt="A notebook, and the Variables panel on its right: data, values and functions of the session, with their value, type and size, and below them the first rows of the data frame cars"></a></p>
+<p><strong>1.1.0.</strong> The next versions of xeus-r and hera are prepared, but not released yet.</p>
+<p><strong>shi.</strong> The blue ribbons at the top of the graph are <a href="https://github.com/tadascience/shi">shi</a>, a C++20 library to work with R, and its companion package <a href="https://github.com/tadascience/tada.shi">tada.shi</a>. They stop in the middle of the month, but this is only a pause: shi will come back when xeus-r starts using it.</p>
+<p>That’s a wrap. If you use R in Jupyter, or would like to, try <a href="https://github.com/r-jupyter/notebooks">the notebooks</a> and <a href="https://github.com/r-jupyter/roadmap/issues">tell us</a> what is missing.</p>
+<p>Happy new year 🎉</p>
+
+
+<section class="tada-previously">
+<h2 class="anchored">Previously</h2>
+<div class="grid">
+<div class="g-col-12 g-col-md-4">
+<a class="tada-card" href="../2026-12-22-welcome-colette/">
+<img src="https://images.unsplash.com/photo-1768119997334-bc76e6f60e7d?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMTY1ODMyfDB8MXxzZWFyY2h8M3x8YXJjaGl2ZXxlbnwwfDB8fHwxNzk3OTU3MTk5fDA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" alt="Rows of old filing cabinets with labels" loading="lazy">
+<div class="tada-card-body">
+<div class="tada-card-date">Dec 22, 2026</div>
+<div class="tada-card-title">Welcome to the team, Colette</div>
+<p>Meet Colette, our AI technical editor. They read what you did on GitHub, ask you why, and draft a page of your journal.</p>
+</div></a></div>
+<div class="g-col-12 g-col-md-4">
+<a class="tada-card" href="../2026-12-17-filming-shiny-apps-with-shinywood/">
+<img src="https://images.unsplash.com/photo-1594663805807-29a7cc1847c0?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMTY1ODMyfDB8MXxhbGx8fHx8fHx8fHwxNzk3NTMzMDMwfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" alt="The Hollywood sign on its hill, under a pink and orange sunset" loading="lazy">
+<div class="tada-card-body">
+<div class="tada-card-date">Dec 17, 2026</div>
+<div class="tada-card-title">The Shinying</div>
+<p>shinywood is a new R package that films demo videos of Shiny apps from a script. When the app changes, run the script again.</p>
+</div></a></div>
+<div class="g-col-12 g-col-md-4">
+<a class="tada-card" href="../2026-12-17-a-conflicted-feature-for-jupyter/">
+<img src="https://images.unsplash.com/photo-1786465345938-5d834eae0606?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMTY1ODMyfDB8MXxzZWFyY2h8OXx8Y29uZmxpY3QlMjBiaXJkfGVufDB8MHx8fDE3OTc0OTQxNDh8MA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" alt="Two roosters with dark plumage sparring on a green grass lawn" loading="lazy">
+<div class="tada-card-body">
+<div class="tada-card-date">Dec 17, 2026</div>
+<div class="tada-card-title">A conflicted feature for Jupyter</div>
+<p>conflicted 1.3.0 is out, and it made me wonder what JupyterLab could add to it. An experiment, and what it left behind.</p>
+</div></a></div>
+</div>
+</section>
+</section>
+
+ ]]></description>
+  <category>wrapup</category>
+  <category>R</category>
+  <category>jupyter</category>
+  <guid>https://tada.science/posts/2026-12-31-december-2026/</guid>
+  <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+  <media:content url="https://images.unsplash.com/photo-1511803471753-da23b1a92d4b?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMTY1ODMyfDB8MXxhbGx8fHx8fHx8fHwxNzk4NzQwMDg0fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image"/>
+</item>
 <item>
   <title>Welcome to the team, Colette</title>
   <dc:creator>Romain François</dc:creator>
