@@ -1,0 +1,32 @@
+---
+title: "Code completion"
+description: "Code completion that knows the R session."
+software:
+  language: R, TypeScript
+  status: In development
+  logo: jupyter.completion.svg
+  repository: [r-jupyter/jupyter.completion, r-jupyter/jupyterlab-r-completion]
+  people: [Romain François]
+---
+
+Press Tab, and the completions come from the context: the arguments of the
+method that a call dispatches to, the columns of the data frame of a pipeline,
+the members of an object, the choices of an argument. Your code is never run to
+find them.
+
+```r
+library(jupyter.completion)
+```
+
+![](arguments.png){.tada-screenshot fig-alt="The arguments of plot() for a data frame, and the description of the one that is selected"}
+
+Packages can complete the arguments of their own functions, with a method of
+`complete_argument()`.
+
+JupyterLab needs no extension for it, except at the prompt of `browser()`.
+
+## Status
+
+jupyter.completion is an experiment, not released yet, discussed in
+[r-jupyter/roadmap#30](https://github.com/r-jupyter/roadmap/issues/30). It needs
+xeus-r 1.1.0, not released yet either.
