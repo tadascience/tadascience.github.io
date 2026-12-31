@@ -11,7 +11,7 @@
     "href": "index.html#what-were-building.",
     "title": "tada⬢science",
     "section": "What we’re building.",
-    "text": "What we’re building.\n\n\nR in Jupyter\n\n\n  Tables and HTML\n  Errors\n  Notifications\n  Status bar\n  jupyter\n  hera\n  Jupyter widgets\n  Progress\n  htmlwidgets\n  Conflicts\n  Clickable code\n\nR as a first-class citizen in Jupyter: R packages, and the JupyterLab extensions that go with them, around xeus-r, the Jupyter kernel for R.\nEarly work, not released yet. Most of it needs xeus-r 1.0.0, which comes next.\nExplore r-jupyter →\n\n\ntada/shi\nA C++20 foundation for R interoperability, combining expressive APIs, explicit semantics and efficient abstractions.\n\nViews of R vectors that standard algorithms and ranges work on.\nR’s NA semantics, kept explicit in C++.\nRoutines registered from their C++ signatures, with exceptions turned into R errors.\n\nEarly work, not released yet. Next: data frames, matrices, attributes and environments.\nExplore shi →\n\n\nAll our software →"
+    "text": "What we’re building.\n\n\nR in Jupyter\n\n\n  Tables and HTML\n  Errors\n  Notifications\n  Status bar\n  jupyter, not released yet\n  hera\n  Jupyter widgets, not released yet\n  Variables, not released yet\n  Progress\n  htmlwidgets, not released yet\n  Conflicts, not released yet\n  Clickable code, not released yet\n\nR as a first-class citizen in Jupyter: R packages, and the JupyterLab extensions that go with them, around xeus-r, the Jupyter kernel for R.\nIn color, the packages that are released, on conda-forge. The others are in development.\nExplore r-jupyter →\n\n\ntada/shi\nA C++20 foundation for R interoperability, combining expressive APIs, explicit semantics and efficient abstractions.\n\nViews of R vectors that standard algorithms and ranges work on.\nR’s NA semantics, kept explicit in C++.\nRoutines registered from their C++ signatures, with exceptions turned into R errors.\n\nEarly work, not released yet. Next: data frames, matrices, attributes and environments.\nExplore shi →\n\n\nAll our software →"
   },
   {
     "objectID": "index.html#read-the-blog.",
@@ -371,74 +371,88 @@
     "text": "Try it\njupyter.htmlwidgets is not released yet. It needs xeus-r 1.0.0 or later. Its own preview installs everything it needs, with a notebook to try it."
   },
   {
-    "objectID": "software/valentine/index.html",
-    "href": "software/valentine/index.html",
-    "title": "valentine",
+    "objectID": "software/jupyter.variables/index.html",
+    "href": "software/jupyter.variables/index.html",
+    "title": "Variables",
     "section": "",
-    "text": "valentine writes “roses are red” poems about your favourite R packages, with the help of an AI model:\nIt talks to the model through ellmer, so you can choose which one, and need an API key for it."
+    "text": "The panel shows the type, the size and a summary of the value of each variable, and what is in lists, data frames, environments and objects. It follows the code as it runs.\nWhen R stops at browser(), the panel shows the variables of that function, and follows each step."
   },
   {
-    "objectID": "software/valentine/index.html#install",
-    "href": "software/valentine/index.html#install",
-    "title": "valentine",
-    "section": "Install",
-    "text": "Install\nvalentine is on CRAN:\npak::pak(\"valentine\")\n\n\n\nArticles about valentine\n\n\n\n\nFeb 14, 2024\n🌹 Spread the 💜 for R 📦 with valentine::roses()\nvalentine is a small R packages that uses ChatGPT via the openai package to generate roses are red ... poetry about R packages."
+    "objectID": "software/jupyter.variables/index.html#status",
+    "href": "software/jupyter.variables/index.html#status",
+    "title": "Variables",
+    "section": "Status",
+    "text": "Status\njupyter.variables is an experiment, not released yet, discussed in r-jupyter/roadmap#4."
   },
   {
-    "objectID": "software/rene/index.html",
-    "href": "software/rene/index.html",
-    "title": "rene",
+    "objectID": "software/xeus-r/index.html",
+    "href": "software/xeus-r/index.html",
+    "title": "xeus-r",
     "section": "",
-    "text": "The reviewer is a persona: a name, a GitHub account, principles, review methods and knowledge, kept in a public repository. rene runs reviews with it."
+    "text": "xeus-r runs the R code of Jupyter notebooks. It is built on xeus, a C++ implementation of the Jupyter protocol: xeus takes care of the protocol, and xeus-r of R.\nxeus-r is part of Project Jupyter, in the jupyter-xeus organisation. Romain François led its first release, in work funded by QuantStack."
   },
   {
-    "objectID": "software/rene/index.html#install",
-    "href": "software/rene/index.html#install",
-    "title": "rene",
+    "objectID": "software/xeus-r/index.html#install",
+    "href": "software/xeus-r/index.html#install",
+    "title": "xeus-r",
     "section": "Install",
-    "text": "Install\ngit clone https://github.com/tadascience/rene && cd rene\nln -s \"$PWD/bin/rene\" ~/.local/bin/rene\nrene setup\nrene setup goes through what is needed, one step at a time: among others, pixi, the GitHub CLI, and the command line of an AI provider (codex, claude or vibe).\n\n\n\nArticles about rene\n\n\n\n\nDec 11, 2026\nWelcome to the team, René\nMeet tada.science’s independent AI reviewer, and what they got up to on their very first day."
+    "text": "Install\nxeus-r is on conda-forge, for Linux, macOS and Windows:\nmamba create -n xeus-r -c conda-forge xeus-r jupyterlab\nmamba activate xeus-r\njupyter lab\nOr try it in your browser, with nothing to install.\n\n\n\nArticles about xeus-r\n\n\n\n\nDec 24, 2026 · r-jupyter\nxeus-r 1.0.0: your cells run in R's own console\nWe rebuilt the R kernel for Jupyter on R's own read-eval-print loop. What that changes in a notebook, and why it makes a better foundation.\n\n\n\n\n\nJan 22, 2024 · Jupyter Blog\nMeet Xeus-R: a future-proof Jupyter kernel for R\nThe first release: why build a new kernel for R on xeus, and what it could do from the start."
   },
   {
-    "objectID": "software/iconographe/index.html",
-    "href": "software/iconographe/index.html",
-    "title": "iconographe",
+    "objectID": "software/shi/index.html",
+    "href": "software/shi/index.html",
+    "title": "shi",
     "section": "",
-    "text": "An iconographe is the person who finds, clears and credits the pictures of a publication. iconographe does that job for the photograph at the top of your blog post: search Unsplash from R, preview the results, pick one, and get Markdown or front matter that credits the photographer.\nIt found the photographs of our latest articles, such as the roosters and the Hollywood sign."
+    "text": "shi lets C++ functions work on R’s data with the standard library: views of R vectors that algorithms and ranges apply to, and types that keep the semantics of R’s NA."
   },
   {
-    "objectID": "software/iconographe/index.html#install",
-    "href": "software/iconographe/index.html#install",
-    "title": "iconographe",
-    "section": "Install",
-    "text": "Install\npak::pak(\"tadascience/iconographe\")\nYou also need a free access key from Unsplash. iconographe is experimental and not on CRAN yet. It is not affiliated with, or endorsed by, Unsplash."
+    "objectID": "software/shi/index.html#use-it-in-a-package",
+    "href": "software/shi/index.html#use-it-in-a-package",
+    "title": "shi",
+    "section": "Use it in a package",
+    "text": "Use it in a package\nThe tada.shi package distributes the headers. Add LinkingTo: tada.shi to DESCRIPTION, and CXX_STD = CXX20 to src/Makevars.\npak::pak(\"tadascience/tada.shi\")\nshi is early work, not released yet. Data frames, matrices, attributes and environments come next."
   },
   {
-    "objectID": "software/hera/index.html",
-    "href": "software/hera/index.html",
-    "title": "hera",
+    "objectID": "software/jupyter.progress/index.html",
+    "href": "software/jupyter.progress/index.html",
+    "title": "Progress",
     "section": "",
-    "text": "hera is how R packages and notebooks talk to xeus-r: they give R objects rich representations, publish display data, and communicate with the frontend through comms."
+    "text": "The bar runs along the bottom edge of the cell, like the loading indicator of a browser. Nothing goes to the output or the notebook, and it is gone when the code ends.\nProgress can also show as a notification, which stays in sight when the cell doesn’t, and in the status bar. Here, a cell asks for all three:\nCode that reports its progress, with progressr or cli, doesn’t need to know about Jupyter: jupyter.progress is a progressr handler."
   },
   {
-    "objectID": "software/hera/index.html#install",
-    "href": "software/hera/index.html#install",
-    "title": "hera",
+    "objectID": "software/jupyter.progress/index.html#install",
+    "href": "software/jupyter.progress/index.html#install",
+    "title": "Progress",
     "section": "Install",
-    "text": "Install\nhera needs xeus-r 1.0.0 or later, whose conda-forge package installs it too:\nmamba create -n xeus-r -c conda-forge xeus-r jupyterlab\nhera is not on CRAN yet.\n\n\n\n\n\n\nWarning\n\n\n\nDon’t install hera in the R library of an older xeus-r. Those kernels come with their own package named hera, and this one would replace it.\n\n\n\n\n\nArticles about hera\n\n\n\n\nDec 24, 2026 · r-jupyter\nhera 1.0.0: extend Jupyter from R\nShow your objects your way, react to errors, and reach JupyterLab beyond the cell: a tour of what an R package can do in a notebook."
+    "text": "Install\njupyter.progress and its JupyterLab extension are on conda-forge. They need xeus-r 1.0.0 or later:\nmamba create -n xeus-r -c conda-forge xeus-r jupyterlab \\\n  r-jupyter.progress jupyterlab-r-progress\nOr try it in your browser, with nothing to install.\n\n\n\nArticles about Progress\n\n\n\n\nDec 31, 2026 · r-jupyter\nHow far along? jupyter.progress and jupyterlab-r-progress 0.1.0\nThe progress of R code, as a thin bar on the cell that runs it, in a notification, in the status bar, or in a way of your own."
   },
   {
-    "objectID": "software/tada.shi/index.html",
-    "href": "software/tada.shi/index.html",
-    "title": "tada.shi",
+    "objectID": "software/jupyter.statusbar/index.html",
+    "href": "software/jupyter.statusbar/index.html",
+    "title": "Status bar",
     "section": "",
-    "text": "tada.shi is how R packages use shi, our C++20 library for interoperability with R. Add it to DESCRIPTION:\nand set CXX_STD = CXX20 in src/Makevars. Then include what you need, or everything with &lt;tada/shi/all&gt;.\nIt comes with a worked example, shi.answer, a package of C++ functions that all return 42:\nSay the name aloud and you get Tadashi Hamada, who builds Baymax in Big Hero 6."
+    "text": "The state of a simulation, the data that is loaded, a job in the background: items in the status bar update while code runs, and leave nothing in the notebook.\nIn a function, local_status_item() removes the item when the function exits, even when it fails or is interrupted.\nItems travel over a protocol that doesn’t depend on R, so other kernels can use it too."
   },
   {
-    "objectID": "software/tada.shi/index.html#install",
-    "href": "software/tada.shi/index.html#install",
-    "title": "tada.shi",
+    "objectID": "software/jupyter.statusbar/index.html#install",
+    "href": "software/jupyter.statusbar/index.html#install",
+    "title": "Status bar",
     "section": "Install",
-    "text": "Install\npak::pak(\"tadascience/tada.shi\")\nIt needs a C++20 toolchain. Like shi, it is early work, not released yet."
+    "text": "Install\njupyter.statusbar and its JupyterLab extension are on conda-forge. They need xeus-r 1.0.0 or later:\nmamba create -n xeus-r -c conda-forge xeus-r jupyterlab \\\n  r-jupyter.statusbar jupyterlab-r-statusbar\nOr try it in your browser, with nothing to install.\n\n\n\nArticles about Status bar\n\n\n\n\nDec 28, 2026 · r-jupyter\nR in the status bar: jupyter.statusbar and jupyterlab-r-statusbar 0.1.0\nR code can show what it is doing in JupyterLab's status bar, and keep it up to date while a cell runs."
+  },
+  {
+    "objectID": "software/jupyter/index.html",
+    "href": "software/jupyter/index.html",
+    "title": "jupyter",
+    "section": "",
+    "text": "jupyter does for the r-jupyter packages what tidyverse does for its own. library(jupyter) attaches hera, tables and HTML, errors, notifications and the status bar.\nOther features are yours to ask for:\nMost features need two pieces, an R package where the kernel runs and an extension where JupyterLab runs, and a missing extension fails quietly. So library(jupyter) says what works in your notebook, and jupyter_sitrep() goes through each feature, and says how to install what is missing."
+  },
+  {
+    "objectID": "software/jupyter/index.html#try-it",
+    "href": "software/jupyter/index.html#try-it",
+    "title": "jupyter",
+    "section": "Try it",
+    "text": "Try it\njupyter is not released yet. It needs xeus-r 1.0.0 or later. r-jupyter/preview installs what is merged so far, together, with a notebook to try it."
   },
   {
     "objectID": "EDITORIAL.html",
@@ -518,74 +532,74 @@
     "text": "Technical content should contribute to a sustainable open-source practice.\nWhere appropriate, acknowledge funding, explain ongoing development needs and invite collaboration.\nThe blog should help create opportunities for doing more meaningful technical work, without compromising its editorial independence."
   },
   {
-    "objectID": "software/jupyter/index.html",
-    "href": "software/jupyter/index.html",
-    "title": "jupyter",
+    "objectID": "software/tada.shi/index.html",
+    "href": "software/tada.shi/index.html",
+    "title": "tada.shi",
     "section": "",
-    "text": "jupyter does for the r-jupyter packages what tidyverse does for its own. library(jupyter) attaches hera, tables and HTML, errors, notifications and the status bar.\nOther features are yours to ask for:\nMost features need two pieces, an R package where the kernel runs and an extension where JupyterLab runs, and a missing extension fails quietly. So library(jupyter) says what works in your notebook, and jupyter_sitrep() goes through each feature, and says how to install what is missing."
+    "text": "tada.shi is how R packages use shi, our C++20 library for interoperability with R. Add it to DESCRIPTION:\nand set CXX_STD = CXX20 in src/Makevars. Then include what you need, or everything with &lt;tada/shi/all&gt;.\nIt comes with a worked example, shi.answer, a package of C++ functions that all return 42:\nSay the name aloud and you get Tadashi Hamada, who builds Baymax in Big Hero 6."
   },
   {
-    "objectID": "software/jupyter/index.html#try-it",
-    "href": "software/jupyter/index.html#try-it",
-    "title": "jupyter",
-    "section": "Try it",
-    "text": "Try it\njupyter is not released yet. It needs xeus-r 1.0.0 or later. r-jupyter/preview installs what is merged so far, together, with a notebook to try it."
-  },
-  {
-    "objectID": "software/jupyter.statusbar/index.html",
-    "href": "software/jupyter.statusbar/index.html",
-    "title": "Status bar",
-    "section": "",
-    "text": "The state of a simulation, the data that is loaded, a job in the background: items in the status bar update while code runs, and leave nothing in the notebook.\nIn a function, local_status_item() removes the item when the function exits, even when it fails or is interrupted.\nItems travel over a protocol that doesn’t depend on R, so other kernels can use it too."
-  },
-  {
-    "objectID": "software/jupyter.statusbar/index.html#install",
-    "href": "software/jupyter.statusbar/index.html#install",
-    "title": "Status bar",
+    "objectID": "software/tada.shi/index.html#install",
+    "href": "software/tada.shi/index.html#install",
+    "title": "tada.shi",
     "section": "Install",
-    "text": "Install\njupyter.statusbar and its JupyterLab extension are on conda-forge. They need xeus-r 1.0.0 or later:\nmamba create -n xeus-r -c conda-forge xeus-r jupyterlab \\\n  r-jupyter.statusbar jupyterlab-r-statusbar\nOr try it in your browser, with nothing to install.\n\n\n\nArticles about Status bar\n\n\n\n\nDec 28, 2026 · r-jupyter\nR in the status bar: jupyter.statusbar and jupyterlab-r-statusbar 0.1.0\nR code can show what it is doing in JupyterLab's status bar, and keep it up to date while a cell runs."
+    "text": "Install\npak::pak(\"tadascience/tada.shi\")\nIt needs a C++20 toolchain. Like shi, it is early work, not released yet."
   },
   {
-    "objectID": "software/jupyter.progress/index.html",
-    "href": "software/jupyter.progress/index.html",
-    "title": "Progress",
+    "objectID": "software/hera/index.html",
+    "href": "software/hera/index.html",
+    "title": "hera",
     "section": "",
-    "text": "The bar runs along the bottom edge of the cell, like the loading indicator of a browser. Nothing goes to the output or the notebook, and it is gone when the code ends.\nProgress can also show as a notification, which stays in sight when the cell doesn’t, and in the status bar. Here, a cell asks for all three:\nCode that reports its progress, with progressr or cli, doesn’t need to know about Jupyter: jupyter.progress is a progressr handler."
+    "text": "hera is how R packages and notebooks talk to xeus-r: they give R objects rich representations, publish display data, and communicate with the frontend through comms."
   },
   {
-    "objectID": "software/jupyter.progress/index.html#status",
-    "href": "software/jupyter.progress/index.html#status",
-    "title": "Progress",
-    "section": "Status",
-    "text": "Status\njupyter.progress is not released yet. It needs xeus-r 1.0.0 or later."
-  },
-  {
-    "objectID": "software/shi/index.html",
-    "href": "software/shi/index.html",
-    "title": "shi",
-    "section": "",
-    "text": "shi lets C++ functions work on R’s data with the standard library: views of R vectors that algorithms and ranges apply to, and types that keep the semantics of R’s NA."
-  },
-  {
-    "objectID": "software/shi/index.html#use-it-in-a-package",
-    "href": "software/shi/index.html#use-it-in-a-package",
-    "title": "shi",
-    "section": "Use it in a package",
-    "text": "Use it in a package\nThe tada.shi package distributes the headers. Add LinkingTo: tada.shi to DESCRIPTION, and CXX_STD = CXX20 to src/Makevars.\npak::pak(\"tadascience/tada.shi\")\nshi is early work, not released yet. Data frames, matrices, attributes and environments come next."
-  },
-  {
-    "objectID": "software/xeus-r/index.html",
-    "href": "software/xeus-r/index.html",
-    "title": "xeus-r",
-    "section": "",
-    "text": "xeus-r runs the R code of Jupyter notebooks. It is built on xeus, a C++ implementation of the Jupyter protocol: xeus takes care of the protocol, and xeus-r of R.\nxeus-r is part of Project Jupyter, in the jupyter-xeus organisation. Romain François led its first release, in work funded by QuantStack."
-  },
-  {
-    "objectID": "software/xeus-r/index.html#install",
-    "href": "software/xeus-r/index.html#install",
-    "title": "xeus-r",
+    "objectID": "software/hera/index.html#install",
+    "href": "software/hera/index.html#install",
+    "title": "hera",
     "section": "Install",
-    "text": "Install\nxeus-r is on conda-forge, for Linux, macOS and Windows:\nmamba create -n xeus-r -c conda-forge xeus-r jupyterlab\nmamba activate xeus-r\njupyter lab\nOr try it in your browser, with nothing to install.\n\n\n\nArticles about xeus-r\n\n\n\n\nDec 24, 2026 · r-jupyter\nxeus-r 1.0.0: your cells run in R's own console\nWe rebuilt the R kernel for Jupyter on R's own read-eval-print loop. What that changes in a notebook, and why it makes a better foundation.\n\n\n\n\n\nJan 22, 2024 · Jupyter Blog\nMeet Xeus-R: a future-proof Jupyter kernel for R\nThe first release: why build a new kernel for R on xeus, and what it could do from the start."
+    "text": "Install\nhera needs xeus-r 1.0.0 or later, whose conda-forge package installs it too:\nmamba create -n xeus-r -c conda-forge xeus-r jupyterlab\nhera is not on CRAN yet.\n\n\n\n\n\n\nWarning\n\n\n\nDon’t install hera in the R library of an older xeus-r. Those kernels come with their own package named hera, and this one would replace it.\n\n\n\n\n\nArticles about hera\n\n\n\n\nDec 24, 2026 · r-jupyter\nhera 1.0.0: extend Jupyter from R\nShow your objects your way, react to errors, and reach JupyterLab beyond the cell: a tour of what an R package can do in a notebook."
+  },
+  {
+    "objectID": "software/iconographe/index.html",
+    "href": "software/iconographe/index.html",
+    "title": "iconographe",
+    "section": "",
+    "text": "An iconographe is the person who finds, clears and credits the pictures of a publication. iconographe does that job for the photograph at the top of your blog post: search Unsplash from R, preview the results, pick one, and get Markdown or front matter that credits the photographer.\nIt found the photographs of our latest articles, such as the roosters and the Hollywood sign."
+  },
+  {
+    "objectID": "software/iconographe/index.html#install",
+    "href": "software/iconographe/index.html#install",
+    "title": "iconographe",
+    "section": "Install",
+    "text": "Install\npak::pak(\"tadascience/iconographe\")\nYou also need a free access key from Unsplash. iconographe is experimental and not on CRAN yet. It is not affiliated with, or endorsed by, Unsplash."
+  },
+  {
+    "objectID": "software/rene/index.html",
+    "href": "software/rene/index.html",
+    "title": "rene",
+    "section": "",
+    "text": "The reviewer is a persona: a name, a GitHub account, principles, review methods and knowledge, kept in a public repository. rene runs reviews with it."
+  },
+  {
+    "objectID": "software/rene/index.html#install",
+    "href": "software/rene/index.html#install",
+    "title": "rene",
+    "section": "Install",
+    "text": "Install\ngit clone https://github.com/tadascience/rene && cd rene\nln -s \"$PWD/bin/rene\" ~/.local/bin/rene\nrene setup\nrene setup goes through what is needed, one step at a time: among others, pixi, the GitHub CLI, and the command line of an AI provider (codex, claude or vibe).\n\n\n\nArticles about rene\n\n\n\n\nDec 11, 2026\nWelcome to the team, René\nMeet tada.science’s independent AI reviewer, and what they got up to on their very first day."
+  },
+  {
+    "objectID": "software/valentine/index.html",
+    "href": "software/valentine/index.html",
+    "title": "valentine",
+    "section": "",
+    "text": "valentine writes “roses are red” poems about your favourite R packages, with the help of an AI model:\nIt talks to the model through ellmer, so you can choose which one, and need an API key for it."
+  },
+  {
+    "objectID": "software/valentine/index.html#install",
+    "href": "software/valentine/index.html#install",
+    "title": "valentine",
+    "section": "Install",
+    "text": "Install\nvalentine is on CRAN:\npak::pak(\"valentine\")\n\n\n\nArticles about valentine\n\n\n\n\nFeb 14, 2024\n🌹 Spread the 💜 for R 📦 with valentine::roses()\nvalentine is a small R packages that uses ChatGPT via the openai package to generate roses are red ... poetry about R packages."
   },
   {
     "objectID": "software/skills/index.html",
@@ -676,14 +690,14 @@
     "href": "software/index.html",
     "title": "Software",
     "section": "",
-    "text": "R as a first-class citizen in Jupyter, in the r-jupyter organisation: R packages, and the JupyterLab extensions that go with them. xeus-r and hera are released, and the features that build on them come next.\n\n\n\nxeus-r\nThe Jupyter kernel for R, a Project Jupyter effort.\nC++Released\n\n\n\n\nhera\nExtend the kernel from R: rich representations, display data and comms.\nRReleased\n\n\n\n\njupyter\nAttach the r-jupyter packages, and check which features work in your notebook.\nRIn development\n\n\n\n\nTables and HTML\nData frames, matrices and htmltools tags, shown richly.\nRReleased\n\n\n\n\nErrors\nR errors as panels, with their message and backtrace side by side.\nR, TypeScriptReleased\n\n\n\n\nNotifications\nNotifications in JupyterLab, sent from R while a cell runs.\nR, TypeScriptReleased\n\n\n\n\nStatus bar\nItems in the status bar of JupyterLab, updated from R.\nR, TypeScriptReleased\n\n\n\n\nProgress\nThe progress of R code, as a thin bar on the cell that runs it.\nR, TypeScriptIn development\n\n\n\n\nhtmlwidgets\nLive htmlwidgets, such as leaflet maps, that talk with R without a Shiny server.\nR, TypeScriptIn development\n\n\n\n\nJupyter widgets\nSliders, buttons, dropdowns and the other controls of ipywidgets, from R.\nRIn development\n\n\n\n\nConflicts\nAn experiment to see and resolve the conflicts of the conflicted package in a notebook.\nR, TypeScriptIn development\n\n\n\n\nClickable code\nRun the code that messages and errors suggest, with a click.\nR, TypeScriptDesign stage"
+    "text": "R as a first-class citizen in Jupyter, in the r-jupyter organisation: R packages, and the JupyterLab extensions that go with them. xeus-r and hera are released, and the features that build on them come next.\n\n\n\nxeus-r\nThe Jupyter kernel for R, a Project Jupyter effort.\nC++Released\n\n\n\n\nhera\nExtend the kernel from R: rich representations, display data and comms.\nRReleased\n\n\n\n\njupyter\nAttach the r-jupyter packages, and check which features work in your notebook.\nRIn development\n\n\n\n\nTables and HTML\nData frames, matrices and htmltools tags, shown richly.\nRReleased\n\n\n\n\nErrors\nR errors as panels, with their message and backtrace side by side.\nR, TypeScriptReleased\n\n\n\n\nNotifications\nNotifications in JupyterLab, sent from R while a cell runs.\nR, TypeScriptReleased\n\n\n\n\nStatus bar\nItems in the status bar of JupyterLab, updated from R.\nR, TypeScriptReleased\n\n\n\n\nProgress\nThe progress of R code, as a thin bar on the cell that runs it.\nR, TypeScriptReleased\n\n\n\n\nVariables\nThe variables of the R session, in a panel of JupyterLab.\nR, TypeScriptIn development\n\n\n\n\nhtmlwidgets\nLive htmlwidgets, such as leaflet maps, that talk with R without a Shiny server.\nR, TypeScriptIn development\n\n\n\n\nJupyter widgets\nSliders, buttons, dropdowns and the other controls of ipywidgets, from R.\nRIn development\n\n\n\n\nConflicts\nAn experiment to see and resolve the conflicts of the conflicted package in a notebook.\nR, TypeScriptIn development\n\n\n\n\nClickable code\nRun the code that messages and errors suggest, with a click.\nR, TypeScriptDesign stage"
   },
   {
     "objectID": "software/index.html#jupyter",
     "href": "software/index.html#jupyter",
     "title": "Software",
     "section": "",
-    "text": "R as a first-class citizen in Jupyter, in the r-jupyter organisation: R packages, and the JupyterLab extensions that go with them. xeus-r and hera are released, and the features that build on them come next.\n\n\n\nxeus-r\nThe Jupyter kernel for R, a Project Jupyter effort.\nC++Released\n\n\n\n\nhera\nExtend the kernel from R: rich representations, display data and comms.\nRReleased\n\n\n\n\njupyter\nAttach the r-jupyter packages, and check which features work in your notebook.\nRIn development\n\n\n\n\nTables and HTML\nData frames, matrices and htmltools tags, shown richly.\nRReleased\n\n\n\n\nErrors\nR errors as panels, with their message and backtrace side by side.\nR, TypeScriptReleased\n\n\n\n\nNotifications\nNotifications in JupyterLab, sent from R while a cell runs.\nR, TypeScriptReleased\n\n\n\n\nStatus bar\nItems in the status bar of JupyterLab, updated from R.\nR, TypeScriptReleased\n\n\n\n\nProgress\nThe progress of R code, as a thin bar on the cell that runs it.\nR, TypeScriptIn development\n\n\n\n\nhtmlwidgets\nLive htmlwidgets, such as leaflet maps, that talk with R without a Shiny server.\nR, TypeScriptIn development\n\n\n\n\nJupyter widgets\nSliders, buttons, dropdowns and the other controls of ipywidgets, from R.\nRIn development\n\n\n\n\nConflicts\nAn experiment to see and resolve the conflicts of the conflicted package in a notebook.\nR, TypeScriptIn development\n\n\n\n\nClickable code\nRun the code that messages and errors suggest, with a click.\nR, TypeScriptDesign stage"
+    "text": "R as a first-class citizen in Jupyter, in the r-jupyter organisation: R packages, and the JupyterLab extensions that go with them. xeus-r and hera are released, and the features that build on them come next.\n\n\n\nxeus-r\nThe Jupyter kernel for R, a Project Jupyter effort.\nC++Released\n\n\n\n\nhera\nExtend the kernel from R: rich representations, display data and comms.\nRReleased\n\n\n\n\njupyter\nAttach the r-jupyter packages, and check which features work in your notebook.\nRIn development\n\n\n\n\nTables and HTML\nData frames, matrices and htmltools tags, shown richly.\nRReleased\n\n\n\n\nErrors\nR errors as panels, with their message and backtrace side by side.\nR, TypeScriptReleased\n\n\n\n\nNotifications\nNotifications in JupyterLab, sent from R while a cell runs.\nR, TypeScriptReleased\n\n\n\n\nStatus bar\nItems in the status bar of JupyterLab, updated from R.\nR, TypeScriptReleased\n\n\n\n\nProgress\nThe progress of R code, as a thin bar on the cell that runs it.\nR, TypeScriptReleased\n\n\n\n\nVariables\nThe variables of the R session, in a panel of JupyterLab.\nR, TypeScriptIn development\n\n\n\n\nhtmlwidgets\nLive htmlwidgets, such as leaflet maps, that talk with R without a Shiny server.\nR, TypeScriptIn development\n\n\n\n\nJupyter widgets\nSliders, buttons, dropdowns and the other controls of ipywidgets, from R.\nRIn development\n\n\n\n\nConflicts\nAn experiment to see and resolve the conflicts of the conflicted package in a notebook.\nR, TypeScriptIn development\n\n\n\n\nClickable code\nRun the code that messages and errors suggest, with a click.\nR, TypeScriptDesign stage"
   },
   {
     "objectID": "software/index.html#r-and-c.",

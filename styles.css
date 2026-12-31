@@ -980,6 +980,19 @@ footer.footer .nav-footer {
     stroke: var(--rj-gold);
 }
 
+/* Not released yet: grey, until the pointer or the keyboard is on it. */
+.tada-hexes .tada-unreleased image {
+    filter: grayscale(1);
+    opacity: 0.45;
+    transition: filter 0.2s, opacity 0.2s;
+}
+
+.tada-hexes .tada-unreleased:hover image,
+.tada-hexes .tada-unreleased:focus-visible image {
+    filter: none;
+    opacity: 1;
+}
+
 #projects .grid + p {
     margin-top: 1.5rem;
 }
