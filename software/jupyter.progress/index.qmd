@@ -3,11 +3,18 @@ title: "Progress"
 description: "The progress of R code, as a thin bar on the cell that runs it."
 software:
   language: R, TypeScript
-  status: In development
+  status: Released
   logo: jupyter.progress.svg
   repository: [r-jupyter/jupyter.progress, r-jupyter/jupyterlab-r-progress]
   documentation: https://paon.science/jupyter.progress/
   people: [Romain François]
+  articles:
+    - title: "How far along? jupyter.progress and jupyterlab-r-progress 0.1.0"
+      url: https://paon.science/blog/posts/2026-12-31-jupyter-progress-0.1.0/
+      source: r-jupyter
+      date: 2026-12-31
+      description: "The progress of R code, as a thin bar on the cell that runs it, in a notification, in the status bar, or in a way of your own."
+      image: "https://images.unsplash.com/photo-1448387473223-5c37445527e7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY1ODMyfDB8MXxzZWFyY2h8Mnx8cHJvZ3Jlc3N8ZW58MHx8fHwxNzk4NTI5NzY3fDA&ixlib=rb-4.1.0&q=80&w=1080"
 ---
 
 The bar runs along the bottom edge of the cell, like the loading indicator of
@@ -15,7 +22,7 @@ a browser. Nothing goes to the output or the notebook, and it is gone when the
 code ends.
 
 ```r
-jupyter::setup("progress")
+jupyter.progress::use_progress()
 
 purrr::walk(1:100, \(i) Sys.sleep(0.1), .progress = TRUE)
 ```
@@ -30,6 +37,15 @@ Code that reports its progress, with progressr or cli, doesn't need to know
 about Jupyter: jupyter.progress is a
 [progressr](https://progressr.futureverse.org) handler.
 
-## Status
+## Install
 
-jupyter.progress is not released yet. It needs xeus-r 1.0.0 or later.
+jupyter.progress and its JupyterLab extension are on conda-forge. They need xeus-r
+1.0.0 or later:
+
+```bash
+mamba create -n xeus-r -c conda-forge xeus-r jupyterlab \
+  r-jupyter.progress jupyterlab-r-progress
+```
+
+Or [try it in your browser](https://paon.science/notebooks/1.0.0/lab/index.html?path=progress.ipynb),
+with nothing to install.
