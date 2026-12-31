@@ -1,0 +1,75 @@
+---
+title: "December 2026"
+description: "A new R console inside Jupyter, small packages around it, a team of AI agents, and a peacock. What happened at tada.science in December."
+author:
+  - name: Romain François
+    affiliation: tada⬢science
+    affiliation-url: https://tada.science
+date: 2026-12-31
+categories: [wrapup, R, jupyter]
+image: "https://images.unsplash.com/photo-1511803471753-da23b1a92d4b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY1ODMyfDB8MXxhbGx8fHx8fHx8fHwxNzk4NzQwMDg0fA&ixlib=rb-4.1.0&q=80&w=1080"
+image-alt: "A wooden fence covered in snow, with a few red leaves on the branches in front of it"
+photo:
+  url: "https://unsplash.com/photos/brown-wooden-fence-filled-with-snow-during-winter-rxLGSOM0e3U?utm_source=iconographe&utm_medium=referral"
+  author: "Tim Gouw"
+---
+
+![](https://images.unsplash.com/photo-1511803471753-da23b1a92d4b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY1ODMyfDB8MXxhbGx8fHx8fHx8fHwxNzk4NzQwMDg0fA&ixlib=rb-4.1.0&q=80&w=1080){fig-alt="A wooden fence covered in snow, with a few red leaves on the branches in front of it"}
+
+::: photo-credit
+Photo by [Tim Gouw](https://unsplash.com/@punttim?utm_source=iconographe&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=iconographe&utm_medium=referral) [🔍 [`iconographe::unsplash_search("december snow")`](https://github.com/tadascience/iconographe)]{.photo-found}
+:::
+
+The last wrapup on this blog was for [February 2024](../2024-03-02-february-2024/index.qmd), so "monthly" has been a generous word for it. But I now keep a [journal](https://tada.science/journal/2026/12/), one page per day, which makes looking back a lot easier.
+
+## R in Jupyter
+
+In early December, [xeus-r](https://github.com/jupyter-xeus/xeus-r), the Jupyter kernel for R, was heading for version 0.12.0. It was released on December 23 as [1.0.0](https://paon.science/blog/posts/2026-12-24-xeus-r-1.0.0/), because by then it was a different kernel: your cells now run in R's own console, instead of an imitation of it.
+
+The other big change is what is no longer in the kernel. [hera](https://paon.science/hera/) used to live in the xeus-r repository. It is now a package of its own, also at [1.0.0](https://paon.science/blog/posts/2026-12-24-hera-1.0.0/), with a simple rule: hera is for extending, and what stays in the kernel is bare bones.
+
+The features that came next follow the same rule, each in a package of its own. These are all at version 0.1.0, each with an article and a notebook to run:
+
+- [jupyter.display](https://paon.science/blog/posts/2026-12-28-jupyter-display-0.1.0/) shows R objects richly, and lets you choose how.
+- [jupyter.errors](https://paon.science/blog/posts/2026-12-28-jupyter-errors-0.1.0/) turns R errors into panels.
+- [jupyter.notifications](https://paon.science/blog/posts/2026-12-28-jupyter-notifications-0.1.0/) sends JupyterLab notifications from R.
+- [jupyter.statusbar](https://paon.science/blog/posts/2026-12-28-jupyter-statusbar-0.1.0/) writes in the status bar.
+- [jupyter.progress](https://paon.science/blog/posts/2026-12-31-jupyter-progress-0.1.0/) shows the progress of your code, on the cell, in a notification or in the status bar.
+
+Why so many packages? Jupyter invites modularity. Each of these serves a purpose and can live at its own rhythm, eventually with its own group of maintainers. That last part is a hope, not a plan: if one of them speaks to you, [come and say hi](https://github.com/r-jupyter).
+
+## A peacock
+
+All of this needed a name. I did not like "r-jupyter" much, because R is already in "jupyter". So the website is now [paon.science](https://paon.science): *paon* is French for peacock, the bird of Hera 🦚.
+
+## A team
+
+Early in the month, I was still applying code from ChatGPT by hand. On December 9 I began working directly with Claude and Codex, and two days later there was a [team](https://github.com/tadascience/team) of AI agents, each with a role. You may have met [René](../2026-12-11-welcome-rene/index.qmd), who reviews code, and [Colette](../2026-12-22-welcome-colette/index.qmd), who asks me why I did things and drafts the journal.
+
+Agents make me more productive and ambitious, but I don't want to lose control. That is one reason why Colette is a Shiny app: I know Shiny, so it is easier for me to stay in the loop. Things have shifted a bit since, and I am now much more interested in the vision than in the details of the coding. To decide that something is ready, I rely on testing and community outreach.
+
+## Also in December
+
+- [rhythm](../2026-12-14-finding-your-rhythm-with-r/index.qmd) draws when things happened.
+- [shinywood](../2026-12-17-filming-shiny-apps-with-shinywood/index.qmd) films Shiny apps from a script.
+- [iconographe](https://tada.science/iconographe/) finds photos for articles, and credits them. It comes from laziness: I don't mind spending time now to save some later.
+- [conflicted in JupyterLab](../2026-12-17-a-conflicted-feature-for-jupyter/index.qmd) was an experiment, and still is.
+- [gagnant](https://tada.science/gagnant/) replaces my old mistral.ai package, with the goal of covering all that Mistral AI offers. It is not on CRAN yet.
+
+Here is the whole month, drawn by rhythm:
+
+![](activity.png){.lightbox width="560" fig-align="center" fig-alt="Public GitHub activity in December 2026, with a row per repository and a dot per day. xeus-r is active for most of the month, and hera from the 10th. shi and tada.shi stop on the 12th, except for one day of shi on the 16th. The AI team is mostly active from the 11th to the 18th, and many r-jupyter repositories start on the 16th."}
+
+## What's next
+
+**Debugging.** This is where the newest work is going. [jupyter.variables](../../software/jupyter.variables/index.qmd) shows the variables of the session in a panel, and follows along when R stops at `browser()`. It is not released yet, and neither is [jupyter.completion](../../software/jupyter.completion/index.qmd), which completes your code, including while you are in `browser()`.
+
+![](variables.png){.lightbox fig-alt="A notebook, and the Variables panel on its right: data, values and functions of the session, with their value, type and size, and below them the first rows of the data frame cars"}
+
+**1.1.0.** The next versions of xeus-r and hera are prepared, but not released yet.
+
+**shi.** The blue ribbons at the top of the graph are [shi](https://github.com/tadascience/shi), a C++20 library to work with R, and its companion package [tada.shi](https://github.com/tadascience/tada.shi). They stop in the middle of the month, but this is only a pause: shi will come back when xeus-r starts using it.
+
+That's a wrap. If you use R in Jupyter, or would like to, try [the notebooks](https://github.com/r-jupyter/notebooks) and [tell us](https://github.com/r-jupyter/roadmap/issues) what is missing.
+
+Happy new year 🎉
