@@ -1,0 +1,28 @@
+---
+title: "Variables"
+description: "The variables of the R session, in a panel of JupyterLab."
+software:
+  language: R, TypeScript
+  status: In development
+  logo: jupyter.variables.svg
+  repository: [r-jupyter/jupyter.variables, r-jupyter/jupyterlab-r-variables]
+  people: [Romain François]
+---
+
+The panel shows the type, the size and a summary of the value of each variable,
+and what is in lists, data frames, environments and objects. It follows the
+code as it runs.
+
+```r
+library(jupyter.variables)
+```
+
+![](panel.png){.tada-screenshot fig-alt="A notebook, and the Variables panel on its right: data, values and functions of the session, with their value, type and size, and below them the first rows of the data frame cars"}
+
+When R stops at `browser()`, the panel shows the variables of that function, and
+follows each step.
+
+## Status
+
+jupyter.variables is an experiment, not released yet, discussed in
+[r-jupyter/roadmap#4](https://github.com/r-jupyter/roadmap/issues/4).

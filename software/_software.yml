@@ -25,6 +25,7 @@ groups:
     - jupyter.notifications
     - jupyter.statusbar
     - jupyter.progress
+    - jupyter.variables
     - jupyter.htmlwidgets
     - jupyter.widgets
     - jupyter.conflicted
