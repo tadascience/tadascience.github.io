@@ -3,22 +3,46 @@ title: "Clickable code"
 description: "Run the code that messages and errors suggest, with a click."
 software:
   language: R, TypeScript
-  status: Design stage
+  status: Released
   logo: jupyter.run.svg
   repository: [r-jupyter/jupyter.run, r-jupyter/jupyterlab-r-run]
+  documentation: https://paon.science/jupyter.run/
   people: [Romain François]
+  articles:
+    - title: "Click to run: jupyter.run 0.1.0"
+      url: https://paon.science/blog/posts/2027-01-02-jupyter-run-0.1.0/
+      source: r-jupyter
+      date: 2027-01-02
+      description: "The code that R packages tell you to run becomes a link, in messages, in errors and in your own outputs. A click runs it in a new cell."
+      image: "https://images.unsplash.com/photo-1502904550040-7534597429ae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY1ODMyfDB8MXxzZWFyY2h8MTR8fHJ1bnxlbnwwfHx8fDE3OTg4MDk3MjF8MA&ixlib=rb-4.1.0&q=80&w=1080"
 ---
 
-R messages often suggest code to run, such as `rlang::last_trace()` after an
-error. cli can make it a link, which RStudio and Positron run in the console.
-In Jupyter, nothing handles these links yet.
+R messages often suggest code to run. When a package marks it with cli's
+`{.run}`, it is a link, and a click runs it in a new cell. The notebook shows
+what ran, and keeps it.
 
-jupyter.run would, for every package that uses cli's `{.run}` links:
+```r
+library(jupyter.run)
+```
 
-- a click runs the code in the notebook's R session;
-- R knows which links the session made, so that a saved or shared notebook
-  can't pass its own links for them.
+![](message.png){.tada-screenshot fig-alt="A cell whose message has two links, nrow(cars) and see the first ones. Below it, a new cell with nrow(cars), and its result, 50, after a click on the first link"}
 
-There is no code yet. What a click may run, and how trust is asked and
-remembered, are still open: the design is in
-[r-jupyter/roadmap#16](https://github.com/r-jupyter/roadmap/issues/16).
+The code in [errors](../jupyter.errors/index.qmd) is a link too, in their
+panels, and `run_link()` makes links for your own outputs.
+
+A click runs the code only if the notebook's own R session made the link. In a
+notebook that was saved, or that someone else shared, it only inserts the cell,
+for you to read first.
+
+## Install
+
+jupyter.run and its JupyterLab extension are on conda-forge. They need xeus-r
+1.0.0 or later, and links in errors need jupyterlab-r-errors 0.2.0:
+
+```bash
+mamba create -n xeus-r -c conda-forge xeus-r jupyterlab \
+  r-jupyter.run jupyterlab-r-run jupyterlab-r-errors
+```
+
+Or [try it in your browser](https://paon.science/notebooks/1.0.0/lab/index.html?path=run.ipynb),
+with nothing to install.
