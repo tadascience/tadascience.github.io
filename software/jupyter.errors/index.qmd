@@ -1,6 +1,6 @@
 ---
 title: "Errors"
-description: "R errors as panels, with their message and backtrace side by side."
+description: "R errors as panels: the message first, and the backtrace one click away."
 software:
   language: R, TypeScript
   status: Released
@@ -9,6 +9,12 @@ software:
   documentation: https://paon.science/jupyter.errors/
   people: [Romain François]
   articles:
+    - title: "Errors, in order: jupyterlab-r-errors 0.2.0"
+      url: https://paon.science/blog/posts/2027-01-01-jupyterlab-r-errors-0.2.0/
+      source: r-jupyter
+      date: 2027-01-01
+      description: "The message first, and the calls that led there when you want them: a backtrace that folds, a search, and links to the code."
+      image: "https://images.unsplash.com/photo-1555861496-0666c8981751?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY1ODMyfDB8MXxzZWFyY2h8NHx8ZXJyb3JzfGVufDB8fHx8MTc5ODgwOTQxN3ww&ixlib=rb-4.1.0&q=80&w=1080"
     - title: "R errors as panels: jupyterlab-r-errors and jupyter.errors 0.1.0"
       url: https://paon.science/blog/posts/2026-12-28-jupyter-errors-0.1.0/
       source: r-jupyter
@@ -17,11 +23,12 @@ software:
       image: "https://images.unsplash.com/photo-1513082325166-c105b20374bb?ixid=M3wxMTY1ODMyfDB8MXxzZWFyY2h8Mjl8fGVycm9yfGVufDB8fHx8MTc5ODMwMDAxNHww&ixlib=rb-4.1.0&q=80&w=1080&fm=jpg&fit=max"
 ---
 
-The error that ends a cell shows as a panel: the message and its causes on the
-left, the backtrace on the right. The kernel gives its structure, and the
-jupyterlab-r-errors extension shows it.
+The error that ends a cell shows as a panel: the message and its causes, and the
+backtrace behind a small arrow. It opens as a tree that folds, with links to the
+code. The kernel gives the structure of the error, and the jupyterlab-r-errors
+extension shows it.
 
-![](errors.png){.tada-screenshot fig-alt="Two errors in a notebook, as red panels: the message and its cause on the left, the backtrace on the right"}
+![](errors.png){.tada-screenshot fig-alt="Two errors in a notebook, as panels with a red border. The first shows its message, and a small arrow. The second has its backtrace open on the right: a tree where the calls inside dplyr are folded"}
 
 The jupyter.errors package does the same from R, for the last error, once its
 output is gone, and for the errors that your code catches:
