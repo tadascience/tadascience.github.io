@@ -2,13 +2,19 @@
 title: "Tables and HTML"
 description: "Data frames, matrices and htmltools tags, shown richly."
 software:
-  language: R
+  language: R, TypeScript
   status: Released
   logo: jupyter.display.svg
   repository: [r-jupyter/jupyter.display, r-jupyter/jupyterlab-r-display]
   documentation: https://paon.science/jupyter.display/
   people: [Romain François]
   articles:
+    - title: "Choose how R shows your data: jupyterlab-r-display 0.1.0"
+      url: https://paon.science/blog/posts/2027-01-02-jupyterlab-r-display-0.1.0/
+      source: r-jupyter
+      date: 2027-01-02
+      description: "A first attempt at a panel in JupyterLab to choose how data frames, matrices and HTML show in your R notebooks, without a line of code."
+      image: "https://images.unsplash.com/photo-1780328863518-59a2105192ac?ixid=M3wxMTY1ODMyfDB8MXxzZWFyY2h8M3x8ZGlzcGxheXxlbnwwfHx8fDE3OTgyNzc3OTN8MA&ixlib=rb-4.1.0&q=80&w=1080&fm=jpg&fit=max"
     - title: "jupyter.display 0.1.0: your data frames as tables"
       url: https://paon.science/blog/posts/2026-12-28-jupyter-display-0.1.0/
       source: r-jupyter
@@ -31,7 +37,8 @@ htmltools::tags$p("Hello ", htmltools::tags$b("world"))
 ![](panel.png){.tada-screenshot fig-alt="JupyterLab with a data frame of penguins as a table, and a panel on the right with the settings of tables and tags"}
 
 - JupyterLab needs no extension for it. An optional one shows the choices
-  below in a panel, on the right here.
+  below in a panel, on the right here. It is a first attempt, and it might
+  change.
 - You choose what shows richly, by class or by group:
   `display_disable("matrix")`, `display_enable(group = "tables")`.
 - The plain text stays what `print()` writes, so consoles don't change.
@@ -47,6 +54,5 @@ mamba create -n xeus-r -c conda-forge xeus-r jupyterlab r-jupyter.display
 Or [try it in your browser](https://paon.science/notebooks/1.0.0/lab/index.html?path=tables.ipynb),
 with nothing to install.
 
-The optional extension, with the panel, is not on conda-forge yet.
-[r-jupyter/preview](https://github.com/r-jupyter/preview) installs it, with what is
-merged so far in the other packages.
+The optional extension, with the panel, is on conda-forge too:
+`jupyterlab-r-display`.
