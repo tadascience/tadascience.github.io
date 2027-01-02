@@ -27,6 +27,41 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
 </style>
 
 
@@ -48,7 +83,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-11cb527edfe330e9802e0d4e89bbef16.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-d8ba894939a8da72b531ed9140f78431.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -140,8 +175,14 @@ ul.task-list li input[type="checkbox"] {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#install" id="toc-install" class="nav-link active" data-scroll-target="#install">Install</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
@@ -157,22 +198,39 @@ ul.task-list li input[type="checkbox"] {
       <div class="description">Run the code that messages and errors suggest, with a click.</div>
     </div>
   </div>
-  <div class="tada-software-facts"><span>R, TypeScript</span><span class="tada-status tada-status-design-stage">Design stage</span>
+  <div class="tada-software-facts"><span>R, TypeScript</span><span class="tada-status tada-status-released">Released</span>
+<a href="https://paon.science/jupyter.run/">Documentation</a>
 <a href="https://github.com/r-jupyter/jupyter.run"><i class="bi bi-github" aria-hidden="true"></i> r-jupyter/jupyter.run</a>
 <a href="https://github.com/r-jupyter/jupyterlab-r-run"><i class="bi bi-github" aria-hidden="true"></i> r-jupyter/jupyterlab-r-run</a>
 <span class="tada-article-authors">by <span class="tada-article-author"><img src="../../assets/images/romain.jpeg" alt="">Romain François</span></span></div>
 </header>
 
 
-<p>R messages often suggest code to run, such as <code>rlang::last_trace()</code> after an error. cli can make it a link, which RStudio and Positron run in the console. In Jupyter, nothing handles these links yet.</p>
-<p>jupyter.run would, for every package that uses cli’s <code>{.run}</code> links:</p>
-<ul>
-<li>a click runs the code in the notebook’s R session;</li>
-<li>R knows which links the session made, so that a saved or shared notebook can’t pass its own links for them.</li>
-</ul>
-<p>There is no code yet. What a click may run, and how trust is asked and remembered, are still open: the design is in <a href="https://github.com/r-jupyter/roadmap/issues/16">r-jupyter/roadmap#16</a>.</p>
+<p>R messages often suggest code to run. When a package marks it with cli’s <code>{.run}</code>, it is a link, and a click runs it in a new cell. The notebook shows what ran, and keeps it.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(jupyter.run)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p><img src="message.png" class="tada-screenshot img-fluid" alt="A cell whose message has two links, nrow(cars) and see the first ones. Below it, a new cell with nrow(cars), and its result, 50, after a click on the first link"></p>
+<p>The code in <a href="../../software/jupyter.errors/index.html">errors</a> is a link too, in their panels, and <code>run_link()</code> makes links for your own outputs.</p>
+<p>A click runs the code only if the notebook’s own R session made the link. In a notebook that was saved, or that someone else shared, it only inserts the cell, for you to read first.</p>
+<section id="install" class="level2">
+<h2 class="anchored" data-anchor-id="install">Install</h2>
+<p>jupyter.run and its JupyterLab extension are on conda-forge. They need xeus-r 1.0.0 or later, and links in errors need jupyterlab-r-errors 0.2.0:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="ex">mamba</span> create <span class="at">-n</span> xeus-r <span class="at">-c</span> conda-forge xeus-r jupyterlab <span class="dt">\</span></span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>  r-jupyter.run jupyterlab-r-run jupyterlab-r-errors</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Or <a href="https://paon.science/notebooks/1.0.0/lab/index.html?path=run.ipynb">try it in your browser</a>, with nothing to install.</p>
 
 
+<section class="tada-previously">
+<h2 class="anchored">Articles about Clickable code</h2>
+<div class="grid"><div class="g-col-12 g-col-md-4">
+<a class="tada-card" href="https://paon.science/blog/posts/2027-01-02-jupyter-run-0.1.0/">
+<img src="https://images.unsplash.com/photo-1502904550040-7534597429ae?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMTY1ODMyfDB8MXxzZWFyY2h8MTR8fHJ1bnxlbnwwfHx8fDE3OTg4MDk3MjF8MA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" alt="" loading="lazy">
+<div class="tada-card-body">
+<div class="tada-card-date">Jan 2, 2027 · r-jupyter</div>
+<div class="tada-card-title">Click to run: jupyter.run 0.1.0</div>
+<p>The code that R packages tell you to run becomes a link, in messages, in errors and in your own outputs. A click runs it in a new cell.</p>
+</div></a></div></div>
+</section>
+</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
